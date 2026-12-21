@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="color-scheme" content="light only">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>만화 한 장으로 내 얼굴 애니 만들기 · @imdanimo</title>
+<meta name="description" content="아스트라 → 제미나이 → 아스트라 6.3 → 클링 4.5, 그대로 복사해 쓰는 프롬프트">
+<meta property="og:title" content="만화 한 장으로 내 얼굴 애니 만들기 · @imdanimo">
+<meta property="og:description" content="툴 4단계 + 복사해 쓰는 프롬프트">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light only;--bg:#FCF0F2;--dot:#f2d6dd;--card:#FCFCF0;--ink:#2B2B2B;--soft:#666666;--lime:#C8F04B;--pink:#F0CCD8;--mint:#D8E4E4;--lav:#DCEBD6;--butter:#F0E4B4}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg) radial-gradient(var(--dot) 1.6px,transparent 1.7px) 0 0/18px 18px;color:var(--ink);font:17px/1.6 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 60px}
+.tag{display:inline-block;background:#22301A;color:var(--lime);font-weight:800;font-size:14px;padding:3px 10px;border-radius:6px;margin-bottom:12px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.12;letter-spacing:-.03em;font-weight:900;margin:0 0 12px;text-wrap:balance}
+h1 mark{background:var(--lime);color:#2B2B2B;padding:0 .15em;border-radius:6px}
+.lead{color:var(--soft);margin:0 0 26px}
+.win{background:var(--card);border:2.5px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);overflow:hidden;margin:0 0 26px}
+.bar{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:2.5px solid var(--ink);background:var(--pink);font-weight:800;font-size:15px}
+.bar i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);display:inline-block}
+.bar i:nth-child(2){background:var(--butter)}.bar i:nth-child(3){background:var(--mint)}
+.bar span{margin-left:6px}
+.mint .bar{background:var(--mint)}.lav .bar{background:var(--lav)}.butter .bar{background:var(--butter)}
+.bd{padding:16px 18px 18px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px}
+.n{background:var(--lime);color:#2B2B2B;border:2px solid var(--ink);border-radius:8px;padding:0 9px;font-weight:900;height:max-content}
+.steps strong{display:block;font-size:18px}
+.steps p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.cmd{display:flex;align-items:center;gap:8px;margin-top:8px;background:#2B2B2B;color:#FCFCF0;border-radius:10px;padding:10px 10px 10px 14px;font:600 15px/1.4 ui-monospace,Menlo,monospace}
+.cmd code{flex:1;overflow-wrap:anywhere}
+.cmd button{flex:0 0 auto;font:800 14px Pretendard,system-ui,sans-serif;color:#2B2B2B;background:var(--lime);border:2px solid #2B2B2B;border-radius:8px;padding:7px 12px;min-height:40px;cursor:pointer}
+.alt{margin-top:10px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1.5px solid color-mix(in srgb,var(--ink) 18%,transparent);padding:9px 6px;text-align:left;vertical-align:top}
+th{font-weight:900}
+td b{white-space:nowrap}
+.say{display:grid;gap:12px}
+.say .it{border:2px solid var(--ink);border-radius:10px;background:var(--bg);padding:12px 14px}
+.say .it h3{margin:0 0 6px;font-size:16px}
+.say .it .cmd{margin:6px 0 8px}
+.say .it p{margin:0;font-size:15px;color:var(--soft)}
+ul.note{margin:0;padding-left:20px;display:grid;gap:6px}
+.foot{font-size:14px;color:var(--soft);text-align:center;margin-top:30px}
+a{color:inherit}
+.hero{display:block;width:100%;max-height:68vh;object-fit:cover;object-position:center 30%;border:2px solid var(--ink);border-radius:14px;margin:0 0 18px}
+.cmd.long code{white-space:pre-wrap;font-size:13.5px;line-height:1.5}
+.cmd.long{align-items:flex-start}
+.ex{display:inline-block;background:var(--butter);border:1.5px solid var(--ink);border-radius:6px;font-size:12px;font-weight:800;padding:0 6px;margin-left:6px;vertical-align:2px}
+.warn{color:#B4234A;font-weight:800}
+</style>
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body><a class="zr-back" href="../../index.html#zaryo">← 자료실로</a>
+<main class="wrap">
+  <div class="tag">@imdanimo · 만화→애니 2편 · 댓글 '애니'</div>
+  <h1>만화 한 장으로<br><mark>내 얼굴 애니</mark> 만들기</h1>
+  <p class="lead">툴 하나로는 안 돼요. <b>잘하는 툴끼리 나눠서</b> 4단계로 가요. 프롬프트는 복사해서 그대로 쓰면 돼요.</p>
+
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>한눈에 보기</span></div>
+    <div class="bd">
+      <table>
+        <tr><th>단계</th><th>툴</th><th>하는 일</th></tr>
+        <tr><td><b>STEP 1</b></td><td>아스트라</td><td>만화 컷 그리기 (구도·한글 말풍선)</td></tr>
+        <tr><td><b>STEP 2</b></td><td>제미나이 나노바나나</td><td>얼굴만 내 얼굴로 바꾸기</td></tr>
+        <tr><td><b>STEP 3</b></td><td>아스트라 6.3</td><td>클링용 영상 프롬프트 쓰기 → MCP로 클링에 보내기</td></tr>
+        <tr><td><b>STEP 4</b></td><td>클링 4.5</td><td>만화 컷 → 애니 생성</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="win">
+    <div class="bar"><i></i><i></i><i></i><span>STEP 1 · 아스트라로 만화 컷 그리기</span></div>
+    <div class="bd">
+      <ol class="steps">
+        <li><b class="n">1</b><div><strong>장면을 한 줄로 말하기</strong><div class="cmd"><code>리바이 병장이랑 사와코랑 싸우는 흑백 만화 그려줘</code><button type="button">복사</button></div><p>캐릭터·장면만 바꿔서 쓰세요. 구도, 칸 나누기, 한글 말풍선까지 알아서 짜 줘요.</p></div></li>
+        <li><b class="n">!</b><div><strong class="warn">여기서 "내 얼굴로 바꿔줘"는 하지 마세요</strong><p>아스트라는 새 장면 짜는 건 잘하는데, 참조 사진의 얼굴 비율을 살리는 건 약해요. 바꾸자마자 얼굴·화풍이 다 망가졌어요. 얼굴은 다음 단계에서.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="win mint">
+    <div class="bar"><i></i><i></i><i></i><span>STEP 2 · 제미나이(나노바나나)로 얼굴 바꾸기</span></div>
+    <div class="bd">
+      <ol class="steps">
+        <li><b class="n">1</b><div><strong>만화 컷 + 내 셀카 두 장 올리기</strong><p><b>밝은 곳에서 찍은 정면 셀카</b>가 제일 잘 돼요. 옆얼굴·어두운 사진은 비율이 틀어져요.</p></div></li>
+        <li><b class="n">2</b><div><strong>이렇게 말하기 <span class="ex">예시</span></strong><div class="cmd long"><code>첫 번째 만화 컷에서 여자 캐릭터 얼굴만 두 번째 사진 속 내 얼굴로 바꿔줘. 이목구비 비율은 내 사진 그대로 살리고, 선화·명암·그림체는 원래 만화랑 똑같이 맞춰줘. 다른 캐릭터·말풍선·배경은 건드리지 마.</code><button type="button">복사</button></div><p>작화는 안 깨지고 얼굴만 쏙 들어가요.</p></div></li>
+        <li><b class="n">+</b><div><strong>(선택) 컬러로 바꾸기 <span class="ex">예시</span></strong><div class="cmd long"><code>이 흑백 만화 컷을 선화는 그대로 두고 TV 애니처럼 선명한 컬러로 채색해줘. 얼굴·옷·배경 구도는 바꾸지 마.</code><button type="button">복사</button></div><p>저는 GPT 채색과 나노바나나 채색을 둘 다 해 보고 골랐어요.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="win butter">
+    <div class="bar"><i></i><i></i><i></i><span>STEP 3 · 아스트라 6.3으로 클링 프롬프트 쓰기</span></div>
+    <div class="bd">
+      <ol class="steps">
+        <li><b class="n">1</b><div><strong>아스트라 6.3한테 프롬프트 맡기기 <span class="ex">예시</span></strong><div class="cmd long"><code>이 만화 페이지를 클링 4.5로 5초짜리 애니로 만들 거야. 0~1초, 1~3초, 3~5초로 나눠서 캐릭터 움직임이랑 카메라 움직임을 영어 프롬프트로 써 줘. 글자·말풍선은 나오지 않게.</code><button type="button">복사</button></div><p>MCP로 클링(힉스필드)이 연결돼 있으면 쓴 프롬프트를 바로 보내서 생성까지 이어져요.</p></div></li>
+        <li><b class="n">2</b><div><strong>실제로 쓴 프롬프트 · 흑백판</strong><div class="cmd long"><code>Animate the exact characters and sequential panels into a full-screen hand-drawn anime, 5 seconds vertical. 0–1s close-ups of the short black-haired man's cool narrow eyes and the woman's shy soft eyes beneath long loose black hair. Wind lifts her hair. 1–3s they leap from opposite tiled roofs toward the astronomical clock tower, camera diving with them. 3–5s blades cross once in midair, sparks burst into slow motion, fabric and hair keep moving. Fluid character animation, expressive monochrome ink, consistent faces and outfits. No lettering or panel borders.</code><button type="button">복사</button></div></div></li>
+        <li><b class="n">3</b><div><strong>실제로 쓴 프롬프트 · 컬러판</strong><div class="cmd long"><code>FULL COLOR anime, not black and white. Animate the exact characters and colors of the start frame into a vivid full-color hand-drawn TV anime, 5 seconds vertical. 0–1s close-ups of the short black-haired man's cool narrow gray eyes, dark green cloak and white cravat, and the woman's shy soft brown eyes and pink-blushed cheeks beneath straight bangs and long loose black hair. Wind lifts her hair. 1–3s they leap from opposite orange-red tiled roofs toward the cream stone bell tower under a bright blue sky with white clouds, camera diving with them, grappling wires trailing. 3–5s blades cross once in midair, glowing white-gold sparks and orange roof tile fragments burst into slow motion, green cloak, brown jackets and black hair keep moving. Fluid character animation, rich saturated cel-shaded colors exactly matching the start frame, consistent faces and outfits (brown scout jackets, white trousers, brown leather belts). No grayscale, no monochrome, no lettering, no sound-effect text, no panel borders.</code><button type="button">복사</button></div><p>"monochrome ink"가 들어가면 흑백으로 나와요. 컬러로 뽑을 땐 맨 앞·맨 뒤에 색 얘기를 박아 두세요.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="win">
+    <div class="bar"><i></i><i></i><i></i><span>STEP 4 · 클링 4.5로 애니 생성</span></div>
+    <div class="bd">
+      <ol class="steps">
+        <li><b class="n">1</b><div><strong>시작 프레임에 만화 컷 올리기</strong><p>STEP 2에서 얼굴 바꾼 컷(또는 페이지)을 첫 화면으로 넣어요.</p></div></li>
+        <li><b class="n">2</b><div><strong>STEP 3 프롬프트 붙여 넣고 생성</strong><p>처음엔 480p로 싸게 뽑아 움직임을 보고, 마음에 들면 1080p로 다시 뽑으세요.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>알아 두면 좋아요</span></div>
+    <div class="bd">
+      <ul class="note">
+        <li>"AI로 딸깍"도 뜯어보면 <b>툴마다 잘하는 게 달라요</b>. 그리기는 아스트라, 얼굴은 나노바나나, 움직임은 클링.</li>
+        <li>기존 만화·애니 캐릭터로 만든 건 <b>개인 재미용</b>으로만 쓰세요. 광고·판매에 쓰면 저작권 문제가 생길 수 있어요.</li>
+        <li><span class="ex">예시</span> 표시가 있는 프롬프트는 제가 쓴 말을 정리한 예시예요. 그대로 써도 되고 장면에 맞게 바꿔도 돼요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="foot">다음 편: 아스트라 6.3 vs 클로드 오퍼스, 같은 조건으로 붙여 봐요 📌 · 인스타 <a href="https://www.instagram.com/imdanimo/">@imdanimo</a></p>
+</main>
+<script>
+document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}));
+</script>
+</body>
+</html>

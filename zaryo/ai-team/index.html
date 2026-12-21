@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="color-scheme" content="light only">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 3대장 한 팀 세팅 · 클로드+GPT+제미나이 · @imdanimo</title>
+<meta name="description" content="클로드 코드 안에서 GPT·제미나이를 같이 부르는 4단계 세팅">
+<meta property="og:title" content="AI 3대장 한 팀 세팅 4단계">
+<meta property="og:description" content="클로드 하나로 GPT·제미나이까지 부르기">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light only;--bg:#FCF0F2;--dot:#f2d6dd;--card:#FCFCF0;--ink:#2B2B2B;--soft:#666666;--lime:#C8F04B;--pink:#F0CCD8;--mint:#D8E4E4;--lav:#DCEBD6;--butter:#F0E4B4}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg) radial-gradient(var(--dot) 1.6px,transparent 1.7px) 0 0/18px 18px;color:var(--ink);font:17px/1.6 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 60px}
+.tag{display:inline-block;background:#22301A;color:var(--lime);font-weight:800;font-size:14px;padding:3px 10px;border-radius:6px;margin-bottom:12px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.12;letter-spacing:-.03em;font-weight:900;margin:0 0 12px;text-wrap:balance}
+h1 mark{background:var(--lime);color:#2B2B2B;padding:0 .15em;border-radius:6px}
+.lead{color:var(--soft);margin:0 0 26px}
+.win{background:var(--card);border:2.5px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);overflow:hidden;margin:0 0 26px}
+.bar{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:2.5px solid var(--ink);background:var(--pink);font-weight:800;font-size:15px}
+.bar i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);display:inline-block}
+.bar i:nth-child(2){background:var(--butter)}.bar i:nth-child(3){background:var(--mint)}
+.bar span{margin-left:6px}
+.mint .bar{background:var(--mint)}.lav .bar{background:var(--lav)}.butter .bar{background:var(--butter)}
+.bd{padding:16px 18px 18px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px}
+.n{background:var(--lime);color:#2B2B2B;border:2px solid var(--ink);border-radius:8px;padding:0 9px;font-weight:900;height:max-content}
+.steps strong{display:block;font-size:18px}
+.steps p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.cmd{display:flex;align-items:center;gap:8px;margin-top:8px;background:#2B2B2B;color:#FCFCF0;border-radius:10px;padding:10px 10px 10px 14px;font:600 15px/1.4 ui-monospace,Menlo,monospace}
+.cmd code{flex:1;overflow-wrap:anywhere}
+.cmd button{flex:0 0 auto;font:800 14px Pretendard,system-ui,sans-serif;color:#2B2B2B;background:var(--lime);border:2px solid #2B2B2B;border-radius:8px;padding:7px 12px;min-height:40px;cursor:pointer}
+.alt{margin-top:10px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1.5px solid color-mix(in srgb,var(--ink) 18%,transparent);padding:9px 6px;text-align:left;vertical-align:top}
+th{font-weight:900}
+td b{white-space:nowrap}
+.say{display:grid;gap:12px}
+.say .it{border:2px solid var(--ink);border-radius:10px;background:var(--bg);padding:12px 14px}
+.say .it h3{margin:0 0 6px;font-size:16px}
+.say .it .cmd{margin:6px 0 8px}
+.say .it p{margin:0;font-size:15px;color:var(--soft)}
+ul.note{margin:0;padding-left:20px;display:grid;gap:6px}
+.foot{font-size:14px;color:var(--soft);text-align:center;margin-top:30px}
+a{color:inherit}
+.hero{display:block;width:100%;max-height:68vh;object-fit:cover;object-position:center 30%;border:2px solid var(--ink);border-radius:14px;margin:0 0 18px}
+.cmd.long code{white-space:pre-wrap;font-size:13.5px;line-height:1.5}
+.cmd.long{align-items:flex-start}
+.ex{display:inline-block;background:var(--butter);border:1.5px solid var(--ink);border-radius:6px;font-size:12px;font-weight:800;padding:0 6px;margin-left:6px;vertical-align:2px}
+.warn{color:#B4234A;font-weight:800}
+</style>
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body><a class="zr-back" href="../../index.html#zaryo">← 자료실로</a>
+<main class="wrap">
+  <div class="tag">@imdanimo · 댓글 '세팅'</div>
+  <h1>클로드·GPT·제미나이<br><mark>한 팀으로 쓰는 4단계</mark></h1>
+  <p class="lead">고민하지 말고 셋 다 한 번에 쓰세요. <b>클로드 코드</b> 안에서 GPT와 제미나이를 불러 쓰게 만드는 세팅이에요. 맥 터미널 기준이에요.</p>
+  <img class="hero" src="hero.jpg" alt="AI 3대장 한 팀 릴스 장면">
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>한눈에 보기</span></div>
+    <div class="bd"><table>
+      <tr><th>단계</th><th>할 일</th></tr>
+      <tr><td><b>STEP 1</b></td><td>클로드 안에서 GPT(코덱스) 부르기</td></tr>
+      <tr><td><b>STEP 2</b></td><td>제미나이 연결 · 구글 안티그래비티 CLI</td></tr>
+      <tr><td><b>STEP 3</b></td><td>역할 분리 · 누가 뭘 잘하나</td></tr>
+      <tr><td><b>STEP 4</b></td><td>전역 지침(CLAUDE.md)에 선언</td></tr>
+    </table></div>
+  </section>
+
+  <section class="win mint">
+    <div class="bar"><i></i><i></i><i></i><span>STEP 1 · 클로드 안에서 GPT 부르기</span></div>
+    <div class="bd"><ol class="steps">
+      <li><b class="n">1</b><div><strong>코덱스(GPT) 설치</strong><p>이미 깔려 있으면 건너뛰세요.</p><div class="cmd"><code>npm install -g @openai/codex</code><button type="button">복사</button></div></div></li>
+      <li><b class="n">2</b><div><strong>ChatGPT 계정으로 로그인</strong><div class="cmd"><code>codex login</code><button type="button">복사</button></div></div></li>
+      <li><b class="n">3</b><div><strong>잘 되는지 확인</strong><p>답이 나오면 클로드도 터미널에서 똑같이 코덱스를 불러 쓸 수 있어요.</p><div class="cmd"><code>codex exec --skip-git-repo-check "안녕, 한 줄로 자기소개 해 줘"</code><button type="button">복사</button></div><p class="alt"><span class="warn">바뀐 점 (12/19)</span> 영상 속 <code>claude mcp add codex -- codex mcp-server</code>는 이제 안 돼요. 코덱스에서 mcp-server 기능이 없어졌어요. 대신 클로드가 <b>codex exec</b>로 직접 부르면 돼요 (STEP 4 지침에 넣어 둬요).</p></div></li>
+    </ol></div>
+  </section>
+
+  <section class="win butter">
+    <div class="bar"><i></i><i></i><i></i><span>STEP 2 · 제미나이 연결</span></div>
+    <div class="bd">
+      <p style="margin:0 0 14px">제미나이는 <b>구독이랑 API 요금이 따로</b>예요. API로 쓰면 돈이 계속 나가요. 그래서 <b>구글 코딩 툴 안티그래비티</b>로 돌아가는 방법이에요.</p>
+      <ol class="steps">
+      <li><b class="n">1</b><div><strong>안티그래비티 CLI 설치</strong><div class="cmd"><code>brew install --cask antigravity-cli</code><button type="button">복사</button></div></div></li>
+      <li><b class="n">2</b><div><strong>구글 계정으로 로그인</strong><div class="cmd"><code>agy login</code><button type="button">복사</button></div></div></li>
+      <li><b class="n">3</b><div><strong>잘 되는지 확인</strong><p>답이 나오면 클로드도 똑같이 불러 쓸 수 있어요.</p><div class="cmd"><code>agy -p "안녕, 한 줄로 자기소개 해 줘"</code><button type="button">복사</button></div></div></li>
+    </ol></div>
+  </section>
+
+  <section class="win">
+    <div class="bar"><i></i><i></i><i></i><span>STEP 3 · 역할 분리 (제 기준)</span></div>
+    <div class="bd"><table>
+      <tr><th>AI</th><th>맡기는 일</th></tr>
+      <tr><td><b>제미나이</b></td><td>글쓰기 · 릴스 대본 · 이미지 생성(나노바나나)</td></tr>
+      <tr><td><b>클로드</b></td><td>영상 편집 · 전반적인 업무 총괄 · 일 나눠 맡기기</td></tr>
+      <tr><td><b>GPT</b></td><td>검토 · 팩트 체크 (가벼운 GPT-6 Luna는 값이 싸서 여러 번 돌리기 좋아요)</td></tr>
+    </table><p class="alt" style="color:var(--soft)">써 보고 각자 잘 맞는 쪽으로 바꾸면 돼요.</p><p class="alt"><span class="warn">고친 점 (12/19)</span> 영상에서 "GPT는 비싸서 검토용"이라고 했는데, 공식 단가를 다시 보니 같은 등급끼리는 클로드와 GPT 값이 똑같았어요. 아래 '직접 재 본 비용'을 보세요.</p></div>
+  </section>
+
+  <section class="win mint">
+    <div class="bar"><i></i><i></i><i></i><span>STEP 4 · 전역 지침에 선언</span></div>
+    <div class="bd"><ol class="steps">
+      <li><b class="n">1</b><div><strong>전역 지침 파일 열기</strong><p>모든 프로젝트에 적용되는 클로드 지침 파일이에요.</p><div class="cmd"><code>mkdir -p ~/.claude && touch ~/.claude/CLAUDE.md && open -e ~/.claude/CLAUDE.md</code><button type="button">복사</button></div></div></li>
+      <li><b class="n">2</b><div><strong>맨 아래에 붙여 넣고 저장</strong><div class="cmd long"><code># AI 역할 분리<br>- 대본·글쓰기는 제미나이한테 맡긴다. 터미널에서 agy -p "요청 내용" 으로 부른다.<br>- 검토는 GPT(코덱스)한테 맡긴다. 터미널에서 codex exec --skip-git-repo-check "요청 내용" &lt; /dev/null 로 부른다.<br>- 편집·전반적인 업무는 클로드가 직접 한다.<br>- 일을 받으면 먼저 이 역할대로 나눠 맡기고, 결과를 모아 클로드가 마무리한다.</code><button type="button">복사</button></div></div></li>
+      <li><b class="n">3</b><div><strong>클로드 코드 다시 켜고 일 시키기</strong><p>"나 이번에 릴스 만들고 싶어" 하면 대본은 제미나이, 검토는 코덱스, 편집은 클로드가 알아서 나눠서 해요.</p></div></li>
+    </ol></div>
+  </section>
+
+  <section class="win butter">
+    <div class="bar"><i></i><i></i><i></i><span>직접 재 본 비용 · 같은 일, 같은 가격대 (12/19)</span></div>
+    <div class="bd">
+      <p style="margin:0 0 12px">1,026자 릴스 대본 검토를 <b>클로드 코드</b>와 <b>코덱스</b>에 똑같이 2번씩 시켰어요. 공식 정가로 계산한 API 비용이에요. 품질 비교는 아니에요.</p>
+      <table>
+        <tr><th>100만 토큰당 (입력/출력)</th><th>클로드 (1회 · 2회)</th><th>GPT (1회 · 2회)</th></tr>
+        <tr><td><b>$8 / $40</b></td><td>Fable 5.2<br>$1.18 · $0.74</td><td>GPT-6.3 Astra<br>$0.48 · $0.42</td></tr>
+        <tr><td><b>$4/$20 vs $8/$40</b></td><td>Opus 5.5<br>$0.22 · $0.59</td><td>GPT-6.2 Astra<br>$0.49 · $0.49</td></tr>
+        <tr><td><b>$2 / $10</b></td><td>Sonnet 5.5<br>$0.19 · $0.19</td><td>GPT-6.2 Sol<br>$0.11 · $0.02</td></tr>
+        <tr><td><b>$0.10 / $0.50</b></td><td>Haiku 5.5<br>$0.011 · $0.011</td><td>GPT-6 Luna<br>$0.006 · $0.006</td></tr>
+      </table>
+      <ul class="note" style="margin-top:12px">
+        <li><b>단가는 같은데 비용이 다른 이유:</b> 대본은 1천 자인데 실제 입력은 4~6만 토큰이었어요. CLI가 지침·도구 설명을 같이 보내요.</li>
+        <li>클로드 코드는 그 입력을 <b>1시간 캐시로 새로 저장</b>해요(Fable 1회 67,847토큰). 저장값은 입력가의 2배예요. 대신 다음에 다시 읽을 땐 훨씬 싸요.</li>
+        <li>답 길이도 달랐어요. 출력(생각 포함) Fable 2,459 vs Astra 688 토큰.</li>
+        <li>Opus는 단가가 GPT-6.2 Astra의 절반인데, 캐시가 남아 있을 땐 $0.22, 없을 땐 $0.59였어요. 같은 모델도 언제 돌리냐에 따라 달라요.</li>
+        <li>GPT는 캐시를 읽는 양이 그때그때 달랐어요. Sol 2회차는 60,465토큰 중 60,160을 캐시로 읽어서 $0.02.</li>
+        <li><b>구독(앱)으로 쓰면</b> 이건 돈이 아니라 <b>사용 한도</b>가 줄어드는 거예요. 숨은 토큰이 많을수록 한도가 빨리 차요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>셋 다 쓸 때 플랜 고르기 (12/19 한국 공식 페이지)</span></div>
+    <div class="bd">
+      <table>
+        <tr><th></th><th>클로드</th><th>ChatGPT</th><th>구글 AI</th></tr>
+        <tr><td><b>가벼움</b></td><td>-</td><td>Go ₩13,000</td><td>Plus ₩7,500</td></tr>
+        <tr><td><b>기본</b></td><td>Pro $22</td><td>Plus ₩29,000</td><td>Pro ₩29,000</td></tr>
+        <tr><td><b>많이</b></td><td>Max $110<br><span style="color:var(--soft)">Pro의 5배</span></td><td>Pro 최저 ₩159,000<br><span style="color:var(--soft)">사용량 3단계</span></td><td>Ultra 최저 ₩119,000</td></tr>
+        <tr><td><b>제일 많이</b></td><td>Ultra $220<br><span style="color:var(--soft)">주간 Pro의 10배</span></td><td>-</td><td>-</td></tr>
+      </table>
+      <p class="alt" style="color:var(--soft)">클로드는 달러(부가세 10% 포함), 나머지는 원화 표시 그대로예요. 가격은 바뀔 수 있으니 결제 전에 공식 페이지를 꼭 다시 보세요.</p>
+      <ol class="steps" style="margin-top:12px">
+        <li><b class="n">1</b><div><strong>셋 다 기본 플랜으로 2주</strong><p>어디서 한도가 먼저 차는지 봐요.</p></div></li>
+        <li><b class="n">2</b><div><strong>제일 자주 막히는 하나만 올리기</strong><p>메인으로 쓰는 AI에만 돈을 몰아요. 나머지는 기본이면 충분해요.</p></div></li>
+        <li><b class="n">3</b><div><strong>가끔 막히면 추가 크레딧</strong><p>코덱스·구글은 추가 크레딧을 팔아요. 플랜을 올리는 것보다 쌀 수 있어요.</p></div></li>
+      </ol>
+      <p class="alt">예) 클로드로 총괄·편집을 하면 <b>클로드 Max + ChatGPT Plus + 구글 AI Pro</b>.</p>
+    </div>
+  </section>
+
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>안 될 때</span></div>
+    <div class="bd"><ul class="note">
+      <li><b>command not found: npm</b> → Node.js를 먼저 설치하세요 (nodejs.org).</li>
+      <li><b>command not found: brew</b> → Homebrew를 먼저 설치하세요 (brew.sh).</li>
+      <li>설치 뒤엔 <b>터미널을 껐다 켜고</b> 다시 해 보세요.</li>
+    </ul></div>
+  </section>
+  <p class="foot">@imdanimo · <a href="https://danimonoop-stack.github.io/imdanimo-guide/links/">AI 서랍 전체 보기</a></p>
+</main>
+<script>
+document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',()=>{const t=b.previousElementSibling.innerText;navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)})}));
+</script>
+</body>
+</html>

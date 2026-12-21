@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="color-scheme" content="light only">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클로드 스킬 만드는 법 · @imdanimo</title>
+<meta name="description" content="클로드 비밀 스킬은 없어요. 말 한마디로 내 스킬을 만드는 법">
+<meta property="og:title" content="클로드 스킬 만드는 법 · @imdanimo">
+<meta property="og:description" content="스킬 = 클로드한테 주는 내 일 설명서. 말 한마디로 만들어요.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light only;--bg:#FCF0F2;--dot:#f2d6dd;--card:#FCFCF0;--ink:#2B2B2B;--soft:#666666;--lime:#C8F04B;--pink:#F0CCD8;--mint:#D8E4E4;--lav:#DCEBD6;--butter:#F0E4B4}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg) radial-gradient(var(--dot) 1.6px,transparent 1.7px) 0 0/18px 18px;color:var(--ink);font:17px/1.6 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 60px}
+.tag{display:inline-block;background:#22301A;color:var(--lime);font-weight:800;font-size:14px;padding:3px 10px;border-radius:6px;margin-bottom:12px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.12;letter-spacing:-.03em;font-weight:900;margin:0 0 12px;text-wrap:balance}
+h1 mark{background:var(--lime);color:#2B2B2B;padding:0 .15em;border-radius:6px}
+.lead{color:var(--soft);margin:0 0 26px}
+.win{background:var(--card);border:2.5px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);overflow:hidden;margin:0 0 26px}
+.bar{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:2.5px solid var(--ink);background:var(--pink);font-weight:800;font-size:15px}
+.bar i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);display:inline-block}
+.bar i:nth-child(2){background:var(--butter)}.bar i:nth-child(3){background:var(--mint)}
+.bar span{margin-left:6px}
+.mint .bar{background:var(--mint)}.lav .bar{background:var(--lav)}.butter .bar{background:var(--butter)}
+.bd{padding:16px 18px 18px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px}
+.n{background:var(--lime);color:#2B2B2B;border:2px solid var(--ink);border-radius:8px;padding:0 9px;font-weight:900;height:max-content}
+.steps strong{display:block;font-size:18px}
+.steps p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.cmd{display:flex;align-items:center;gap:8px;margin-top:8px;background:#2B2B2B;color:#FCFCF0;border-radius:10px;padding:10px 10px 10px 14px;font:600 15px/1.4 ui-monospace,Menlo,monospace}
+.cmd code{flex:1;overflow-wrap:anywhere}
+.cmd button{flex:0 0 auto;font:800 14px Pretendard,system-ui,sans-serif;color:#2B2B2B;background:var(--lime);border:2px solid #2B2B2B;border-radius:8px;padding:7px 12px;min-height:40px;cursor:pointer}
+.alt{margin-top:10px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1.5px solid color-mix(in srgb,var(--ink) 18%,transparent);padding:9px 6px;text-align:left;vertical-align:top}
+th{font-weight:900}
+td b{white-space:nowrap}
+.say{display:grid;gap:12px}
+.say .it{border:2px solid var(--ink);border-radius:10px;background:var(--bg);padding:12px 14px}
+.say .it h3{margin:0 0 6px;font-size:16px}
+.say .it .cmd{margin:6px 0 8px}
+.say .it p{margin:0;font-size:15px;color:var(--soft)}
+ul.note{margin:0;padding-left:20px;display:grid;gap:6px}
+.foot{font-size:14px;color:var(--soft);text-align:center;margin-top:30px}
+a{color:inherit}
+.hero{display:block;width:100%;max-height:68vh;object-fit:cover;object-position:center 30%;border:2px solid var(--ink);border-radius:14px;margin:0 0 18px}
+</style>
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body><a class="zr-back" href="../../index.html#zaryo">← 자료실로</a>
+<main class="wrap">
+  <div class="tag">@imdanimo · 클로드 튜토리얼 EP.01</div>
+  <h1>클로드 비밀 스킬? 없어요.<br><mark>님도 말 한마디로</mark> 만들 수 있어요</h1>
+  <p class="lead">어렵게 생각하지 마세요. 스킬은 <b>클로드한테 써 주는 '늘 하던 대로' 메모</b>예요.</p>
+
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>스킬이 뭐예요? 한 번에 이해하기</span></div>
+    <div class="bd">
+      <div class="say">
+        <div class="it"><h3>💇 단골 미용실</h3><p>처음 간 미용실에선 "앞머리는 눈썹까지, 옆은 귀 덮게…" 하나하나 설명해야 하죠. 단골집은 <b>"늘 하던 대로요"</b> 한마디면 끝나요. 원장님 수첩에 내 스타일이 적혀 있으니까요.</p></div>
+        <div class="it"><h3>📒 스킬 = 그 수첩</h3><p>클로드도 처음엔 내 방식을 몰라요. 그래서 매번 설명해야 했죠. <b>내 방식을 수첩에 한 번 적어 두는 것</b>, 그게 스킬이에요. 그다음부턴 "보고서 써 줘"만 해도 수첩을 꺼내 보고 내 방식대로 써요.</p></div>
+        <div class="it"><h3>🔒 비밀 기술 아니에요</h3><p>누가 숨겨 둔 특별한 기능이 아니라, <b>내가 직접 적는 메모</b>예요. 글을 몰라도 돼요. 클로드한테 말로 하면 대신 적어 줘요.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="win">
+    <div class="bar"><i></i><i></i><i></i><span>스킬 만드는 법 · 3단계</span></div>
+    <div class="bd">
+      <ol class="steps">
+        <li><b class="n">1</b><div><strong>클로드한테 이렇게 말하기</strong><div class="cmd"><code>내 보고서 쓰는 방식으로 스킬 만들어 줘</code><button type="button">복사</button></div><p>보고서 대신 메일, 회의록 등 내가 자주 하는 일로 바꿔도 돼요.</p></div></li>
+        <li><b class="n">2</b><div><strong>클로드가 물어보면 답하기</strong><p>클로드가 "개요는 몇 줄로 할까요?", "숫자는 꼭 넣을까요?"처럼 물어봐요. 미용실에서 원하는 스타일 말하듯 편하게 답하면 돼요.</p></div></li>
+        <li><b class="n">3</b><div><strong>다 만들어지면 스킬 켜기</strong><p>클로드가 "스킬 만들었어요" 하면 저장하고 켜 주세요. 어디 있는지 모르겠으면 클로드 왼쪽 메뉴 <b>Customize → Skills</b>에서 볼 수 있어요.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="win mint">
+    <div class="bar"><i></i><i></i><i></i><span>이런 걸 스킬로 만들면 편해요</span></div>
+    <div class="bd">
+      <div class="say">
+        <div class="it"><h3>📝 보고서 쓰는 방식</h3><p>개요는 3줄, 숫자 꼭 넣기, 미사여구 빼기, 초등학생도 이해하게</p></div>
+        <div class="it"><h3>✉️ 메일 틀</h3><p>인사말은 이렇게 시작, 마지막 서명은 이렇게</p></div>
+        <div class="it"><h3>🗒️ 회의록 양식</h3><p>우리 팀 양식 그대로: 참석자 · 결정한 것 · 할 일</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="win butter">
+    <div class="bar"><i></i><i></i><i></i><span>알아 두면 좋아요</span></div>
+    <div class="bd">
+      <ul class="note">
+        <li>클로드 설정에서 <b>코드 실행</b> 기능이 켜져 있어야 스킬을 쓸 수 있어요. 잘 모르겠으면 클로드한테 "스킬 쓰려면 뭘 켜야 해?"라고 물어보세요.</li>
+        <li>워드·PPT·엑셀·PDF 만들기 스킬은 처음부터 들어 있어요.</li>
+        <li>스킬은 '필요할 때 꺼내 읽는 설명서'예요. 결과가 이상하면 "스킬 이 부분 고쳐 줘"라고 말해서 다듬으면 돼요.</li>
+        <li>남이 만든 스킬은 믿을 수 있는 곳에서 받은 것만 쓰세요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="foot">RPG처럼 1단계부터 10단계까지 클로드 튜토리얼 만드는 중 🎮 · 인스타 <a href="https://www.instagram.com/imdanimo/">@imdanimo</a><br>출처: Anthropic 공식 도움말 (What are Skills? · How to create custom skills), 2026-12-09 확인</p>
+</main>
+<script>
+document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}));
+</script>
+</body>
+</html>

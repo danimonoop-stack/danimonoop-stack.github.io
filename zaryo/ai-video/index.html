@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="color-scheme" content="light only">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>누워서 편집 · AI 영상 프롬프트 5개 · @imdanimo</title>
+<meta name="description" content="클로드·ChatGPT에 그대로 붙여 넣는 세로 영상 장면 프롬프트 5개">
+<meta property="og:title" content="누워서 편집 · AI 영상 프롬프트 5개">
+<meta property="og:description" content="복사해서 그대로 쓰는 장면 프롬프트 5개">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light only;--bg:#FCF0F2;--dot:#f2d6dd;--card:#FCFCF0;--ink:#2B2B2B;--soft:#666666;--lime:#C8F04B;--pink:#F0CCD8;--mint:#D8E4E4;--lav:#DCEBD6;--butter:#F0E4B4}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg) radial-gradient(var(--dot) 1.6px,transparent 1.7px) 0 0/18px 18px;color:var(--ink);font:17px/1.6 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 60px}
+.tag{display:inline-block;background:#22301A;color:var(--lime);font-weight:800;font-size:14px;padding:3px 10px;border-radius:6px;margin-bottom:12px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.12;letter-spacing:-.03em;font-weight:900;margin:0 0 12px;text-wrap:balance}
+h1 mark{background:var(--lime);color:#2B2B2B;padding:0 .15em;border-radius:6px}
+.lead{color:var(--soft);margin:0 0 26px}
+.win{background:var(--card);border:2.5px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);overflow:hidden;margin:0 0 26px}
+.bar{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:2.5px solid var(--ink);background:var(--pink);font-weight:800;font-size:15px}
+.bar i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);display:inline-block}
+.bar i:nth-child(2){background:var(--butter)}.bar i:nth-child(3){background:var(--mint)}
+.bar span{margin-left:6px}
+.mint .bar{background:var(--mint)}.lav .bar{background:var(--lav)}.butter .bar{background:var(--butter)}
+.bd{padding:16px 18px 18px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px}
+.n{background:var(--lime);color:#2B2B2B;border:2px solid var(--ink);border-radius:8px;padding:0 9px;font-weight:900;height:max-content}
+.steps strong{display:block;font-size:18px}
+.steps p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.cmd{display:flex;align-items:center;gap:8px;margin-top:8px;background:#2B2B2B;color:#FCFCF0;border-radius:10px;padding:10px 10px 10px 14px;font:600 15px/1.4 ui-monospace,Menlo,monospace}
+.cmd code{flex:1;overflow-wrap:anywhere}
+.cmd button{flex:0 0 auto;font:800 14px Pretendard,system-ui,sans-serif;color:#2B2B2B;background:var(--lime);border:2px solid #2B2B2B;border-radius:8px;padding:7px 12px;min-height:40px;cursor:pointer}
+.alt{margin-top:10px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1.5px solid color-mix(in srgb,var(--ink) 18%,transparent);padding:9px 6px;text-align:left;vertical-align:top}
+th{font-weight:900}
+td b{white-space:nowrap}
+.say{display:grid;gap:12px}
+.say .it{border:2px solid var(--ink);border-radius:10px;background:var(--bg);padding:12px 14px}
+.say .it h3{margin:0 0 6px;font-size:16px}
+.say .it .cmd{margin:6px 0 8px}
+.say .it p{margin:0;font-size:15px;color:var(--soft)}
+ul.note{margin:0;padding-left:20px;display:grid;gap:6px}
+.foot{font-size:14px;color:var(--soft);text-align:center;margin-top:30px}
+a{color:inherit}
+.hero{display:block;width:100%;max-height:68vh;object-fit:cover;object-position:center 30%;border:2px solid var(--ink);border-radius:14px;margin:0 0 18px}
+.cmd.long code{white-space:pre-wrap;font-size:13.5px;line-height:1.5}
+.cmd.long{align-items:flex-start}
+.ex{display:inline-block;background:var(--butter);border:1.5px solid var(--ink);border-radius:6px;font-size:12px;font-weight:800;padding:0 6px;margin-left:6px;vertical-align:2px}
+.warn{color:#B4234A;font-weight:800}
+</style>
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body><a class="zr-back" href="../../index.html#zaryo">← 자료실로</a>
+<main class="wrap">
+  <div class="tag">@imdanimo · 누워서 편집 · AI 영상 프롬프트</div>
+  <h1>누워서 편집<br><mark>AI 영상 프롬프트 5개</mark></h1>
+  <p class="lead"><b>클로드나 ChatGPT</b>에 그대로 붙여 넣으면 움직이는 장면이 나와요. 유료 영상 툴 없이 돼요. 1→5 순서대로 화면 녹화해서 이으면 한 편이 돼요.</p>
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>한눈에 보기</span></div>
+    <div class="bd"><table><tr><th>순서</th><th>장면</th><th>길이</th></tr><tr><td><b>장면 1</b></td><td>훅 · 누워서 폰만 보는 모습</td><td>5초</td></tr><tr><td><b>장면 2</b></td><td>노트북이 혼자 편집</td><td>5초</td></tr><tr><td><b>장면 3</b></td><td>힐끗 보고 웃기</td><td>5초</td></tr><tr><td><b>장면 4</b></td><td>흑백 → 컬러로 바뀌는 방</td><td>5초</td></tr><tr><td><b>장면 5</b></td><td>마무리 · 완성 영상 보며 만족</td><td>5초</td></tr></table></div>
+  </section>
+  <section class="win mint">
+    <div class="bar"><i></i><i></i><i></i><span>장면 1 · 훅 · 누워서 폰만 보는 모습</span></div>
+    <div class="bd"><ol class="steps"><li><b class="n">1</b><div><strong>클로드나 ChatGPT에 그대로 붙여 넣기</strong><div class="cmd long"><code>세로 9:16(1080×1920) 5초짜리 움직이는 장면을 HTML 파일 하나로 만들어 줘. 자동 재생·무한 반복, 화면 녹화하면 바로 릴스 클립으로 쓸 수 있게. 글자는 넣지 말고, 색은 민트(#6CFFF7)·흰색·연분홍으로 귀엽고 깔끔하게. 사람은 동그란 얼굴의 단순한 캐릭터로 그려 줘.<br><br>장면: 밤, 하얀 침대를 위에서 내려다본 모습. 잠옷 입은 캐릭터가 누워서 폰을 얼굴 위로 들고 심심한 표정. 스탠드 불빛이 은은하게 깜빡이고, 화면이 아주 천천히 돈다.</code><button type="button">복사</button></div></div></li></ol></div>
+  </section>
+  <section class="win butter">
+    <div class="bar"><i></i><i></i><i></i><span>장면 2 · 노트북이 혼자 편집</span></div>
+    <div class="bd"><ol class="steps"><li><b class="n">2</b><div><strong>클로드나 ChatGPT에 그대로 붙여 넣기</strong><div class="cmd long"><code>세로 9:16(1080×1920) 5초짜리 움직이는 장면을 HTML 파일 하나로 만들어 줘. 자동 재생·무한 반복, 화면 녹화하면 바로 릴스 클립으로 쓸 수 있게. 글자는 넣지 말고, 색은 민트(#6CFFF7)·흰색·연분홍으로 귀엽고 깔끔하게. 사람은 동그란 얼굴의 단순한 캐릭터로 그려 줘.<br><br>장면: 침대 위에 열린 노트북 클로즈업. 화면 속 편집 타임라인에서 영상 조각이 혼자 싹둑 잘리고, 자막 칸이 톡톡 튀어나온다. 민트 빛이 숨 쉬듯 퍼졌다 줄었다 한다. 키보드는 아무도 안 누른다.</code><button type="button">복사</button></div></div></li></ol></div>
+  </section>
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>장면 3 · 힐끗 보고 웃기</span></div>
+    <div class="bd"><ol class="steps"><li><b class="n">3</b><div><strong>클로드나 ChatGPT에 그대로 붙여 넣기</strong><div class="cmd long"><code>세로 9:16(1080×1920) 5초짜리 움직이는 장면을 HTML 파일 하나로 만들어 줘. 자동 재생·무한 반복, 화면 녹화하면 바로 릴스 클립으로 쓸 수 있게. 글자는 넣지 말고, 색은 민트(#6CFFF7)·흰색·연분홍으로 귀엽고 깔끔하게. 사람은 동그란 얼굴의 단순한 캐릭터로 그려 줘.<br><br>장면: 옆으로 누운 캐릭터가 옆에서 빛나는 노트북을 힐끗 본다. 눈이 동그래졌다가 씩 웃는다. 얼굴에 민트 빛이 비친다. 화면이 살짝 흔들리는 손으로 든 느낌.</code><button type="button">복사</button></div></div></li></ol></div>
+  </section>
+  <section class="win mint">
+    <div class="bar"><i></i><i></i><i></i><span>장면 4 · 흑백 → 컬러로 바뀌는 방</span></div>
+    <div class="bd"><ol class="steps"><li><b class="n">4</b><div><strong>클로드나 ChatGPT에 그대로 붙여 넣기</strong><div class="cmd long"><code>세로 9:16(1080×1920) 5초짜리 움직이는 장면을 HTML 파일 하나로 만들어 줘. 자동 재생·무한 반복, 화면 녹화하면 바로 릴스 클립으로 쓸 수 있게. 글자는 넣지 말고, 색은 민트(#6CFFF7)·흰색·연분홍으로 귀엽고 깔끔하게. 사람은 동그란 얼굴의 단순한 캐릭터로 그려 줘.<br><br>장면: 아늑한 방이 처음엔 흑백. 가운데 흰 빛줄이 번쩍하더니 화면이 좌우로 갈라지며 연분홍·민트 컬러 방이 드러난다. 노트북 화면에서 색이 퍼져 나가는 느낌.</code><button type="button">복사</button></div></div></li></ol></div>
+  </section>
+  <section class="win ">
+    <div class="bar"><i></i><i></i><i></i><span>장면 5 · 마무리 · 완성 영상 보며 만족</span></div>
+    <div class="bd"><ol class="steps"><li><b class="n">5</b><div><strong>클로드나 ChatGPT에 그대로 붙여 넣기</strong><div class="cmd long"><code>세로 9:16(1080×1920) 5초짜리 움직이는 장면을 HTML 파일 하나로 만들어 줘. 자동 재생·무한 반복, 화면 녹화하면 바로 릴스 클립으로 쓸 수 있게. 글자는 넣지 말고, 색은 민트(#6CFFF7)·흰색·연분홍으로 귀엽고 깔끔하게. 사람은 동그란 얼굴의 단순한 캐릭터로 그려 줘.<br><br>장면: 엎드린 캐릭터가 폰으로 완성된 영상을 보며 발을 동동 구르고, 카메라를 보며 엄지척. 주변에 반짝이가 톡톡 터지고, 화면이 천천히 멀어진다.</code><button type="button">복사</button></div></div></li></ol></div>
+  </section>
+  <section class="win butter">
+    <div class="bar"><i></i><i></i><i></i><span>잘 나오게 하는 팁</span></div>
+    <div class="bd"><ol class="steps">
+      <li><b class="n">1</b><div><strong>클로드에서</strong><p>붙여 넣으면 옆 창(아티팩트)에 바로 움직이는 장면이 떠요. 그걸 폰·맥으로 <b>화면 녹화</b>하면 클립 완성.</p></div></li>
+      <li><b class="n">2</b><div><strong>ChatGPT에서</strong><p>캔버스로 열어 <b>미리보기</b>를 누르면 움직여요. 움직이는 게 어려우면 맨 앞을 <code>이 장면을 세로 그림 한 장으로 그려 줘</code>로 바꾸면 그림으로 받아요.</p></div></li>
+      <li><b class="n">3</b><div><strong>마음에 안 들면</strong><p><code>더 귀엽게</code>, <code>더 천천히</code>, <code>캐릭터 더 크게</code>처럼 한마디만 더 하면 고쳐 줘요.</p></div></li>
+      <li><b class="n">4</b><div><strong>장면 바꾸기</strong><p>앞부분(세로·5초·색)은 그대로 두고 <b>장면:</b> 뒤 문장만 바꾸세요.</p></div></li>
+    </ol></div>
+  </section>
+</main>
+<script>
+document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}));
+</script>
+</body>
+</html>
