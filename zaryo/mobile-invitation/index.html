@@ -48,8 +48,10 @@ ul.note{margin:0;padding-left:20px;display:grid;gap:6px}
 .foot{font-size:14px;color:var(--soft);text-align:center;margin-top:30px}
 a{color:inherit}
 .hero{display:block;width:100%;max-height:68vh;object-fit:cover;object-position:center 30%;border:2px solid var(--ink);border-radius:14px;margin:0 0 18px}
-.long{display:block;white-space:pre-wrap;max-height:320px;overflow:auto;background:#2B2B2B;color:#FCFCF0;border-radius:10px;padding:12px 14px;font:500 13px/1.5 ui-monospace,Menlo,monospace;margin-top:8px}
+.long{display:block;white-space:pre-wrap;overflow-wrap:anywhere;background:#2B2B2B;color:#FCFCF0;border-radius:10px;padding:12px 14px;font:500 13px/1.5 ui-monospace,Menlo,monospace;margin-top:8px}
 .cpbig{margin-top:8px;font:800 14px Pretendard,system-ui,sans-serif;color:#2B2B2B;background:var(--lime);border:2px solid #2B2B2B;border-radius:8px;padding:8px 14px;min-height:40px;cursor:pointer}
+.wrap{padding-top:72px!important}
+.cmd code{white-space:normal}
 </style>
 <link rel="stylesheet" href="../theme.css">
 <style id="site-theme">/* 단 사이트 테마(검은 우주 + 연핑크 유리)로 덮어쓰기 */
@@ -155,18 +157,18 @@ STEP 4 — After the file, in Korean, max 5 short lines:
 - 다음에 바꿀 수 있는 것 (글씨·색·사진 배치·음악)
 
 Start now with STEP 1.</code><button type="button" class="cpbig big" data-t="mix">프롬프트 전체 복사</button></div></li>
-        <li><b class="n">4</b><div><strong>클로드가 체크리스트로 물어보면 번호대로 답하기</strong><p>폰트·색·사진 배치 같은 걸 한 번에 물어봐요. 저는 이렇게 답했어요.</p>
+        <li><b class="n">4</b><div><strong>클로드가 체크리스트로 물어보면 번호대로 답하기</strong><p>폰트·색·사진 배치 같은 걸 번호 목록으로 한 번에 물어봐요. 아래 틀을 복사해서 <b>○○ 자리만 내 정보로</b> 바꾸고, 나머지는 원하는 대로 고쳐 답하면 돼요. 모르겠으면 "추천대로"라고 써도 돼요.</p>
         <code class="long" id="ans">1 추천대로
 2 손글씨 제목 + 본문 명조
-3 화이트·크림
+3 화이트·크림, 포인트 브라운
 4 표지 아치, 갤러리 옆으로 넘기기
-5 신랑 다니, 신부 단이, 혼주 없음
-6 2027-01-01 13:30, 모시모시키코에떼루
+5 신랑 ○○○, 신부 ○○○ (혼주 없음)
+6 0000-00-00 00:00, ○○웨딩홀 ○○홀, 도로명 주소
 7 따뜻하게 써줘
 8 없음
-9 9장, 표지 1번
+9 사진 9장, 표지 1번
 10 넣을래
-11 꽃잎</code><button type="button" class="cpbig big" data-t="ans">답변 예시 복사</button></div></li>
+11 꽃잎</code><button type="button" class="cpbig big" data-t="ans">답변 틀 복사</button></div></li>
       </ol>
     </div>
   </section>
@@ -175,7 +177,7 @@ Start now with STEP 1.</code><button type="button" class="cpbig big" data-t="mix
     <div class="bar"><i></i><i></i><i></i><span>알아 두면 좋아요</span></div>
     <div class="bd">
       <ul class="note">
-        <li>이름·날짜·식장·주소·계좌는 <b>꼭 내 정보로</b> 바꿔 주세요. 예시 값은 지어낸 거예요.</li>
+        <li>이름·날짜·식장·주소·계좌는 <b>꼭 내 정보로</b> 넣어 주세요.</li><li>클로드뿐 아니라 ChatGPT·제미나이에도 그대로 붙여 넣어 쓸 수 있어요.</li>
         <li>사진은 photo1.jpg, photo2.jpg…처럼 이름을 붙여 index.html과 같은 폴더에 두면 돼요. 없으면 빈 칸이 대신 보여요.</li><li>완성된 파일은 폴더째 Netlify Drop이나 GitHub Pages에 올리면 무료로 링크가 생겨요.</li>
         <li>다른 청첩장의 <b>로고·문구·사진은 그대로 가져오지 마세요.</b> 좋은 점만 참고해서 섞는 거예요.</li>
         <li>"카카오톡 공유"는 폰의 공유 창으로 열리고, 안 되면 링크 복사로 넘어가게 프롬프트에 넣어 두었어요.</li>
