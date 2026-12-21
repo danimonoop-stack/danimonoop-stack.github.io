@@ -84,7 +84,7 @@ a{color:inherit}
     <div class="bar"><i></i><i></i><i></i><span>이렇게 써 보세요 · 링크 붙이고 한 줄</span></div>
     <div class="bd say">
       <div class="it"><h3>나중에 볼 영상 대신 보기</h3><div class="cmd"><code>/watch (유튜브 링크) 핵심만 5줄로 정리해 줘</code><button type="button">복사</button></div><p>41분짜리 인터뷰도 몇 분이면 정리돼요. 시간(타임스탬프)도 같이 적어 줘요.</p></div>
-      <div class="it"><h3>화면 속 숫자 찾기</h3><div class="cmd"><code>/watch (유튜브 링크) 영상에 띄운 PPT·표·광고 이미지 속 숫자만 모아 줘</code><button type="button">복사</button></div><p>말로는 안 나오고 화면에만 잠깐 뜬 숫자까지 표로 모아 줘요.</p></div>
+      <div class="it"><h3>화면 속 숫자 찾기</h3><div class="cmd"><code>/watch (유튜브 링크) 영상에 띄운 PPT·표·광고 이미지 속 숫자만 모아 줘</code><button type="button">복사</button></div><p>말로는 안 나오고 화면에만 뜬 숫자까지 표로 모아 줘요. 아주 잠깐·작게 뜬 글씨는 놓칠 수 있어요.</p></div>
       <div class="it"><h3>강의 정리</h3><div class="cmd"><code>/watch (강의 링크) 슬라이드별로 핵심 정리해 줘</code><button type="button">복사</button></div><p>교수님이 말로 안 하고 PPT에만 써 둔 내용까지 들어가요.</p></div>
       <div class="it"><h3>특정 장면 묻기</h3><div class="cmd"><code>/watch (유튜브 링크) 28분쯤 나온 화면에 뭐가 있었어?</code><button type="button">복사</button></div><p>그 시간 장면을 보고 화면 구성을 설명해 줘요.</p></div>
     </div>
@@ -94,10 +94,12 @@ a{color:inherit}
     <div class="bar"><i></i><i></i><i></i><span>알아 두기</span></div>
     <div class="bd">
       <ul class="note">
-        <li>처음 쓸 때 설정을 물어봐요. 무료 Google AI Studio 키(Gemini)를 넣으면 가장 빠르고, 키 없이 <b>local</b>을 골라도 돼요.</li>
+        <li>처음 쓸 때 설정을 물어봐요. Google AI Studio의 Gemini 키를 넣으면 가장 빠르고(무료 한도 안에서), 키 없이 <b>local</b>을 골라도 돼요.</li>
         <li>local로 쓰다가 "ffmpeg·yt-dlp가 없다"고 하면 클로드에게 "설치해 줘"라고 하면 돼요.</li>
         <li>스킬은 무료지만 긴 영상은 클로드 사용량을 더 써요.</li>
-        <li>비공개 영상·회사 영상은 local로 쓰세요(Gemini는 구글에 올렸다가 지워요).</li>
+        <li>비공개 영상·회사 영상은 local로 쓰세요(Gemini는 구글에 올렸다가 지워요). 회사 영상은 회사 규칙부터 확인하세요.</li>
+        <li>API 키는 비밀번호와 같아요. 캡처·공유하지 마세요.</li>
+        <li>영상을 못 받아 오면 링크가 공개 영상인지 확인하고, 클로드에게 "yt-dlp 업데이트해 줘"라고 해 보세요.</li>
       </ul>
     </div>
   </section>

@@ -13,3 +13,7 @@ button,.btn,[class*="btn"],[class*="copy"]{border-color:rgba(255,255,255,.3)!imp
 img,video{border-radius:16px}
 .zr-back{position:fixed;left:16px;top:16px;z-index:9999;padding:10px 18px;border-radius:999px;background:rgba(20,16,22,.92);border:1px solid rgba(255,255,255,.2);color:#fff!important;font:600 14px Pretendard,system-ui,sans-serif;text-decoration:none}
 .zr-back:hover{border-color:#ffb6d3}
+/* v52: 어두운 바탕에서 묻히던 번호·강조·버튼 글씨 살리기 */
+.n{background:#ffb6d3!important;color:#1a0f15!important;border:0!important;min-width:30px;height:30px!important;display:inline-grid;place-items:center;padding:0 8px!important;border-radius:10px!important;font-size:15px!important;box-shadow:0 0 18px rgba(255,127,182,.45)!important}
+h1 mark{background:none!important;color:#ffb6d3!important;-webkit-text-fill-color:#ffb6d3!important;padding:0!important}
+.cmd button,.big{color:#1a0f15!important;background:#ffb6d3!important;border-color:transparent!important}
