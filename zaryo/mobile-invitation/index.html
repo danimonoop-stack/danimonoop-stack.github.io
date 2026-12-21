@@ -99,6 +99,7 @@ h1 mark{background:none!important;color:#ffb6d3!important;-webkit-text-fill-colo
 .vcap{text-align:center;color:#bdb1ba;font-size:14px;margin:0 0 26px}
 #game{max-height:230px;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent)}
 #game.open{max-height:none;-webkit-mask:none}
+.gbtn{display:grid;gap:8px;margin-top:10px}.gbtn a{text-align:center;text-decoration:none;display:block}
 /* v61 설명은 왼쪽 정렬(단 12/21) */
 .steps{gap:0!important}
 .steps li{padding:16px 2px!important;border-top:1px solid rgba(255,255,255,.12)!important}
@@ -254,10 +255,12 @@ Start now with STEP 1.</code><button type="button" class="more" id="moreb">전�
   </section>
 
   <section class="win lav">
-    <div class="bar"><i></i><i></i><i></i><span>예시 · 위 영상 게임 청첩장 프롬프트</span></div>
+    <div class="bar"><i></i><i></i><i></i><span>예시 · 위 영상 게임 청첩장 (HTML + 프롬프트)</span></div>
     <div class="bd">
       <ol class="steps">
-        <li><b class="n">★</b><div><strong>맨 위 영상처럼 게임 청첩장을 만들고 싶다면</strong><p>3단계 프롬프트 대신 이걸 붙여 넣으세요.<br>레퍼런스 3개는 똑같이 같이 올려요.<br>이름은 <b>"신랑 이름 ♥ 신부 이름"</b> 자리를 바꾸거나, 클로드가 체크리스트로 물어볼 때 알려 주면 돼요.</p>
+        <li><b class="n">1</b><div><strong>게임 청첩장 HTML 파일</strong><p>맨 위 영상 속 청첩장 파일 그대로예요.<br>이름·날짜·주소·계좌는 ○○ 빈칸이라 내 정보로만 바꾸면 돼요.<br>클로드에 이 파일을 올리고 "내 정보로 바꿔줘"라고 하면 바꿔 줘요.</p>
+        <div class="gbtn"><a class="cpbig big" href="game.html" target="_blank" rel="noopener">게임 청첩장 열어 보기</a><a class="cpbig big" href="game.html" download="게임청첩장.html">HTML 파일 받기</a></div></div></li>
+        <li><b class="n">2</b><div><strong>게임 청첩장 프롬프트 (처음부터 내 취향으로 만들고 싶다면)</strong><p>3단계 프롬프트 대신 이걸 붙여 넣으세요.<br>레퍼런스 3개는 똑같이 같이 올려요.<br>이름은 <b>"신랑 이름 ♥ 신부 이름"</b> 자리를 바꾸거나, 클로드가 체크리스트로 물어볼 때 알려 주면 돼요.</p>
         <code class="long" id="game">You are a senior front-end developer, a retro game UI designer and a wedding invitation designer.
 I attached 3 mobile wedding invitations I like. Take only the BEST part of each (the cover layout of #1, the photo flow of #2, the clean spacing of #3) and mix them into ONE invitation that is 100% mine.
 
