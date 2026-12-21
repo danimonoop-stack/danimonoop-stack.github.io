@@ -95,6 +95,10 @@ h1 mark{background:none!important;color:#ffb6d3!important;-webkit-text-fill-colo
 .long{text-align:left;font-size:14px!important}
 .note{color:#e9dfe6;font-size:16px;line-height:1.7}
 .bar span{font-size:16px}
+.vid{display:block;width:min(100%,340px);margin:0 auto 10px;border-radius:18px;border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 40px rgba(0,0,0,.45)}
+.vcap{text-align:center;color:#bdb1ba;font-size:14px;margin:0 0 26px}
+#game{max-height:230px;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent)}
+#game.open{max-height:none;-webkit-mask:none}
 /* v61 설명은 왼쪽 정렬(단 12/21) */
 .steps{gap:0!important}
 .steps li{padding:16px 2px!important;border-top:1px solid rgba(255,255,255,.12)!important}
@@ -115,6 +119,9 @@ ul.note{gap:12px!important;font-size:16px;line-height:1.75}
   <div class="tag">@imdanimo · 모바일 청첩장</div>
   <h1>모바일 청첩장,<br><mark>AI로 내가 직접</mark> 만들기</h1>
   <p class="lead">릴스에서 제가 한 순서 그대로 정리했어요.<br><b>레퍼런스 찾기 → HTML로 빼기 → 내 취향 섞기 → 링크 만들기</b><br>클로드(또는 ChatGPT)만 있으면 돼요.</p>
+  <video class="vid" src="game.mp4" poster="game_poster.jpg" autoplay muted loop playsinline></video>
+  <p class="vcap">이 자료로 제가 만든 게임 청첩장이에요</p>
+
 
   <section class="win butter">
     <div class="bar"><i></i><i></i><i></i><span>시작 전에 · 준비물</span></div>
@@ -246,12 +253,55 @@ Start now with STEP 1.</code><button type="button" class="more" id="moreb">전�
     </div>
   </section>
 
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>예시 · 위 영상 게임 청첩장 프롬프트</span></div>
+    <div class="bd">
+      <ol class="steps">
+        <li><b class="n">★</b><div><strong>맨 위 영상처럼 게임 청첩장을 만들고 싶다면</strong><p>3단계 프롬프트 대신 이걸 붙여 넣으세요.<br>레퍼런스 3개는 똑같이 같이 올려요.<br>이름은 <b>"신랑 이름 ♥ 신부 이름"</b> 자리를 바꾸거나, 클로드가 체크리스트로 물어볼 때 알려 주면 돼요.</p>
+        <code class="long" id="game">You are a senior front-end developer, a retro game UI designer and a wedding invitation designer.
+I attached 3 mobile wedding invitations I like. Take only the BEST part of each (the cover layout of #1, the photo flow of #2, the clean spacing of #3) and mix them into ONE invitation that is 100% mine.
+
+=== MY TASTE (follow this over the references) ===
+- Concept: the whole invitation is a retro 8-bit RPG game. Our wedding is the "MAIN QUEST". Title screen: "WEDDING QUEST".
+- Characters: the groom is PLAYER 1, the bride is PLAYER 2. Couple's names on the title screen: "신랑 이름 ♥ 신부 이름".
+- I love cute game characters, pixel hearts, HUD bars, EXP points, LEVEL UP pop-ups and achievement badges.
+- Colors: deep purple night background (#3B3350), pastel pixel blocks (pink, butter yellow, mint, lavender, sky blue), white pixel text.
+- Fonts: a pixel font for titles and buttons (Galmuri or similar), a soft rounded Korean font for body text. Minimum 13px.
+- Mood: playful but still warm and polite for parents. No dark or scary game vibes.
+- Sound: tiny 8-bit "blip" sounds on buttons, OFF by default, with a 🔊 toggle.
+
+=== SCREENS (in this order) ===
+1. LOADING bar 0→100% made of pastel pixel blocks, then "▶ PRESS START" blinking. "화면을 눌러 시작하세요".
+2. HUD on top: LV.1, ♥♥♥, EXP bar. Every section the guest reads gives +50 EXP. At 100% → "LEVEL UP!".
+3. INVITATION: our greeting typed out letter by letter like game dialogue, with a ▼ to continue.
+4. LOVE GAUGE: days together + D-day timer (DAYS / HOURS / MIN / SEC).
+5. ACHIEVEMENTS: "우리가 깬 업적" badges (first date, first trip, proposal). Locked badges look gray.
+6. MAIN QUEST = 오시는 길: date, hall, address, reward "맛있는 식사 + 두 사람의 감사 인사".
+   Buttons that REALLY work: 네이버 지도, 카카오맵, 주소 복사.
+7. SAVE POINTS = gallery, swipe sideways like save slots.
+8. SUPPORT ITEM = 마음 전하실 곳: groom side / bride side accounts fold open, "복사" copies the number.
+9. JOIN THE PARTY = RSVP in 3 steps (attend? / whose guest? / name, people, meal). Ends with "QUEST ACCEPTED!".
+10. THANK YOU FOR PLAYING + 링크 공유하기.
+11. Pop-up on first visit: "📜 새 퀘스트 도착!" with date and place, and "오늘 하루 보지 않기".
+
+=== RULES ===
+- ONE index.html, all CSS and JS inside, no frameworks. Phone first, max-width 440px, nothing cut at 375px.
+- const PHOTOS = ["photo1.jpg", ...] at the top. A missing photo shows a soft "PHOTO n" pixel box.
+- Map, copy, share, RSVP must actually work on a real phone (Kakao share falls back to Web Share API, then copy link).
+- Respect prefers-reduced-motion. Content must stay visible if JS fails.
+- Do not copy any logo, brand name, watermark or text from the references.
+- Talk to me in Korean, short and friendly. Ask me for names, date, hall, address and accounts in ONE checklist before you build.</code><button type="button" class="more" id="moreg">전체 보기 ▾</button><button type="button" class="cpbig big" data-t="game">게임 청첩장 프롬프트 복사</button></div></li>
+      </ol>
+    </div>
+  </section>
+
   <p class="foot">인스타 <a href="https://www.instagram.com/imdanimo/">@imdanimo</a> · 궁금한 건 DM으로 물어봐 주세요</p>
 </main>
 <script>
 document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}));
 document.querySelectorAll('.cpbig').forEach(b=>b.addEventListener('click',()=>{const t=b.textContent;navigator.clipboard.writeText(document.getElementById(b.dataset.t).textContent);b.textContent='복사됨';setTimeout(()=>b.textContent=t,1500)}));
 document.getElementById('moreb').addEventListener('click',e=>{const x=document.getElementById('mix');x.classList.toggle('open');e.target.textContent=x.classList.contains('open')?'접기 ▴':'전체 보기 ▾'});
+document.getElementById('moreg').addEventListener('click',e=>{const x=document.getElementById('game');x.classList.toggle('open');e.target.textContent=x.classList.contains('open')?'접기 ▴':'전체 보기 ▾'});
 </script>
 </body>
 </html>
