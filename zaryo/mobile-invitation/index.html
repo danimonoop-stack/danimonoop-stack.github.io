@@ -75,7 +75,27 @@ h1 mark{background:none!important;color:#ffb6d3!important;-webkit-text-fill-colo
 .cmd button,.big{color:#1a0f15!important;background:#ffb6d3!important;border-color:transparent!important}
 
 .cpbig{display:block;width:100%;border-radius:14px!important;padding:12px!important;font-size:16px!important}
-.long{background:rgba(20,14,18,.95)!important;border:1px solid rgba(255,255,255,.14)}</style>
+.long{background:rgba(20,14,18,.95)!important;border:1px solid rgba(255,255,255,.14)}
+/* v56 가운데 정렬·가독성 */
+.wrap>.tag,.wrap>h1,.wrap>.lead,.foot{text-align:center;display:block}
+.wrap>.tag{width:max-content;margin:0 auto 12px}
+.lead{font-size:17px!important;color:#e9dfe6!important;line-height:1.7}
+.steps li{display:block!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+.steps li>.n{display:inline-grid!important;margin:0 auto 8px}
+.steps li{text-align:center}
+.steps strong{font-size:19px!important;line-height:1.45;margin-bottom:6px}
+.steps p{color:#e9dfe6!important;font-size:16px!important;line-height:1.7;text-align:center;word-break:keep-all}
+#mix{max-height:230px;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent)}
+#mix.open{max-height:none;-webkit-mask:none}
+.more{display:block;margin:8px auto 0;background:none!important;box-shadow:none!important;border:1px solid rgba(255,255,255,.3)!important;color:#ffb6d3!important;border-radius:999px;padding:6px 16px;font:700 14px Pretendard,system-ui,sans-serif;cursor:pointer}
+.lead,.note{word-break:keep-all}
+.cmd{flex-direction:column;align-items:stretch!important;text-align:left;gap:10px!important;padding:14px!important}
+.cmd code{font-size:16px!important;text-align:center}
+.cmd button{width:100%;font-size:16px!important}
+.long{text-align:left;font-size:14px!important}
+.note{color:#e9dfe6;font-size:16px;line-height:1.7}
+.bar span{font-size:16px}
+</style>
 </head>
 <body><a class="zr-back" href="../index.html">← 자료실로</a>
 <main class="wrap">
@@ -156,7 +176,7 @@ STEP 4 — After the file, in Korean, max 5 short lines:
 - 무료로 링크 만들기: 폴더째 Netlify Drop(app.netlify.com/drop) 또는 GitHub Pages
 - 다음에 바꿀 수 있는 것 (글씨·색·사진 배치·음악)
 
-Start now with STEP 1.</code><button type="button" class="cpbig big" data-t="mix">프롬프트 전체 복사</button></div></li>
+Start now with STEP 1.</code><button type="button" class="more" id="moreb">전체 보기 ▾</button><button type="button" class="cpbig big" data-t="mix">프롬프트 전체 복사</button></div></li>
         <li><b class="n">4</b><div><strong>클로드가 체크리스트로 물어보면 번호대로 답하기</strong><p>폰트·색·사진 배치 같은 걸 번호 목록으로 한 번에 물어봐요. 아래 틀을 복사해서 <b>○○ 자리만 내 정보로</b> 바꾸고, 나머지는 원하는 대로 고쳐 답하면 돼요. 모르겠으면 "추천대로"라고 써도 돼요.</p>
         <code class="long" id="ans">1 추천대로
 2 손글씨 제목 + 본문 명조
@@ -191,6 +211,7 @@ Start now with STEP 1.</code><button type="button" class="cpbig big" data-t="mix
 <script>
 document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}));
 document.querySelectorAll('.cpbig').forEach(b=>b.addEventListener('click',()=>{const t=b.textContent;navigator.clipboard.writeText(document.getElementById(b.dataset.t).textContent);b.textContent='복사됨';setTimeout(()=>b.textContent=t,1500)}));
+document.getElementById('moreb').addEventListener('click',e=>{const x=document.getElementById('mix');x.classList.toggle('open');e.target.textContent=x.classList.contains('open')?'접기 ▴':'전체 보기 ▾'});
 </script>
 </body>
 </html>
