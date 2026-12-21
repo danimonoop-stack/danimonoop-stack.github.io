@@ -132,6 +132,7 @@ ul.note{gap:12px!important;font-size:16px;line-height:1.75}
         <li><b>우리 사진</b> 몇 장 (표지로 쓸 사진 하나 포함)</li>
         <li><b>예식 정보</b>: 두 사람 이름, 날짜·시간, 식장 이름·홀, 도로명 주소, 계좌(선택)</li>
         <li><b>배경음악 mp3</b> (선택 · 저작권 걱정 없는 곡으로)</li>
+        <li><b>PC</b> (마지막에 링크 만들 때 필요해요)</li>
       </ul>
     </div>
   </section>
@@ -151,7 +152,7 @@ ul.note{gap:12px!important;font-size:16px;line-height:1.75}
     <div class="bar"><i></i><i></i><i></i><span>2단계 · HTML로 빼 달라고 하기</span></div>
     <div class="bd">
       <ol class="steps">
-        <li><b class="n">2</b><div><strong>버튼이 진짜 눌리게 만드는 한 줄</strong><p>캡처만 보고 만들면 모양은 비슷해도 지도·계좌 복사·카톡 공유 버튼이 그림처럼 안 눌려요.<br>저도 처음에 이랬어요.<br>만든 대화창에 이 한 줄을 그대로 보내세요.</p><div class="cmd"><code>실제 모바일에서 작동하게 JS 포함해서 단일 HTML로 빼줘</code><button type="button">복사</button></div><p>HTML 파일 하나로 받아져요.<br>폰에서 열어 <b>주소 복사 · 지도 · 계좌 복사 · 공유</b>를 하나씩 눌러 보세요.<br>3단계 결과물에서 버튼이 안 될 때도 이 한 줄이면 돼요.</p></div></li>
+        <li><b class="n">2</b><div><strong>버튼이 진짜 눌리게 만드는 한 줄</strong><p>먼저 클로드에 1단계 캡처를 올리고 똑같이 만들어 달라고 해 보세요. (연습이에요. 진짜 내 청첩장은 3단계에서 만들어요.)<br>모양은 비슷해도 지도·계좌 복사·공유 버튼이 그림처럼 안 눌릴 거예요. 저도 처음에 이랬어요.<br>그 대화창에 이 한 줄을 이어서 보내세요.</p><div class="cmd"><code>실제 모바일에서 작동하게 JS 포함해서 단일 HTML로 빼줘</code><button type="button">복사</button></div><p>버튼이 눌리게 하는 코드(JS)까지 담긴 웹페이지 파일(HTML) 하나로 받아져요.<br>미리보기 화면에서 <b>주소 복사 · 지도 · 계좌 복사 · 공유</b>를 하나씩 눌러 보세요.<br>3단계 결과물에서 버튼이 안 될 때도 이 한 줄이면 돼요.</p></div></li>
       </ol>
     </div>
   </section>
@@ -179,7 +180,7 @@ STEP 2 — Ask me (ONE message, numbered checklist I can answer in one reply; sh
 7. 인사말: 직접 쓸지 / 분위기만 말하면 써 줄지
 8. 연락처 (선택) · 계좌: 이름·은행·번호 (선택)
 9. 사진 몇 장, 표지는 몇 번 (파일 이름은 photo1.jpg, photo2.jpg … 로 정함)
-10. 배경음악: 넣을지 (넣으면 내 mp3를 고르는 버튼)
+10. 배경음악: 넣을지 (넣으면 같은 폴더의 music.mp3)
 11. 오프닝 효과: 없음 / 꽃잎 / 눈 / 필름 카운트다운 / 추천
 Then STOP and wait. (My detailed answers 2–4 always win over the mix you proposed in STEP 1.)
 
@@ -196,23 +197,23 @@ STEP 3 — Write a 3-line summary in the chat, then build immediately
   · 지도: &quot;네이버 지도&quot; https://map.naver.com/p/search/&lt;address&gt;, &quot;카카오맵&quot; https://map.kakao.com/link/search/&lt;address&gt;, &quot;주소 복사&quot;
   · 계좌: each account folds open, &quot;복사&quot; button copies the number
   · 전화·문자: tel: and sms: links
-  · &quot;카카오톡 공유&quot;: navigator.share({title, text, url}) when available, otherwise copy the link
+  · "공유하기" (guests pick KakaoTalk etc. in the phone share sheet): navigator.share({title, text, url}) when available, otherwise copy the link
   · &quot;링크 복사&quot;
   · Copy = navigator.clipboard → textarea + execCommand fallback → if both fail, show the text in a small box to long-press. Show a toast &quot;복사됐어요&quot;.
 - Gallery: tap a photo to open it big, swipe left/right, close with ✕ or tap outside.
-- Music (if wanted): small floating ♪ button. First tap: if no song chosen, open a hidden &lt;input type=&quot;file&quot; accept=&quot;audio/*&quot;&gt; and play the chosen file on loop; after that ♪ toggles play/pause. Never autoplay.
-- og:title, og:description, og:image (write the file name directly, e.g. content=&quot;photo1.jpg&quot; — KakaoTalk does not run scripts) for the KakaoTalk link preview.
+- Music (if wanted): small floating ♪ button that plays music.mp3 from the same folder on loop; ♪ toggles play/pause. Never autoplay. Guests never see a file picker.
+- og:title, og:description, og:image for the KakaoTalk link preview. og:image needs a full https:// URL; until I have my link, write content="photo1.jpg" and remind me to change it after upload.
 - Guests see no editing tools.
 - Write the ENTIRE file. Never &quot;...&quot; or &quot;// rest of code&quot;. If you run out of space, stop at a clean line; when I type &quot;continue&quot;, continue exactly from there.
 - If you can show a preview (artifact / canvas), show it.
 
 STEP 4 — After the file, in Korean, max 5 short lines:
 - 저장: index.html과 photo1.jpg… 를 한 폴더에
-- 무료로 링크 만들기: 폴더째 Netlify Drop(app.netlify.com/drop) 또는 GitHub Pages
+- 무료로 링크 만들기: Netlify 무료 가입·로그인 후 app.netlify.com/drop 에 폴더째 끌어다 놓기 (PC)
 - 다음에 바꿀 수 있는 것 (글씨·색·사진 배치·음악)
 
 Start now with STEP 1.</code><button type="button" class="more" id="moreb">전체 보기 ▾</button><button type="button" class="cpbig big" data-t="mix">프롬프트 전체 복사</button></div></li>
-        <li><b class="n">4</b><div><strong>체크리스트가 오면 번호대로 한 번에 답하기</strong><p>아래 틀을 복사해서 <b>○○ 자리만 내 정보로</b> 바꾸세요.<br>나머지는 원하는 대로 고치고, 모르겠으면 "추천대로"라고 쓰면 돼요.</p>
+        <li><b class="n">✓</b><div><strong>체크리스트가 오면 번호대로 한 번에 답하기</strong><p>아래 틀을 복사해서 <b>○○ 자리만 내 정보로</b> 바꾸세요.<br>나머지는 원하는 대로 고치고, 모르겠으면 "추천대로"라고 쓰면 돼요.</p>
         <code class="long" id="ans">1 추천대로
 2 손글씨 제목 + 본문 명조
 3 화이트·크림, 포인트 브라운
@@ -229,12 +230,12 @@ Start now with STEP 1.</code><button type="button" class="more" id="moreb">전�
   </section>
 
   <section class="win">
-    <div class="bar"><i></i><i></i><i></i><span>5단계 · 폰에서 확인하고 링크 만들기</span></div>
+    <div class="bar"><i></i><i></i><i></i><span>4단계 · 링크 만들고 폰에서 확인하기</span></div>
     <div class="bd">
       <ol class="steps">
-        <li><b class="n">5</b><div><strong>파일 정리</strong><p>받은 index.html과 사진을 한 폴더에 넣어요.<br>사진 이름은 photo1.jpg, photo2.jpg…로 바꿔 주세요.<br>음악은 완성된 청첩장에서 ♪ 버튼을 눌러 고르면 돼요.</p></div></li>
-        <li><b class="n">6</b><div><strong>무료로 링크 만들기</strong><p>폴더째 Netlify Drop(app.netlify.com/drop)에 끌어다 놓으면 링크가 생겨요.<br>GitHub Pages도 돼요.</p></div></li>
-        <li><b class="n">7</b><div><strong>보내기 전에 꼭 눌러 볼 것</strong><p>지도 열림 · 주소 복사 · 계좌 복사 · 공유 · 갤러리 넘기기 · 음악.<br>카톡으로 나한테 먼저 보내서 미리보기 사진도 확인하세요.</p></div></li>
+        <li><b class="n">4</b><div><strong>파일 정리</strong><p>결과 화면의 내려받기 버튼으로 index.html을 저장하고, 사진과 한 폴더에 넣어요.<br>사진은 JPG로 저장해서 photo1.jpg, photo2.jpg…로 이름을 붙여요. (아이폰 HEIC 사진은 이름만 바꾸면 안 열려요. 너무 큰 사진은 줄여 주세요.)<br>음악은 파일 이름을 music.mp3로 바꿔 같은 폴더에 넣어요.</p></div></li>
+        <li><b class="n">✓</b><div><strong>무료로 링크 만들기 (PC에서)</strong><p>Netlify에 무료로 가입하고 로그인해요.<br>app.netlify.com/drop 에 폴더째 끌어다 놓으면 링크가 생겨요.<br>고칠 때는 같은 사이트에 다시 올리면 돼요.</p></div></li>
+        <li><b class="n">✓</b><div><strong>보내기 전에 폰에서 꼭 눌러 볼 것</strong><p>지도 열림 · 주소 복사 · 계좌 복사 · 공유 · 갤러리 넘기기 · 음악.<br>카톡으로 나한테 먼저 보내서 미리보기 사진도 확인하세요.<br>미리보기 사진이 안 뜨면 클로드에 "카톡 미리보기 사진을 이 주소로 바꿔줘: (내 링크)/photo1.jpg"라고 보내고, 고친 파일을 다시 올리세요.</p></div></li>
       </ol>
     </div>
   </section>
@@ -249,6 +250,7 @@ Start now with STEP 1.</code><button type="button" class="more" id="moreb">전�
         <li><b>음악이 저절로 안 나와요</b> → 폰은 자동 재생을 막아요. ♪ 버튼을 눌러야 나와요.</li>
         <li><b>마음에 안 드는 부분이 있어요</b> → "표지 글씨 더 크게", "색 더 따뜻하게"처럼 말로 계속 고치면 돼요.</li>
         <li>다른 청첩장의 <b>로고·문구·사진은 그대로 가져오지 마세요.</b> 좋은 점만 참고해서 섞는 거예요.</li>
+        <li>친구 청첩장 캡처의 <b>이름·계좌는 가리고</b> 올리세요. 만든 링크는 누구나 볼 수 있으니 공개해도 되는 정보만 넣어요.</li>
         <li>클로드뿐 아니라 ChatGPT·제미나이에도 그대로 붙여 넣어 쓸 수 있어요.</li>
       </ul>
     </div>
