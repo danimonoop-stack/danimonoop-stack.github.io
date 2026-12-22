@@ -5,9 +5,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>모바일 청첩장 AI로 만들기 · @imdanimo</title>
-<meta name="description" content="마음에 드는 청첩장 몇 개로 시작해서, 내 취향대로 섞은 나만의 모바일 청첩장 만들기">
+<meta name="description" content="남의 자료 없이 시안부터 새로 뽑는 나만의 모바일 청첩장. 프롬프트와 섬마을 게임 청첩장 파일까지.">
 <meta property="og:title" content="모바일 청첩장 AI로 만들기 · @imdanimo">
-<meta property="og:description" content="레퍼런스 찾기 → HTML로 빼기 → 내 취향 섞기 → 링크 만들기. 복사해서 바로 쓰는 프롬프트.">
+<meta property="og:description" content="시안 고르기 → HTML로 빼기 → 내 취향대로 → 링크 만들기. 섬마을 게임 청첩장 파일도 드려요.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root{color-scheme:light only;--bg:#FCF0F2;--dot:#f2d6dd;--card:#FCFCF0;--ink:#2B2B2B;--soft:#666666;--lime:#C8F04B;--pink:#F0CCD8;--mint:#D8E4E4;--lav:#DCEBD6;--butter:#F0E4B4}
@@ -100,6 +100,8 @@ h1 mark{background:none!important;color:#ffb6d3!important;-webkit-text-fill-colo
 #game{max-height:230px;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent)}
 #game.open{max-height:none;-webkit-mask:none}
 .glinks{display:grid;gap:8px;margin-top:10px}.glinks a{text-align:center;text-decoration:none;display:block}
+.fold{max-height:230px;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent)}.fold.open{max-height:none;-webkit-mask:none}.long{font-family:Pretendard,system-ui,sans-serif!important;line-height:1.7!important}.vcap{line-height:1.6}
+.wrap>.tag{background:rgba(255,182,211,.16)!important;color:#ffb6d3!important}
 /* v61 설명은 왼쪽 정렬(단 12/21) */
 .steps{gap:0!important}
 .steps li{padding:16px 2px!important;border-top:1px solid rgba(255,255,255,.12)!important}
@@ -119,183 +121,166 @@ ul.note{gap:12px!important;font-size:16px;line-height:1.75}
 <main class="wrap">
   <div class="tag">@imdanimo · 모바일 청첩장</div>
   <h1>모바일 청첩장,<br><mark>AI로 내가 직접</mark> 만들기</h1>
-  <p class="lead">릴스에서 제가 한 순서 그대로 정리했어요.<br><b>레퍼런스 찾기 → HTML로 빼기 → 내 취향 섞기 → 링크 만들기</b><br>클로드(또는 ChatGPT)만 있으면 돼요.</p>
-  <video class="vid" src="game.mp4" poster="game_poster.jpg" autoplay muted loop playsinline></video>
-  <p class="vcap">이 자료로 제가 만든 게임 청첩장이에요</p>
+  <p class="lead">남의 청첩장 자료 없이, 시안부터 새로 뽑는 방법이에요.<br><b>시안 고르기 → HTML로 빼기<br>→ 내 취향대로 → 링크 만들기</b><br>청첩장은 클로드(또는 ChatGPT)로, 링크는 무료 사이트로 만들어요.</p>
+  <video class="vid" src="game.mp4?v=2" poster="game_poster.jpg?v=2" autoplay muted loop playsinline controls preload="metadata"></video>
+  <p class="vcap">시연 영상 · 섬마을 게임 청첩장 (소리 없음)<br>주소·계좌 복사가 진짜 돼요. 참석 답변은 구글폼을 연결하면 받아요</p>
 
+  <section class="win lav">
+    <div class="bar"><i></i><i></i><i></i><span>바로 쓰기 · 영상 속 청첩장 파일</span></div>
+    <div class="bd">
+      <ol class="steps">
+        <li><b class="n">★</b><div><strong>섬마을 게임 청첩장 HTML</strong><p>영상 속 청첩장 파일 그대로 드려요.<br>그림은 전부 코드로 직접 그렸고, 남의 사진이나 음악은 안 들어 있어요.</p><div class="glinks"><a class="cpbig big" href="game.html?v=2" target="_blank" rel="noopener">청첩장 열어 보기</a><a class="cpbig big" href="game.html?v=2" download="섬마을청첩장.html">HTML 파일 받기</a></div><p>인스타 안에서 안 받아지면 사파리나 크롬으로 열어서 받아 주세요.</p></div></li>
+        <li><b class="n">✓</b><div><strong>내 정보로 바꾸는 법</strong><p>클로드에 받은 파일을 올리고 아래 한 줄을 보내세요.</p><div class="cmd"><code>이 청첩장을 우리 정보로 바꿔줘. 필요한 건 한 번에 물어봐줘. 디자인이랑 버튼은 그대로 둬.</code><button type="button">복사</button></div><p>사진을 넣고 싶으면 photo1.jpg, photo2.jpg…로 이름 붙여 같은 폴더에 두고, "photo1.jpg부터 photo6.jpg까지 사진 자리에 넣어줘"라고 하세요.<br><b>참석 답변을 받으려면</b> 구글폼을 만들어 "이 구글폼이랑 연결해줘"라고 하세요. 연결 전에는 화면에만 완료라고 떠요.</p></div></li>
+      </ol>
+    </div>
+  </section>
 
   <section class="win butter">
-    <div class="bar"><i></i><i></i><i></i><span>시작 전에 · 준비물</span></div>
+    <div class="bar"><i></i><i></i><i></i><span>직접 만들기 · 준비물</span></div>
     <div class="bd">
       <ul class="note">
-        <li><b>마음에 드는 모바일 청첩장 2~3개</b> (링크 + 화면 캡처)</li>
-        <li><b>우리 사진</b> 몇 장 (표지로 쓸 사진 하나 포함)</li>
-        <li><b>예식 정보</b>: 두 사람 이름, 날짜·시간, 식장 이름·홀, 도로명 주소, 계좌(선택)</li>
-        <li><b>배경음악 mp3</b> (선택 · 저작권 걱정 없는 곡으로)</li>
+        <li><b>우리 사진</b> 몇 장 (직접 찍었거나, 써도 된다고 허락받은 사진)</li>
+        <li><b>예식 정보</b>: 두 사람 이름, 날짜·시간, 식장 이름·홀, 도로명 주소, 연락처·계좌(선택)</li>
+        <li><b>아래 프롬프트</b></li>
         <li><b>PC</b> (마지막에 링크 만들 때 필요해요)</li>
       </ul>
     </div>
   </section>
 
-  <section class="win">
-    <div class="bar"><i></i><i></i><i></i><span>1단계 · 레퍼런스 자료 찾기</span></div>
+  <section class="win ">
+    <div class="bar"><i></i><i></i><i></i><span>1단계 · 프롬프트 넣고 시안 고르기</span></div>
     <div class="bd">
       <ol class="steps">
-        <li><b class="n">1</b><div><strong>마음에 드는 청첩장을 2~3개 모아 두세요</strong><p>저는 친구한테 받은 청첩장에서 시작했어요.<br>받아 둔 청첩장이나 청첩장 업체 샘플을 둘러보면 돼요.</p></div></li>
-        <li><b class="n">✓</b><div><strong>링크만 말고 캡처도 같이 모으기</strong><p>링크는 AI가 제대로 못 열 때가 있어요.<br>표지·인사말·갤러리·오시는 길·계좌 부분을 위에서부터 나눠 캡처해 두세요.<br>저는 한 청첩장을 6장으로 나눠 캡처해서 넣었어요.</p></div></li>
-        <li><b class="n">✓</b><div><strong>청첩장마다 마음에 드는 점 하나씩 메모</strong><p>예: 1번은 표지, 2번은 글씨, 3번은 사진 배치.<br>3단계에서 이걸 섞어요.</p></div></li>
+        <li><b class="n">1</b><div><strong>새 대화에 이 프롬프트 붙여 넣기</strong><p>먼저 <b>첫 화면 시안 3개</b>(우주·피아노·게임)가 나와요.<br>하나 고르면 그 디자인으로 끝까지 만들어 줘요.</p><code class="long fold" id="mix">모바일 청첩장을 만들어 줘.
+레퍼런스 없이 시안부터 네가 만들어 줘.
+
+[1단계] 첫 화면 시안 3개를 한 페이지에 보여 주고 멈춰
+A 우주: 검은 바탕 + 금빛 고리 주위로 사진이 돎
+B 피아노: 클래식한 호텔 분위기 + 누르면 소리 나는 건반
+C 게임: 시작 버튼 + 내려갈수록 스테이지가 열림
+
+[2단계] 내가 고르면 index.html 파일 하나로 완성
+표지 → 인사말 → 달력·D-day → 사진 → 오시는 길 → 연락처 → 계좌 → 공유
+
+[3단계] 그다음부턴 내가 말하는 대로 바꾸기
+"하늘색으로", "글씨 크게", "계좌 빼 줘"처럼 말하면
+그 부분만 바꾸고, 나머지 디자인과 버튼은 그대로 두기
+바꿀 때마다 index.html 전체를 다시 주기
+
+[폰에서 꼭 눌려야 하는 것]
+✓ 네이버지도 · 카카오맵 · 티맵 (앱으로 열기)
+✓ 주소 복사 · 계좌 복사 ("복사됐어요" 표시)
+✓ 카톡 공유 (키 없이 폰 공유창으로) · 링크 복사
+✓ 신랑 · 신부에게 전화 · 문자
+✓ 달력에 일정 저장 · D-day 자동 계산
+✓ 사진 크게 보기 · 옆으로 넘기기
+
+[올리기 전에 꼭 확인]
+✓ JS까지 전부 넣은 단일 HTML로 빼 주기 (사진만 따로)
+✓ 링크 복사는 지금 열린 청첩장 주소가 복사되게
+✓ 카톡 썸네일 사진·제목·설명은 내가 바꾸게 맨 위에 따로 빼기
+   (사진 주소는 공개 서버에 올린 뒤 https:// 전체 주소로)
+✓ 코드로 버튼을 하나씩 점검하고, 내가 폰에서 눌러 볼 목록 주기
+
+[우리 정보]
+신랑 ○○○ · 신부 ○○○ · 양가 부모님 성함
+날짜·시간 / 예식장·주소 / 연락처 / 계좌
+사진은 photo1.jpg ~ photo9.jpg (없는 사진은 칸도 숨기기)
+
+[규칙]
+남의 청첩장 디자인·사진·문구는 쓰지 않기
+글꼴은 상업용 무료만, 코드는 생략 없이 끝까지
+안 적은 정보는 지어내지 말고 숨기기</code><button type="button" class="more" data-m="mix">전체 보기 ▾</button><button type="button" class="cpbig big" data-t="mix">프롬프트 전체 복사</button></div></li>
+        <li><b class="n">✓</b><div><strong>시안 느낌은 바꿔도 돼요</strong><p>[1단계]의 A·B·C를 내가 좋아하는 걸로 바꿔 보세요.<br>예: "바다 위 노을", "우리가 만난 카페", "내 사이트 느낌"</p></div></li>
       </ol>
     </div>
   </section>
 
   <section class="win mint">
-    <div class="bar"><i></i><i></i><i></i><span>2단계 · HTML로 빼 달라고 하기</span></div>
+    <div class="bar"><i></i><i></i><i></i><span>2단계 · HTML로 빼기</span></div>
     <div class="bd">
       <ol class="steps">
-        <li><b class="n">2</b><div><strong>버튼이 진짜 눌리게 만드는 한 줄</strong><p>먼저 클로드에 1단계 캡처를 올리고 똑같이 만들어 달라고 해 보세요. (연습이에요. 진짜 내 청첩장은 3단계에서 만들어요.)<br>모양은 비슷해도 지도·계좌 복사·공유 버튼이 그림처럼 안 눌릴 거예요. 저도 처음에 이랬어요.<br>그 대화창에 이 한 줄을 이어서 보내세요.</p><div class="cmd"><code>실제 모바일에서 작동하게 JS 포함해서 단일 HTML로 빼줘</code><button type="button">복사</button></div><p>버튼이 눌리게 하는 코드(JS)까지 담긴 웹페이지 파일(HTML) 하나로 받아져요.<br>미리보기 화면에서 <b>주소 복사 · 지도 · 계좌 복사 · 공유</b>를 하나씩 눌러 보세요.<br>3단계 결과물에서 버튼이 안 될 때도 이 한 줄이면 돼요.</p></div></li>
+        <li><b class="n">2</b><div><strong>버튼이 진짜 눌리게 만드는 한 줄</strong><p>모양은 예쁜데 지도·계좌 복사·공유 버튼이 안 눌릴 때가 있어요. 저도 처음에 이랬어요.<br>그럴 땐 이 한 줄을 이어서 보내세요.</p><div class="cmd"><code>실제 모바일에서 작동하게 JS 포함해서 단일 HTML로 빼줘</code><button type="button">복사</button></div><p>버튼이 눌리게 하는 코드(JS)까지 담긴 웹페이지 파일(HTML) 하나로 받아져요.</p></div></li>
       </ol>
     </div>
   </section>
 
   <section class="win lav">
-    <div class="bar"><i></i><i></i><i></i><span>3단계 · 내 취향대로 섞기 (나만의 청첩장)</span></div>
+    <div class="bar"><i></i><i></i><i></i><span>3단계 · 내 취향대로 고치기</span></div>
     <div class="bd">
       <ol class="steps">
-        <li><b class="n">3</b><div><strong>새 대화에 레퍼런스 2~3개 + 이 프롬프트</strong><p>1단계에서 모은 캡처·링크를 올리고 아래 프롬프트를 붙여 주세요.<br>클로드가 청첩장마다 좋은 점을 비교하고 섞는 법을 추천해요.<br>그다음 <b>폰트·색·사진 배치를 내 취향대로</b> 물어봐요.</p>
-        <code class="long" id="mix">You are a senior front-end developer and wedding invitation designer. I attached SEVERAL mobile wedding invitations I like (screenshots, HTML files or links). Combine the BEST parts of each into ONE new invitation that is mine, then make it fully work on a phone. Speak to me in Korean, short and friendly.
-
-Do NOT write any code until STEP 3.
-
-STEP 1 — Compare the references
-For each reference, in Korean, 2 lines: its mood, and the ONE thing it does best (cover layout, font, colors, photo layout, effect...).
-Then propose a mix in 3 lines, e.g. &quot;표지는 2번, 글씨는 1번, 사진 배치는 3번&quot;. Use the reference numbers in the order I attached them.
-
-STEP 2 — Ask me (ONE message, numbered checklist I can answer in one reply; show a short example for each; I can write &quot;추천대로&quot; or &quot;없음&quot;)
-1. 섞는 방식: 위 추천대로 / 바꿀 부분 (예: &quot;표지는 3번으로&quot;)
-2. 글씨체: 명조(우아) / 고딕(깔끔) / 손글씨 제목(영문 Great Vibes) + 본문 명조 / 기타
-3. 색: 레퍼런스 중 하나 / 화이트·크림 / 세이지 그린 / 차콜 / 직접 (hex) — 포인트 색도 같이 (예: 브라운, 더스티 블루)
-4. 사진 배치: 표지 한 장 꽉 / 아치 / 필름 프레임 · 갤러리는 그리드 / 옆으로 넘기기 / 매거진
-5. 신랑·신부 이름, 혼주 성함과 관계 (혼주는 선택)
-6. 날짜·시간, 예식장 이름·홀, 도로명 주소, 교통 안내(선택)
-7. 인사말: 직접 쓸지 / 분위기만 말하면 써 줄지
-8. 연락처 (선택) · 계좌: 이름·은행·번호 (선택)
-9. 사진 몇 장, 표지는 몇 번 (파일 이름은 photo1.jpg, photo2.jpg … 로 정함)
-10. 배경음악: 넣을지 (넣으면 같은 폴더의 music.mp3)
-11. 오프닝 효과: 없음 / 꽃잎 / 눈 / 필름 카운트다운 / 추천
-Then STOP and wait. (My detailed answers 2–4 always win over the mix you proposed in STEP 1.)
-
-STEP 3 — Write a 3-line summary in the chat, then build immediately
-- If I answered &quot;없음&quot; or skipped an optional item, leave that whole section out.
-- Make it look like ONE new design, not three pages glued together. Do not copy any logo, brand name, watermark or the references&#x27; own text.
-- ONE index.html: all CSS and JS inside, no frameworks, Google Fonts allowed (Korean: Noto Serif KR / Noto Sans KR / Gowun Batang; script titles: Great Vibes).
-- Phone first: content max-width 440px centered; nothing cut off at 375px; min font 13px; text on photos always readable.
-- const PHOTOS = [&quot;photo1.jpg&quot;, ...] at the top of the script; build every image from it; a missing photo shows a soft &quot;PHOTO n&quot; box.
-- Cover animation in pure CSS @keyframes that start by themselves and finish within 2.5 s (the cover must never stay blank).
-- Fade-ins with IntersectionObserver, content still visible if JS fails; respect prefers-reduced-motion.
-- Calendar with the day marked + D-day that counts from today (D-n / D-DAY / D+n).
-- REAL working buttons, not decoration:
-  · 지도: &quot;네이버 지도&quot; https://map.naver.com/p/search/&lt;address&gt;, &quot;카카오맵&quot; https://map.kakao.com/link/search/&lt;address&gt;, &quot;주소 복사&quot;
-  · 계좌: each account folds open, &quot;복사&quot; button copies the number
-  · 전화·문자: tel: and sms: links
-  · "공유하기" (guests pick KakaoTalk etc. in the phone share sheet): navigator.share({title, text, url}) when available, otherwise copy the link
-  · &quot;링크 복사&quot;
-  · Copy = navigator.clipboard → textarea + execCommand fallback → if both fail, show the text in a small box to long-press. Show a toast &quot;복사됐어요&quot;.
-- Gallery: tap a photo to open it big, swipe left/right, close with ✕ or tap outside.
-- Music (if wanted): small floating ♪ button that plays music.mp3 from the same folder on loop; ♪ toggles play/pause. Never autoplay. Guests never see a file picker.
-- og:title, og:description, og:image for the KakaoTalk link preview. og:image needs a full https:// URL; until I have my link, write content="photo1.jpg" and remind me to change it after upload.
-- Guests see no editing tools.
-- Write the ENTIRE file. Never &quot;...&quot; or &quot;// rest of code&quot;. If you run out of space, stop at a clean line; when I type &quot;continue&quot;, continue exactly from there.
-- If you can show a preview (artifact / canvas), show it.
-
-STEP 4 — After the file, in Korean, max 5 short lines:
-- 저장: index.html과 photo1.jpg… 를 한 폴더에
-- 무료로 링크 만들기: Netlify 무료 가입·로그인 후 app.netlify.com/drop 에 폴더째 끌어다 놓기 (PC)
-- 다음에 바꿀 수 있는 것 (글씨·색·사진 배치·음악)
-
-Start now with STEP 1.</code><button type="button" class="more" id="moreb">전체 보기 ▾</button><button type="button" class="cpbig big" data-t="mix">프롬프트 전체 복사</button></div></li>
-        <li><b class="n">✓</b><div><strong>체크리스트가 오면 번호대로 한 번에 답하기</strong><p>아래 틀을 복사해서 <b>○○ 자리만 내 정보로</b> 바꾸세요.<br>나머지는 원하는 대로 고치고, 모르겠으면 "추천대로"라고 쓰면 돼요.</p>
-        <code class="long" id="ans">1 추천대로
-2 손글씨 제목 + 본문 명조
-3 화이트·크림, 포인트 브라운
-4 표지 아치, 갤러리 옆으로 넘기기
-5 신랑 ○○○, 신부 ○○○ (혼주 없음)
-6 0000-00-00 00:00, ○○웨딩홀 ○○홀, 도로명 주소
-7 따뜻하게 써줘
-8 없음
-9 사진 9장, 표지 1번
-10 넣을래
-11 꽃잎</code><button type="button" class="cpbig big" data-t="ans">답변 틀 복사</button></div></li>
+        <li><b class="n">3</b><div><strong>말로 하나씩 고치기</strong><p>"하늘색으로", "글씨 크게", "계좌 빼 줘"처럼 말하면 돼요.<br>고칠 때마다 <b>버튼을 다시 눌러 보세요.</b> 고치다가 다른 곳이 바뀔 수도 있어요.</p></div></li>
       </ol>
     </div>
   </section>
 
-  <section class="win">
+  <section class="win ">
     <div class="bar"><i></i><i></i><i></i><span>4단계 · 링크 만들고 폰에서 확인하기</span></div>
     <div class="bd">
       <ol class="steps">
-        <li><b class="n">4</b><div><strong>파일 정리</strong><p>결과 화면의 내려받기 버튼으로 index.html을 저장하고, 사진과 한 폴더에 넣어요.<br>사진은 JPG로 저장해서 photo1.jpg, photo2.jpg…로 이름을 붙여요. (아이폰 HEIC 사진은 이름만 바꾸면 안 열려요. 너무 큰 사진은 줄여 주세요.)<br>음악은 파일 이름을 music.mp3로 바꿔 같은 폴더에 넣어요.</p></div></li>
-        <li><b class="n">✓</b><div><strong>무료로 링크 만들기 (PC에서)</strong><p>Netlify에 무료로 가입하고 로그인해요.<br>app.netlify.com/drop 에 폴더째 끌어다 놓으면 링크가 생겨요.<br>고칠 때는 같은 사이트에 다시 올리면 돼요.</p></div></li>
-        <li><b class="n">✓</b><div><strong>보내기 전에 폰에서 꼭 눌러 볼 것</strong><p>지도 열림 · 주소 복사 · 계좌 복사 · 공유 · 갤러리 넘기기 · 음악.<br>카톡으로 나한테 먼저 보내서 미리보기 사진도 확인하세요.<br>미리보기 사진이 안 뜨면 클로드에 "카톡 미리보기 사진을 이 주소로 바꿔줘: (내 링크)/photo1.jpg"라고 보내고, 고친 파일을 다시 올리세요.</p></div></li>
+        <li><b class="n">4</b><div><strong>파일 정리</strong><p>index.html과 사진을 한 폴더에 넣어요.<br>사진은 JPG로 저장해서 photo1.jpg, photo2.jpg…로 이름을 붙여요. (아이폰 HEIC 사진은 이름만 바꾸면 안 열려요.)</p></div></li>
+        <li><b class="n">✓</b><div><strong>무료로 링크 만들기 (PC에서)</strong><p>Netlify에 무료로 가입하고 로그인해요.<br><a href="https://app.netlify.com/drop" target="_blank" rel="noopener">app.netlify.com/drop</a> 에 폴더째 끌어다 놓으면 링크가 생겨요.<br>받은 섬마을 파일을 쓸 땐 파일 이름을 index.html로 바꿔서 넣어 주세요.</p></div></li>
+        <li><b class="n">✓</b><div><strong>보내기 전에 폰에서 꼭 눌러 볼 것</strong><p>지도 · 주소 복사 · 계좌 복사 · 공유, 그리고 넣었다면 전화 · 달력 저장까지.<br>공유 버튼은 폰 공유창이 열려요. 거기서 카카오톡을 고르면 돼요.<br>카톡으로 나한테 먼저 보내서 미리보기 사진도 확인하세요.<br>사진이 안 뜨면 클로드에 "카톡 미리보기 사진을 이 주소로 바꿔줘: (내 링크)/photo1.jpg"라고 보내고, 고친 파일을 다시 올리세요.</p></div></li>
       </ol>
     </div>
   </section>
 
   <section class="win butter">
+    <div class="bar"><i></i><i></i><i></i><span>저작권 · 개인정보 꼭 지키기</span></div>
+    <div class="bd">
+      <ul class="note">
+        <li><b>남의 청첩장을 캡처해서 "똑같이 만들어 줘"는 하지 마세요.</b> 디자인·사진·문구에 주인이 있어서 문제가 될 수 있어요.</li>
+        <li>사진과 음악은 <b>직접 만든 것이나 써도 된다고 허락받은 것</b>만 넣어요.</li>
+        <li>글꼴은 <b>상업용 무료</b>인지 확인해요.</li>
+        <li>링크를 아는 사람은 누구나 볼 수 있어요. <b>계좌·연락처·주소</b>는 공개해도 되는 것만 넣어요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="win ">
     <div class="bar"><i></i><i></i><i></i><span>막힐 때</span></div>
     <div class="bd">
       <ul class="note">
         <li><b>버튼이 안 눌려요</b> → 2단계 한 줄을 다시 보내세요.</li>
-        <li><b>사진이 안 보이고 빈 칸이 떠요</b> → 사진 이름이 photo1.jpg처럼 맞는지, index.html과 같은 폴더인지 보세요.</li>
-        <li><b>코드가 중간에 끊겼어요</b> → "continue"라고 보내면 이어서 써 줘요.</li>
-        <li><b>음악이 저절로 안 나와요</b> → 폰은 자동 재생을 막아요. ♪ 버튼을 눌러야 나와요.</li>
-        <li><b>마음에 안 드는 부분이 있어요</b> → "표지 글씨 더 크게", "색 더 따뜻하게"처럼 말로 계속 고치면 돼요.</li>
-        <li>다른 청첩장의 <b>로고·문구·사진은 그대로 가져오지 마세요.</b> 좋은 점만 참고해서 섞는 거예요.</li>
-        <li>친구 청첩장 캡처의 <b>이름·계좌는 가리고</b> 올리세요. 만든 링크는 누구나 볼 수 있으니 공개해도 되는 정보만 넣어요.</li>
-        <li>클로드뿐 아니라 ChatGPT·제미나이에도 그대로 붙여 넣어 쓸 수 있어요.</li>
+        <li><b>사진이 안 보여요</b> → 이름이 photo1.jpg처럼 맞는지, index.html과 같은 폴더인지 보세요.</li>
+        <li><b>코드가 중간에 끊겼어요</b> → "이어서 써줘"라고 보내세요.</li>
+        <li><b>소리가 안 나요</b> → 폰은 자동 재생을 막아요. 화면을 한 번 눌러야 나와요.</li>
+        <li><b>마음에 안 들어요</b> → "표지 글씨 더 크게"처럼 말로 계속 고치면 돼요.</li>
       </ul>
     </div>
   </section>
 
   <section class="win lav">
-    <div class="bar"><i></i><i></i><i></i><span>예시 · 위 영상 게임 청첩장 (HTML + 프롬프트)</span></div>
+    <div class="bar"><i></i><i></i><i></i><span>덤 · 섬마을 게임 청첩장 프롬프트</span></div>
     <div class="bd">
       <ol class="steps">
-        <li><b class="n">1</b><div><strong>게임 청첩장 HTML 파일</strong><p>맨 위 영상 속 청첩장 파일 그대로예요.<br>이름·날짜·주소·계좌는 ○○ 빈칸이라 내 정보로만 바꾸면 돼요.<br>클로드에 이 파일을 올리고 "내 정보로 바꿔줘"라고 하면 바꿔 줘요.</p>
-        <div class="glinks"><a class="cpbig big" href="game.html" target="_blank" rel="noopener">게임 청첩장 열어 보기</a><a class="cpbig big" href="game.html" download="게임청첩장.html">HTML 파일 받기</a></div></div></li>
-        <li><b class="n">2</b><div><strong>게임 청첩장 프롬프트 (처음부터 내 취향으로 만들고 싶다면)</strong><p>3단계 프롬프트 대신 이걸 붙여 넣으세요.<br>레퍼런스 3개는 똑같이 같이 올려요.<br>이름은 <b>"신랑 이름 ♥ 신부 이름"</b> 자리를 바꾸거나, 클로드가 체크리스트로 물어볼 때 알려 주면 돼요.</p>
-        <code class="long" id="game">You are a senior front-end developer, a retro game UI designer and a wedding invitation designer.
-I attached 3 mobile wedding invitations I like. Take only the BEST part of each (the cover layout of #1, the photo flow of #2, the clean spacing of #3) and mix them into ONE invitation that is 100% mine.
+        <li><b class="n">+</b><div><strong>처음부터 내 스타일로 만들고 싶다면</strong><p>1단계 프롬프트 대신 이걸 붙여 넣으세요.<br>AI가 새로 그려서 영상과 똑같지는 않아요.</p><code class="long fold" id="game">섬마을 게임 느낌의 모바일 청첩장을 만들어 줘.
+첨부 자료 없이, 그림까지 네가 코드(SVG)로 직접 그려 줘.
 
-=== MY TASTE (follow this over the references) ===
-- Concept: the whole invitation is a retro 8-bit RPG game. Our wedding is the "MAIN QUEST". Title screen: "WEDDING QUEST".
-- Characters: the groom is PLAYER 1, the bride is PLAYER 2. Couple's names on the title screen: "신랑 이름 ♥ 신부 이름".
-- I love cute game characters, pixel hearts, HUD bars, EXP points, LEVEL UP pop-ups and achievement badges.
-- Colors: deep purple night background (#3B3350), pastel pixel blocks (pink, butter yellow, mint, lavender, sky blue), white pixel text.
-- Fonts: a pixel font for titles and buttons (Galmuri or similar), a soft rounded Korean font for body text. Minimum 13px.
-- Mood: playful but still warm and polite for parents. No dark or scary game vibes.
-- Sound: tiny 8-bit "blip" sounds on buttons, OFF by default, with a 🔊 toggle.
+[느낌]
+파스텔 하늘 · 초록 언덕 · 작은 집 · 꽃길, 통통하고 귀여운 신랑 신부
+둥근 한글 글꼴, 부모님도 편하게 보실 만큼 따뜻하고 단정하게
 
-=== SCREENS (in this order) ===
-1. LOADING bar 0→100% made of pastel pixel blocks, then "▶ PRESS START" blinking. "화면을 눌러 시작하세요".
-2. HUD on top: LV.1, ♥♥♥, EXP bar. Every section the guest reads gives +50 EXP. At 100% → "LEVEL UP!".
-3. INVITATION: our greeting typed out letter by letter like game dialogue, with a ▼ to continue.
-4. LOVE GAUGE: days together + D-day timer (DAYS / HOURS / MIN / SEC).
-5. ACHIEVEMENTS: "우리가 깬 업적" badges (first date, first trip, proposal). Locked badges look gray.
-6. MAIN QUEST = 오시는 길: date, hall, address, reward "맛있는 식사 + 두 사람의 감사 인사".
-   Buttons that REALLY work: 네이버 지도, 카카오맵, 주소 복사.
-7. SAVE POINTS = gallery, swipe sideways like save slots.
-8. SUPPORT ITEM = 마음 전하실 곳: groom side / bride side accounts fold open, "복사" copies the number.
-9. JOIN THE PARTY = RSVP in 3 steps (attend? / whose guest? / name, people, meal). Ends with "QUEST ACCEPTED!".
-10. THANK YOU FOR PLAYING + 링크 공유하기.
-11. Pop-up on first visit: "📜 새 퀘스트 도착!" with date and place, and "오늘 하루 보지 않기".
+[화면 순서]
+1. 로딩 → PRESS START (누르면 꽃이 팡 터짐)
+2. "새 퀘스트 도착!" 편지 팝업 (날짜·장소)
+3. 초대합니다: 인사말이 한 글자씩 써짐
+4. 러브 게이지: 함께한 날 · D-day · 달력
+5. 우리가 깬 업적: 첫 만남, 100일, 프러포즈
+6. 메인 퀘스트 = 오시는 길: 네이버지도 · 카카오맵 · 주소 복사
+7. 저장 지점 = 사진: 옆으로 넘기기
+8. 서포트 아이템 = 계좌: 펼치면 복사 버튼
+9. 파티 참가 = 참석 여부 → "초대 완료!" 하면서 둘이 폴짝
+맨 위에는 레벨과 경험치 막대. 내려갈수록 경험치가 오르고 레벨 업!
 
-=== RULES ===
-- ONE index.html, all CSS and JS inside, no frameworks. Phone first, max-width 440px, nothing cut at 375px.
-- const PHOTOS = ["photo1.jpg", ...] at the top. A missing photo shows a soft "PHOTO n" pixel box.
-- Map, copy, share, RSVP must actually work on a real phone (Kakao share falls back to Web Share API, then copy link).
-- Respect prefers-reduced-motion. Content must stay visible if JS fails.
-- Do not copy any logo, brand name, watermark or text from the references.
-- Talk to me in Korean, short and friendly. Ask me for names, date, hall, address and accounts in ONE checklist before you build.</code><button type="button" class="more" id="moreg">전체 보기 ▾</button><button type="button" class="cpbig big" data-t="game">게임 청첩장 프롬프트 복사</button></div></li>
+[꼭 지킬 것]
+index.html 파일 하나로, JS까지 전부 포함
+지도 · 복사 · 공유 버튼이 폰에서 진짜 눌리게
+특정 게임의 캐릭터 · 음악 · 화면은 따라 하지 않기
+효과음은 네가 새로 만들고, 끄는 버튼 넣기
+글꼴은 상업용 무료만, 코드는 생략 없이 끝까지
+
+만들기 전에 이름 · 날짜 · 예식장 · 주소 · 계좌를 한 번에 물어봐 줘.</code><button type="button" class="more" data-m="game">전체 보기 ▾</button><button type="button" class="cpbig big" data-t="game">섬마을 프롬프트 복사</button></div></li>
       </ol>
     </div>
   </section>
@@ -303,10 +288,10 @@ I attached 3 mobile wedding invitations I like. Take only the BEST part of each 
   <p class="foot">인스타 <a href="https://www.instagram.com/imdanimo/">@imdanimo</a> · 궁금한 건 DM으로 물어봐 주세요</p>
 </main>
 <script>
-document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}));
-document.querySelectorAll('.cpbig').forEach(b=>b.addEventListener('click',()=>{const t=b.textContent;navigator.clipboard.writeText(document.getElementById(b.dataset.t).textContent);b.textContent='복사됨';setTimeout(()=>b.textContent=t,1500)}));
-document.getElementById('moreb').addEventListener('click',e=>{const x=document.getElementById('mix');x.classList.toggle('open');e.target.textContent=x.classList.contains('open')?'접기 ▴':'전체 보기 ▾'});
-document.getElementById('moreg').addEventListener('click',e=>{const x=document.getElementById('game');x.classList.toggle('open');e.target.textContent=x.classList.contains('open')?'접기 ▴':'전체 보기 ▾'});
+const cp=async(b,x,o)=>{let ok=true;try{await navigator.clipboard.writeText(x)}catch{const a=document.createElement('textarea');a.value=x;document.body.append(a);a.select();ok=document.execCommand('copy');a.remove()}b.textContent=ok?'복사됨':'길게 눌러 복사해 주세요';setTimeout(()=>b.textContent=o,1500)};
+document.querySelectorAll('.cmd button').forEach(b=>b.onclick=()=>cp(b,b.previousElementSibling.textContent,'복사'));
+document.querySelectorAll('button.cpbig').forEach(b=>{const o=b.textContent;b.onclick=()=>cp(b,document.getElementById(b.dataset.t).textContent,o)});
+document.querySelectorAll('.more').forEach(b=>b.onclick=()=>{b.textContent=document.getElementById(b.dataset.m).classList.toggle('open')?'접기 ▴':'전체 보기 ▾'});
 </script>
 </body>
 </html>
