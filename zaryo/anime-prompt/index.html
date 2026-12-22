@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="color-scheme" content="light only">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아스트라 6.3이 실제로 쓴 만화·애니 프롬프트 · @imdanimo</title>
+<meta name="description" content="만화 그리기부터 클링 5초 애니까지, 복사해 쓰는 프롬프트 원문">
+<meta property="og:title" content="아스트라 6.3이 실제로 쓴 만화·애니 프롬프트 · @imdanimo">
+<meta property="og:description" content="만화 → 캐릭터 → 클링 4.5, 원문 그대로 복사">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light only;--bg:#FCF0F2;--dot:#f2d6dd;--card:#FCFCF0;--ink:#2B2B2B;--soft:#666666;--lime:#C8F04B;--pink:#F0CCD8;--mint:#D8E4E4;--lav:#DCEBD6;--butter:#F0E4B4}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg) radial-gradient(var(--dot) 1.6px,transparent 1.7px) 0 0/18px 18px;color:var(--ink);font:17px/1.6 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 60px}
+.tag{display:inline-block;background:#22301A;color:var(--lime);font-weight:800;font-size:14px;padding:3px 10px;border-radius:6px;margin-bottom:12px}
+h1{font-size:clamp(30px,7vw,44px);line-height:1.12;letter-spacing:-.03em;font-weight:900;margin:0 0 12px;text-wrap:balance}
+h1 mark{background:var(--lime);color:#2B2B2B;padding:0 .15em;border-radius:6px}
+.lead{color:var(--soft);margin:0 0 26px}
+.win{background:var(--card);border:2.5px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);overflow:hidden;margin:0 0 26px}
+.bar{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:2.5px solid var(--ink);background:var(--pink);font-weight:800;font-size:15px}
+.bar i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);display:inline-block}
+.bar i:nth-child(2){background:var(--butter)}.bar i:nth-child(3){background:var(--mint)}
+.bar span{margin-left:6px}
+.mint .bar{background:var(--mint)}.lav .bar{background:var(--lav)}.butter .bar{background:var(--butter)}
+.bd{padding:16px 18px 18px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px}
+.n{background:var(--lime);color:#2B2B2B;border:2px solid var(--ink);border-radius:8px;padding:0 9px;font-weight:900;height:max-content}
+.steps strong{display:block;font-size:18px}
+.steps p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.cmd{display:flex;align-items:center;gap:8px;margin-top:8px;background:#2B2B2B;color:#FCFCF0;border-radius:10px;padding:10px 10px 10px 14px;font:600 15px/1.4 ui-monospace,Menlo,monospace}
+.cmd code{flex:1;overflow-wrap:anywhere}
+.cmd button{flex:0 0 auto;font:800 14px Pretendard,system-ui,sans-serif;color:#2B2B2B;background:var(--lime);border:2px solid #2B2B2B;border-radius:8px;padding:7px 12px;min-height:40px;cursor:pointer}
+.alt{margin-top:10px;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1.5px solid color-mix(in srgb,var(--ink) 18%,transparent);padding:9px 6px;text-align:left;vertical-align:top}
+th{font-weight:900}
+td b{white-space:nowrap}
+.say{display:grid;gap:12px}
+.say .it{border:2px solid var(--ink);border-radius:10px;background:var(--bg);padding:12px 14px}
+.say .it h3{margin:0 0 6px;font-size:16px}
+.say .it .cmd{margin:6px 0 8px}
+.say .it p{margin:0;font-size:15px;color:var(--soft)}
+ul.note{margin:0;padding-left:20px;display:grid;gap:6px}
+.foot{font-size:14px;color:var(--soft);text-align:center;margin-top:30px}
+a{color:inherit}
+.hero{display:block;width:100%;max-height:68vh;object-fit:cover;object-position:center 30%;border:2px solid var(--ink);border-radius:14px;margin:0 0 18px}
+.cmd.long code{white-space:pre-wrap;font-size:13.5px;line-height:1.5}
+.cmd.long{align-items:flex-start}
+.ex{display:inline-block;background:var(--butter);border:1.5px solid var(--ink);border-radius:6px;font-size:12px;font-weight:800;padding:0 6px;margin-left:6px;vertical-align:2px}
+.warn{color:#B4234A;font-weight:800}
+.cmd.long.p{display:block}.cmd.long.p code{display:block;max-height:300px;overflow:auto;padding-right:4px}.cmd.long.p button{width:100%;margin-top:10px;min-height:46px}
+.hero{max-height:none!important}
+.wrap{padding-top:78px!important}
+.tag{color:#ffd6ea!important}
+</style>
+<link rel="stylesheet" href="../theme.css">
+</head>
+<body><a class="zr-back" href="../index.html">← 자료실로</a>
+<main class="wrap">
+  <div class="tag">@imdanimo · 만화→애니 · 댓글 '애니'</div>
+  <h1>아스트라 6.3이<br>실제로 쓴 <mark>만화·애니 프롬프트</mark></h1>
+  <p class="lead">저는 한국말로 짧게 말했고, 아래 영어는 <b>아스트라가 직접 쓴 원문</b>이에요. 복사 버튼을 눌러 그대로 붙여 넣으면 돼요.</p>
+  <img class="hero" src="clocktower.jpg" alt="아스트라가 그린 시계탑 결투 흑백 만화 한 페이지">
+<section class="win "><div class="bar"><i></i><i></i><i></i><span>STEP 1 · 만화 한 페이지 그리기 (GPT)</span></div><div class="bd"><ol class="steps"><li><b class="n">1</b><div><strong>GPT에 붙여 넣기</strong><div class="cmd long p"><code>Use case: illustration-story. Draw a gorgeous, exceptionally crisp cinematic BLACK AND WHITE paper manga page of an original rooftop duel. Full flat inked vertical comic page for a phone screen, portrait ratio near 9:16. The only two figures are new original adult fantasy duelists. On the right is a captivating dark-haired young woman, expressive almond eyes, side-swept wispy fringe and a high long raven ponytail tied with two fluttering paper ribbons, a tiny crescent stud at her ear, wearing a clean white long split-tail high-collared coat with black piping, black gloves, black leggings and calf boots. On the left is a striking young man with messy, windswept WHITE wavy hair, dark brows, a tiny black diamond mark below his left eye, wearing a long flowing black wrapped coat and trailing black scarf. He and she have opposite black and white silhouettes. Consistent faces, build, attire and screen direction throughout this page. Set on a high rooftop over a tiled mountain city with one beautiful monumental astronomical clock tower and clouds far below it. Wind whips through both duelists’ hair and lifts little ivory paper fragments. No uniforms, no existing characters. Hand-inked Japanese fantasy manga on clean white paper, luminous beautiful faces, precise varied G-pen strokes, clear confident anatomy, solid black shapes, halftone dots, delicate crosshatched linework. Intentional composition, dynamic cinematic camera angles, sequential storytelling. Pure monochrome.
+Design exactly four panels in three horizontal bands with two thin, strictly horizontal white gutters.
+The top quarter is split diagonally into two intimate three-quarter close-ups of each duelist looking directly across at the other, his luminous wind-swept white curls and fierce eyes left, her delicate lovely face and quiet confident eyes right, black high ponytail behind. A tiny paper crescent flutters in the empty space between them.
+The second band, also one quarter, is one borderless dynamic wide view down the abyss BETWEEN the rooftops from a high camera, incredible perspective. The two duelists have just leapt off diagonally opposite tile roofs, bodies extended through the air with feet trailing, racing toward each other framed against a round white clock face with elegant black zodiac hour markers on a faraway tower. Lots of open white air between the two figures.
+The entire lower half: a glorious full-width splash of their first clash in the air. Huge foreground characters, visible faces. The camera is now low, looking up, with the white-haired man in black on the upper LEFT and the raven-ponytailed heroine in white surging up on the lower RIGHT. Full-body movement, both feet off the ground, hair and fabric carved into long graphic arcs. The two bright blades they hold cross in a clear X between their faces in a great burst of white light, brilliant sparks scattering, radiating speed lines with dark negative shapes. Confident perspective, hands convincingly gripping their own hilts, no extra limbs or disconnected objects. Only two people. Clock tower in deep perspective, few flying tile chips in foreground. Dramatic, exhilarating, elegant, no injury. No lettering of any kind, absolutely no speech balloons, text, SFX, borders around the page, captions, watermark, logo or mockup.</code><button type="button">복사</button></div><p>4칸짜리 세로 만화예요. 얼굴 두 칸 → 뛰어드는 칸 → 부딪히는 큰 칸 순서로 짜여 있어요.</p></div></li><li><b class="n">!</b><div><strong>왜 이렇게 길어요?</strong><p>칸마다 카메라 위치, 누가 왼쪽·오른쪽인지, 손이 칼을 제대로 쥐는지까지 적어서 그래요. 이 셋을 적으면 장면을 원하는 대로 잡기 쉬워요.</p></div></li></ol></div></section><section class="win mint"><div class="bar"><i></i><i></i><i></i><span>STEP 2 · 캐릭터만 다시 그리기 (GPT)</span></div><div class="bd"><ol class="steps"><li><b class="n">1</b><div><strong>나온 그림을 올리고 붙여 넣기</strong><div class="cmd long p"><code>Use case: illustration-story. EDIT the uploaded vertical comic page of two original adult rivals at an astronomical clock tower. Redraw the two people in all four panels so that the contrast in their personalities is immediately unmistakable. Replace the current glamorous white curls and the severe high ponytail COMPLETELY. These are two entirely original people in an original fantasy; keep the sky, clock, layouts, inked poses, opposing black and white costumes, ground direction and atmosphere of the supplied page. Never reuse a franchise costume, emblem or character.
+
+LEFT in every panel is a quiet, intimidating adult man. He is compact and athletic, with short tousled INK BLACK hair, a little jagged fringe swept up toward the right, a single small silver streak above his left temple, dark straight eyebrows, narrow slightly hooded eyes looking sidelong, subtle fine fatigue shadows below his eyes, small black diamond marking under one eye and a lean angular jaw. No smile, quiet, impassive, aloof. Calm and menacing, absolutely still even in a gust of wind. He wears the original flowing black high-necked wrap coat from the supplied image, an asymmetrical black scarf whipping behind his shoulder, no white neckcloth or uniform. His movement in the wide shots should feel precise, sudden and swift.
+
+RIGHT in every panel is a gentle young adult woman with exceptionally soft, detailed romantic shoujo portrait drawing. Her glossy long, silky jet black hair is worn fully DOWN and perfectly straight, flowing past her waist. A delicate, light, feathery fringe grazes her brows, with a small split over one eyebrow. One tiny white crescent hairpin near her temple holds a very thin side braid. A tiny crescent earring. No ponytail or updo. Large, luminous, rounded soft dark eyes that slope gently down at their outer corners, incredibly fine lashes, slightly raised inner brows, delicate rounded cheeks with faint ink blush marks and small lips. In the portrait she looks quiet, a little shy and startled, meeting the man's gaze with warmth and vulnerability. Her expression in the bottom combat panel is quietly resolute, still the same lovely round face. Keep the split-tail flowing white coat with dark piping and dark leggings. Long, free trailing black hair, with the weight and fluidity of a ribbon of black silk in the wide shots. She should be as formidable as the man despite her sweet expression.
+
+Render these exact new two designs consistently in the two top portraits, in the two tiny figures launched in the middle and in the two big figures in the final splash. In particular both the man's hair and the woman's hair must be BLACK throughout every single panel. Use clean white rim lighting to outline the man's black hair against his coat. In the top close-ups, emphasize the stark contrast between his tired razor-sharp stare and her tender slightly hesitant one. Quiet empty white space around their expressions with a fluttering scrap of white paper between them. Maintain the incredible energy of the bottom image, the two steel blades meeting in an X amid brilliantly white sparks, and convincing hands and poses. Full flat portrait manga page. Exquisite black and white hand-drawn pen strokes, halftone screentone, delicate etching, dynamic speed hatching. Artwork only. No dialogue, words, captions, watermarks, lettering, speech bubbles or signature.</code><button type="button">복사</button></div><p>첫 그림은 인상이 너무 화려해서, 구도는 두고 두 사람만 바꿨어요. 위에 있는 그림이 이 결과예요.</p></div></li></ol></div></section><section class="win butter"><div class="bar"><i></i><i></i><i></i><span>STEP 3 · 5초 애니로 만들기 (클링 4.5)</span></div><div class="bd"><ol class="steps"><li><b class="n">1</b><div><strong>설정</strong><p><b>클링 4.5 · 세로 9:16 · 5초 · 480p</b><br>저는 힉스필드에서 만들었고 한 편에 5크레딧 들었어요. 크레딧은 바뀔 수 있으니 만들기 전에 확인하세요.</p></div></li><li><b class="n">2</b><div><strong>만화를 참조 이미지로 올리고 붙여 넣기 · 흑백판</strong><div class="cmd long p"><code>Animate the exact characters and sequential panels into a full-screen hand-drawn anime, 5 seconds vertical. 0–1s close-ups of the short black-haired man's cool narrow eyes and the woman's shy soft eyes beneath long loose black hair. Wind lifts her hair. 1–3s they leap from opposite tiled roofs toward the astronomical clock tower, camera diving with them. 3–5s blades cross once in midair, sparks burst into slow motion, fabric and hair keep moving. Fluid character animation, expressive monochrome ink, consistent faces and outfits. No lettering or panel borders.</code><button type="button">복사</button></div></div></li><li><b class="n">3</b><div><strong>컬러로 뽑고 싶으면</strong><p>① 만화부터 컬러로 칠하고 ② 위 프롬프트에서 <b>expressive monochrome ink</b>를 지우고 ③ 맨 앞과 맨 끝에 아래 두 줄을 넣으세요.</p><div class="cmd"><code>FULL COLOR anime, not black and white.</code><button type="button">복사</button></div><div class="cmd"><code>No grayscale, no monochrome, no lettering, no panel borders.</code><button type="button">복사</button></div></div></li></ol></div></section><section class="win lav"><div class="bar"><i></i><i></i><i></i><span>내 장면으로 바꾸기</span></div><div class="bd"><ol class="steps"><li><b class="n">1</b><div><strong>빈칸만 채우는 틀 <span class=ex>예시</span></strong><div class="cmd long p"><code>Animate the exact characters of the start frame into a full-screen hand-drawn anime, 5 seconds vertical.
+0–1s: close-ups of [왼쪽 사람의 눈·머리] and [오른쪽 사람의 눈·머리]. Wind lifts [머리카락이나 옷].
+1–3s: they [큰 움직임] toward [장소], camera diving with them.
+3–5s: [하이라이트 한 순간], [튀는 것] burst into slow motion, fabric and hair keep moving.
+Fluid character animation, consistent faces and outfits. No lettering or panel borders.</code><button type="button">복사</button></div></div></li><li><b class="n">2</b><div><strong>영어가 어려우면 GPT한테 맡기기 <span class=ex>예시</span></strong><div class="cmd long p"><code>이 만화 페이지를 클링 4.5로 5초짜리 애니로 만들 거야. 0~1초, 1~3초, 3~5초로 나눠서 캐릭터 움직임이랑 카메라 움직임을 영어 프롬프트로 써 줘. 글자·말풍선은 나오지 않게.</code><button type="button">복사</button></div></div></li></ol></div></section><section class="win"><div class="bar"><i></i><i></i><i></i><span>알아 두면 좋아요</span></div><div class="bd"><ul class="note">
+<li>같은 프롬프트라도 결과는 매번 조금씩 달라요.</li>
+<li>처음엔 480p로 움직임만 보고, 마음에 들 때 1080p로 다시 뽑으세요.</li>
+<li>여기 캐릭터는 새로 만든 두 사람이에요. 기존 만화·애니 캐릭터로 만들면 저작권 문제가 생길 수 있어요.</li>
+<li><span class="ex">예시</span> 표시는 쓰기 쉽게 정리한 문장이고, 나머지 긴 영어는 실제로 쓴 원문이에요.</li>
+<li>내 얼굴을 넣고 싶으면 → <a href="../anime/index.html"><b>만화 한 장으로 내 얼굴 애니</b></a></li>
+</ul></div></section>
+<p class="foot">인스타 <a href="https://www.instagram.com/imdanimo/">@imdanimo</a></p>
+</main>
+<script>
+document.querySelectorAll('.cmd button').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard.writeText(b.previousElementSibling.textContent);b.textContent='복사됨';setTimeout(()=>b.textContent='복사',1500)}));
+</script>
+</body>
+</html>
