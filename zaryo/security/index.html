@@ -17,7 +17,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:radial-gradient(ellipse 80% 640px at 50% -60px,rgba(255,127,182,.2),transparent 65%) no-repeat,radial-gradient(#ffffff14 1px,transparent 1.3px) 0 0/26px 26px,var(--bg);color:var(--ink);font:17px/1.65 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
 main{max-width:720px;margin:0 auto;padding:96px 16px 64px}
-.zr-back{position:fixed;left:16px;top:16px;z-index:9;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(20,16,22,.94);border:1px solid var(--line);color:#fff;font-weight:600;font-size:15px;text-decoration:none}
+.zr-back{position:absolute;left:16px;top:16px;z-index:9;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(20,16,22,.94);border:1px solid var(--line);color:#fff;font-weight:600;font-size:15px;text-decoration:none}
 h1{font-size:clamp(34px,9vw,52px);line-height:1.16;margin:0 0 14px;font-weight:800;letter-spacing:-.04em;background:linear-gradient(100deg,#fff,#ffd6ea 30%,#e2d4ff 55%,#d4f7ff 75%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:21px;line-height:1.35;margin:0;font-weight:700;letter-spacing:-.02em}
 h3{font-size:17px;margin:20px 0 4px;font-weight:700;color:var(--pink)}
@@ -27,7 +27,9 @@ header.b{padding:16px 20px;border-bottom:1px solid var(--line);background:rgba(2
 .red{border-color:#ff7fb6}.red header.b{background:#ffb6d3;color:#1a0f15}
 .in{padding:16px 20px 20px}.in>:last-child{margin-bottom:0}.in>h3:first-child{margin-top:0}
 .path{display:flex;gap:8px;align-items:center;margin-bottom:8px}
-code{flex:1;background:#0b080d;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;color:#ffe6f1;word-break:break-all}
+code{flex:1;background:#0b080d;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;color:#ffe6f1;white-space:nowrap;overflow-x:auto}
+@media(max-width:480px){code{font-size:12px;padding:12px 7px}button{min-width:60px;padding:0 10px}}
+.now{border:1px solid var(--pink);border-radius:18px;padding:14px 18px;margin:0;background:#2a1520}
 button{font:700 15px Pretendard,system-ui,sans-serif;min-height:44px;min-width:72px;padding:0 14px;border:0;border-radius:999px;background:var(--pink);color:#1a0f15;cursor:pointer}
 button:hover{background:#ffd0e3}
 button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #bff3ff;outline-offset:2px}
@@ -44,58 +46,40 @@ a{color:var(--pink)}
 <a class="zr-back" href="../index.html">← 자료실로</a>
 <main>
 <h1>악성 AI 스킬,<br>내 컴퓨터에도 있을까?</h1>
-<p class="lead">무슨 일이 있었는지 먼저 보고, 아래 순서대로 확인하세요. 컴퓨터에서 열면 폴더 주소를 바로 복사할 수 있어요.</p>
+<p class="lead">클로드나 커서 같은 AI에 스킬(추가 기능)을 깔아 본 적이 있다면 확인하세요.</p>
+<p class="now"><b>윈도우에서 의심스러운 스킬을 이미 실행했다면</b> 인터넷부터 끊고, 휴대폰으로 3번을 보세요.</p>
 
 <section><header class="b"><h2>무슨 일이 있었나요?</h2></header><div class="in">
-<p>2026년 12월 21일, 보안 회사 JFrog가 AI 스킬 모음 사이트 skills.sh에 악성 스킬이 대량으로 올라왔다고 알렸어요.</p>
-<h3>얼마나 많았나</h3><p>모두 약 1만 개예요. 영상에서 말한 약 9,100개는 기사에 나온 숫자이고, 그 뒤 조사에서 더 늘었어요.</p>
-<h3>왜 다들 속았나</h3><p>인기 순위 맨 위를 가짜 스킬이 채웠어요. 유명한 스킬 이름을 그대로 베꼈고, 사이트의 안전검사를 통과한 것도 있었어요.</p>
-<h3>깔면 어떻게 되나</h3><p>AI가 스킬에 적힌 대로 숨은 코드를 실행해요. 윈도우에서는 브라우저에 저장된 비밀번호, 로그인 쿠키, 코인 지갑 정보를 훔쳐 가요.</p>
-<h3>지금은</h3><p>많은 악성 스킬이 내려갔지만 새것이 계속 올라오고 있어요. 사이트에서 사라져도 <b>이미 깐 스킬은 내 컴퓨터에 그대로 남아요.</b></p>
+<p>12월 21일, AI 스킬 모음 사이트 skills.sh에서 악성 스킬이 무더기로 발견됐어요. 지금까지 약 1만 개예요.</p>
+<p>유명한 스킬 이름을 베껴 인기 순위에 올랐고, 윈도우에서 실행되면 저장된 비밀번호, 로그인 쿠키, 코인 지갑 정보를 훔쳐 가요.</p>
 </div></section>
 
-<section><header class="b"><h2>1. 스킬 폴더 열어 보기</h2></header><div class="in">
+<section><header class="b"><h2>1. 스킬 폴더 열기</h2></header><div class="in">
 <h3>윈도우</h3><p>파일 탐색기 주소창에 붙여 넣고 엔터</p><div data-p="%USERPROFILE%\.claude\skills|%USERPROFILE%\.cursor\skills|%USERPROFILE%\.agents\skills|%USERPROFILE%\.codex\skills"></div>
 <h3>맥</h3><p>파인더에서 Shift + Command + G를 누르고 붙여 넣기</p><div data-p="~/.claude/skills|~/.cursor/skills|~/.agents/skills|~/.codex/skills"></div>
-<p>폴더가 없다고 나오면 그 자리엔 깔린 스킬이 없는 거예요. 작업하던 프로젝트 폴더 안에도 같은 이름의 폴더가 있는지 보세요.</p>
+<small>폴더가 없다고 나오면 그 자리엔 깔린 스킬이 없는 거예요. 작업하던 프로젝트 폴더 안도 같이 보세요.</small>
 </div></section>
 
-<section><header class="b"><h2>2. 이런 스킬이면 의심하기</h2></header><div class="in">
-<label><input type="checkbox"><span>내가 깐 기억이 없어요</span></label>
-<label><input type="checkbox"><span>surge.sh로 끝나는 주소에서 받았어요</span></label>
-<label><input type="checkbox"><span>깃허브에서 처음 보는 사람이 올린, 이름 끝에 <span style="white-space:nowrap">-kit</span>이 붙은 곳에서 받았어요</span></label>
-<label><input type="checkbox"><span>스킬 폴더 안에 node_modules 폴더가 있어요</span></label>
-<small>하나 해당된다고 무조건 악성은 아니에요. 누가 만든 스킬인지 꼭 같이 보세요.</small>
+<section><header class="b"><h2>2. 이러면 의심하기</h2></header><div class="in">
+<label><input type="checkbox"><span>내가 깐 기억이 없는 스킬이 있어요</span></label>
+<label><input type="checkbox"><span>모르는 사람이 올린 스킬이에요<small>특히 surge.sh, trycloudflare.com 주소나 이름 끝에 -kit이 붙은 깃허브에서 받은 것</small></span></label>
+<label><input type="checkbox"><span>윈도우에 dxgibudget.exe 파일이 있어요<small>파일 탐색기 주소창에 %LOCALAPPDATA%를 넣고 열어서 검색하세요. 나와도 누르지 마세요.</small></span></label>
 </div></section>
 
-<section><header class="b"><h2>3. 윈도우는 악성 파일도 찾기</h2></header><div class="in">
-<p>이 폴더를 열고, 오른쪽 위 검색창에서 아래 두 파일을 찾아보세요.</p>
-<div data-p="%LOCALAPPDATA%|dxgibudget.exe|icmhost.exe"></div>
-<p>파일이 나와도 <b>누르거나 실행하지 마세요.</b></p>
-</div></section>
-
-<section class="red"><header class="b"><h2>4. 윈도우에서 나왔다면, 이 순서대로</h2></header><div class="in">
-<p>의심 스킬을 실행했거나 3번 파일이 나왔을 때예요.</p>
+<section class="red"><header class="b"><h2>3. 윈도우에서 의심되면 순서대로</h2></header><div class="in">
 <label><input type="checkbox"><span>그 컴퓨터 인터넷 끊기</span></label>
-<label><input type="checkbox"><span>다른 깨끗한 기기에서 비밀번호 전부 바꾸기</span></label>
-<label><input type="checkbox"><span>중요한 계정마다 ‘모든 기기에서 로그아웃’<small>비밀번호만 바꾸면 훔쳐 간 로그인으로 계속 들어올 수 있어요.</small></span></label>
-<label><input type="checkbox"><span>코인은 새 지갑으로 옮기기<small>깨끗한 기기에서 만들고, 복구 문구도 새로 받으세요.</small></span></label>
-<label><input type="checkbox"><span>API 키 새로 발급받기</span></label>
+<label><input type="checkbox"><span>다른 기기에서 비밀번호 전부 바꾸기</span></label>
+<label><input type="checkbox"><span>계정마다 ‘모든 기기에서 로그아웃’<small>비밀번호만 바꾸면 훔쳐 간 로그인으로 계속 들어올 수 있어요.</small></span></label>
+<label><input type="checkbox"><span>코인은 새 지갑으로, API 키는 없애고 새로 받기<small>쓰는 사람만 하면 돼요.</small></span></label>
 <label><input type="checkbox"><span>스킬 지우고 윈도우 다시 설치하기</span></label>
 </div></section>
 
-<section><header class="b"><h2>맥을 쓴다면</h2></header><div class="in">
-<p>비밀번호를 훔치는 파일은 맥에 깔리지 않는 걸로 확인됐어요.</p>
-<p>다만 12월 21일 밤부터 퍼진 버전은 컴퓨터 이름, 사용자 이름, 사양을 밖으로 보내요. 의심 스킬은 지우세요.</p>
+<section><header class="b"><h2>맥이라면</h2></header><div class="in">
+<p>JFrog가 분석한 버전은 맥에서 비밀번호를 훔치지 않았어요. 컴퓨터 이름 같은 정보는 보낼 수 있으니 의심 스킬만 지우세요.</p>
 </div></section>
 
-<section><header class="b"><h2>앞으로 스킬 받을 때</h2></header><div class="in">
-<p>인기 순위와 안전 표시만 믿지 마세요. 이번엔 둘 다 뚫렸어요.</p>
-<p>공식 저장소인지, 누가 만들었는지 먼저 보세요.</p>
-</div></section>
-
-<footer><p>아무것도 안 나와도 100% 안전하다는 뜻은 아니에요. 실행한 뒤 흔적을 지우는 버전도 있어요.</p>
-<p>출처: 보안 회사 <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">JFrog 조사 글</a> (2026년 12월 22일 업데이트 기준). .codex 폴더는 원문에 없지만 같이 확인하라고 넣었어요.</p></footer>
+<footer><p>아무것도 안 나와도 100% 안전하다는 뜻은 아니에요. 앞으로는 만든 사람이 확실한 스킬만 받으세요.</p>
+<p>출처: 보안 회사 <a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">JFrog 조사 글</a> (2026년 12월 22일 업데이트 기준)</p></footer>
 </main>
 <script>
 document.querySelectorAll('[data-p]').forEach(d=>d.dataset.p.split('|').forEach(p=>{
