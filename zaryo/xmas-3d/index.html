@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>크리스마스 3D 영상 프롬프트 · 단</title>
+<meta name="description" content="클로드에 블렌더 연결하는 법과 크리스마스 3D 영상 프롬프트">
+<meta property="og:title" content="크리스마스 3D 영상 프롬프트 · 단">
+<meta property="og:description" content="블렌더 연결부터 복사해서 쓰는 프롬프트까지 한 장에 담았어요.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="../theme.css">
+<style>
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{font-size:17px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:680px;margin:0 auto;padding:76px 18px 60px}
+h1{font-size:clamp(31px,8.6vw,46px);line-height:1.2;letter-spacing:-.03em;font-weight:900;margin:22px 0 12px}
+h2{font-size:25px;line-height:1.3;letter-spacing:-.02em;font-weight:900;margin:52px 0 14px}
+h3{font-size:18px;margin:0 0 4px;color:#fff}
+p{margin:0 0 12px;color:#d9ccd4}b{color:#fff}
+img{display:block;width:100%}
+.lead{font-size:18px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+li.s{display:grid;grid-template-columns:auto 1fr;gap:13px}li.s p{margin:0}
+.n{font-weight:900;height:30px}
+.pane{background:#1c151a;border:1px solid #ffffff29;border-radius:20px;padding:20px 18px;margin:0 0 16px}
+.warn{border-color:#ffb6d3}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+button{font:800 16px Pretendard,system-ui,sans-serif;border:0;border-radius:12px;min-height:46px;padding:0 18px;cursor:pointer;white-space:nowrap}
+pre{margin:0;padding:16px;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;font:500 15.5px/1.7 Pretendard,system-ui,sans-serif;background:#0d090c!important;border:1px solid #ffffff1f;border-radius:14px!important}
+.say{background:#ffdae6;color:#161216;font-weight:800;font-size:17px;padding:9px 14px;display:inline-block;margin-bottom:6px}
+.fix>div{margin-bottom:20px}.fix>div:last-child{margin:0}.fix p{margin:0}
+figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
+.zr-back{position:absolute}
+.foot{text-align:center;margin-top:46px;font-size:15px}
+</style>
+</head>
+<body><a class="zr-back" href="../index.html">← 자료실로</a>
+<main>
+<img src="after.jpg" alt="눈 오는 크리스마스 밤거리를 달리는 빨간 차">
+<h1>크리스마스 3D 영상 프롬프트</h1>
+<p class="lead">댓글 남겨 줘서 고마워요! 영상에서 보여 드린 <b>블렌더 연결 방법</b>과 <b>프롬프트</b>를 여기 다 모았어요. 블렌더는 무료 3D 프로그램이에요.</p>
+
+<h2>1. 클로드에 블렌더 연결하기</h2>
+<div class="pane"><ol>
+<li class="s"><span class="n">1</span><div><h3>프로그램 두 개 깔기</h3><p><a href="https://www.blender.org/download/">블렌더</a>(5.1 이상 추천)와 <a href="https://claude.com/download">클로드 데스크톱 앱</a>을 깔아요. 인터넷 창에서 쓰는 클로드로는 연결이 안 돼요.</p></div></li>
+<li class="s"><span class="n">2</span><div><h3>블렌더에 연결 도구 넣기</h3><p><a href="https://www.blender.org/lab/mcp-server/">블렌더 공식 페이지</a>를 열고, 설치 링크를 마우스로 끌어서 블렌더 창에 놓아요. 저장소를 추가할지 물으면 허용하고, <b>같은 링크를 한 번 더</b> 끌어다 놓으면 설치돼요.</p></div></li>
+<li class="s"><span class="n">3</span><div><h3>블렌더에서 켜기</h3><p>Edit → Preferences → Add-ons에서 <b>MCP</b>를 찾아 켜요. 서버가 돌고 있다는 말(Server is running)이 보이면 됐어요.</p></div></li>
+<li class="s"><span class="n">4</span><div><h3>클로드에서 연결하기</h3><p>클로드 데스크톱 설정의 커넥터(Connectors)에서 <b>Blender</b>를 검색해 추가해요. 무료 요금제에서도 돼요.</p></div></li>
+</ol></div>
+<div class="pane warn"><h3>먼저 저장해 두세요</h3><p style="margin:0">클로드가 만든 코드가 내 블렌더에서 바로 실행돼요. 중요한 작업 파일은 따로 복사해 두고, 처음엔 새 파일에서 해 보세요.</p></div>
+<div class="pane"><h3>클로드 코드를 쓴다면</h3><p style="margin:0">연결 없이 “블렌더 파이썬 코드로 만들어 줘”라고 해도 돼요. 저는 이번 거리 장면을 이렇게 만들었어요.</p></div>
+
+<h2>2. 영상 프롬프트</h2>
+<p>여러 번 나눠서 말한 내용을 <b>하나로 정리한 프롬프트</b>예요. 그대로 붙여 넣고, 차 색이나 장소만 바꿔 써도 돼요.</p>
+<div class="pane"><div class="top"><h3 style="margin:0">크리스마스 밤거리</h3><button data-c="p1">복사하기</button></div>
+<pre id="p1">블렌더로 눈 오는 크리스마스 밤거리를 빨간 스포츠카가 달리는 3D 영상을 만들어 줘.
+외부 모델이나 사진은 쓰지 말고 전부 코드로 만들어 줘.
+
+[영상]
+- 세로 1080×1920, 24fps, 8초
+- 렌더 엔진은 Cycles, 움직일 때 흐려지는 효과(모션 블러) 켜기
+
+[자동차]
+- 낮고 넓은 빨간 스포츠카 한 대만
+- 빨간 후미등 불빛이 젖은 길에 비치게
+- 시속 100km 정도로 달리고, 바퀴 뒤로 눈이 튀게
+
+[거리]
+- 양옆에 창문 불이 켜진 높은 건물과 네온사인
+- 가운데는 젖어서 불빛이 비치고, 가장자리는 눈이 쌓인 도로
+- 맞은편과 옆 차선에 다른 차 몇 대
+
+[크리스마스]
+- 길 양옆에 눈 쌓인 트리를 줄지어 세우고 노란 전구 감기
+- 길 위로 전구줄과 큰 별 장식 여러 줄
+- 가로등에는 리스, 가게 앞에는 전구줄
+- 길 끝에는 아주 큰 크리스마스트리
+
+[빛과 날씨]
+- 짙은 파란 밤하늘과 따뜻한 노란 불빛
+- 눈이 계속 내리고, 멀리는 옅은 안개
+
+[카메라]
+- 차 바로 뒤 낮은 곳에서 따라가기(렌즈 27mm)
+- 4~5초쯤부터 천천히 뒤로 물러나며 위로 올라가서 거리 전체와 큰 트리 보여 주기
+
+먼저 사진 한 장만 뽑아서 보여 줘. 내가 좋다고 하면 그때 영상으로 뽑아 줘.</pre></div>
+<p>같은 프롬프트라도 결과는 매번 조금씩 달라요. 첫 사진을 보고 아래처럼 말로 고쳐 나가면 돼요.</p>
+
+<h2>3. 말로 고치기</h2>
+<figure><img src="before.jpg" alt="첫 시도: 눈길을 달리는 빨간 차"><figcaption>제 첫 시도예요. 트리도 전구도 없었어요.</figcaption></figure>
+<p>이 영상을 만들면서 제가 실제로 했던 말들이에요. 길게 안 써도 돼요.</p>
+<div class="pane fix">
+<div><span class="say">그냥 빨간 차만 그려, 3대 넣지 마</span><p>주인공 차를 한 대로 줄였어요.</p></div>
+<div><span class="say">트리 세워서 뽑아줘</span><p>휑하던 길에 트리가 줄지어 섰어요.</p></div>
+<div><span class="say">크리스마스 느낌 내고 싶다고</span><p>파란 밤하늘과 따뜻한 전구 불빛을 더했어요.</p></div>
+</div>
+<div class="pane"><div class="top"><h3 style="margin:0">고칠 때 쓰는 문장</h3><button data-c="p2">복사하기</button></div>
+<pre id="p2">방금 장면에서 [트리]만 고쳐 줘. [길 양옆에 줄지어 세우고 전구를 감아 줘.]
+나머지는 그대로 두고, 고친 사진 한 장만 먼저 보여 줘.</pre></div>
+<p>프롬프트 작성 팁은 다음 영상에서 공개할게요. 메리 크리스마스!</p>
+<p class="foot">만든 사람 단 · <a href="https://www.instagram.com/danimonoo/">@danimonoo</a><br>연결 방법은 2026년 12월 24일 <a href="https://claude.com/resources/tutorials/using-the-blender-connector-in-claude">클로드 공식 안내</a>를 보고 적었어요.</p>
+</main>
+<script>
+document.querySelectorAll('button[data-c]').forEach(b=>b.onclick=async()=>{
+  const e=document.getElementById(b.dataset.c);let ok=true;
+  try{await navigator.clipboard.writeText(e.textContent)}catch(_){
+    const r=document.createRange();r.selectNodeContents(e);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+  b.textContent=ok?'복사됐어요':'길게 눌러 복사';setTimeout(()=>b.textContent='복사하기',1800)})
+</script>
+</body></html>
