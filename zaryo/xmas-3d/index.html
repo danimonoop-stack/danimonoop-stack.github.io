@@ -27,12 +27,13 @@ li.s{display:grid;grid-template-columns:auto 1fr;gap:13px}li.s p{margin:0}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
 button{font:800 16px Pretendard,system-ui,sans-serif;border:0;border-radius:12px;min-height:46px;padding:0 18px;cursor:pointer;white-space:nowrap}
 pre{margin:0;padding:16px;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;font:500 15.5px/1.7 Pretendard,system-ui,sans-serif;background:#0d090c!important;border:1px solid #ffffff1f;border-radius:14px!important}
-.say{background:#ffdae6;color:#161216;font-weight:800;font-size:17px;padding:9px 14px;display:inline-block;margin-bottom:6px}
-.fix>div{margin-bottom:20px}.fix>div:last-child{margin:0}.fix p{margin:0}
 figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
 .zr-back{position:absolute}
 .tag{display:inline-block;background:#ffb6d3;color:#1a0f15;font-weight:900;font-size:16px;padding:5px 13px;border-radius:9px;margin:22px 0 0}.tag+h1{margin-top:10px}
 .tabs{display:flex;gap:8px;margin-bottom:12px}.tabs button{flex:1;background:#0d090c!important;color:#f6eef3!important;border:1px solid #ffffff40!important;box-shadow:none!important}.tabs button.on{background:#ffdae6!important;color:#161216!important}pre[hidden]{display:none}pre[lang=en]{word-break:normal}
+li.s ul,.pane ul{margin:8px 0 0;padding-left:19px;color:#d9ccd4}.pane ul li{margin:0 0 7px}video{display:block;width:100%;border-radius:18px}.sub{margin:26px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.5;margin:0 0 16px}th,td{text-align:left;vertical-align:top;padding:11px 8px;border-bottom:1px solid #ffffff24;color:#d9ccd4}th{color:#ffb6d3;font-weight:800}td:last-child{color:#fff}
+dl{margin:0}dt{font-weight:800;color:#ffb6d3}dd{margin:2px 0 14px;color:#d9ccd4}dd:last-child{margin:0}
 .foot{text-align:center;margin-top:46px;font-size:15px}
 </style>
 </head>
@@ -44,22 +45,35 @@ figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
 <p class="lead">댓글 남겨 줘서 고마워요! 영상에서 보여 드린 <b>블렌더 연결 방법</b>과 <b>프롬프트</b>를 여기 다 모았어요. 블렌더는 무료 3D 프로그램이에요.</p>
 <p>폰으로는 보기만 하고, <b>만들 때는 컴퓨터로</b> 열어 주세요.</p>
 
-<h2>1. 클로드에 블렌더 연결하기</h2>
+<h2>1. 블렌더 설치하고 클로드에 연결하기</h2>
+<p>블렌더는 3D를 만드는 프로그램이고, <b>MCP</b>는 클로드가 블렌더를 대신 움직이게 이어 주는 다리예요. 블렌더 안에 다리를 놓고, 클로드에서 그 다리를 켜면 끝이에요.</p>
 <div class="pane"><ol>
-<li class="s"><span class="n">1</span><div><h3>프로그램 두 개 깔기</h3><p><a href="https://www.blender.org/download/">블렌더</a>(5.1 이상 추천)와 <a href="https://claude.com/download">클로드 데스크톱 앱</a>을 깔아요. 인터넷 창에서 쓰는 클로드로는 연결이 안 돼요.</p></div></li>
-<li class="s"><span class="n">2</span><div><h3>블렌더에 연결 도구 넣기</h3><p><a href="https://www.blender.org/lab/mcp-server/">블렌더 공식 페이지</a>를 열고, <b>MCP 연결 도구 설치 링크</b>를 마우스로 끌어서 블렌더 창에 놓아요. 저장소를 추가할지 물으면 허용하고, <b>같은 링크를 한 번 더</b> 끌어다 놓으면 설치돼요.</p></div></li>
-<li class="s"><span class="n">3</span><div><h3>블렌더에서 켜기</h3><p>Edit → Preferences → Add-ons에서 <b>MCP</b>를 찾아 켜요. 서버 시작 버튼이 보이면 눌러요. 서버가 돌고 있다는 말(Server is running)이 보이면 됐어요.</p></div></li>
-<li class="s"><span class="n">4</span><div><h3>클로드에서 연결하기</h3><p>클로드 데스크톱 설정의 커넥터(Connectors)에서 <b>Blender</b>를 검색해 추가해요. 무료 요금제에서도 돼요. 안 보이면 앱을 업데이트하고 다시 찾아보세요.</p></div></li>
+<li class="s"><span class="n">1</span><div><h3>블렌더 설치</h3><p><a href="https://www.blender.org/download/">블렌더 공식 사이트</a>에서 받아요. 5.1 이상을 추천해요.</p>
+<ul><li><b>맥:</b> 메뉴 → 이 Mac에 관하여에서 칩을 확인해요. M1·M2처럼 M으로 시작하면 Apple Silicon용을 받아요. 받은 파일을 열고 블렌더 아이콘을 Applications(응용 프로그램) 폴더로 끌어다 놓아요.</li><li><b>윈도우:</b> 설치 파일(Windows Installer)을 받아 열고 Next를 눌러 끝까지 진행해요.</li></ul></div></li>
+<li class="s"><span class="n">2</span><div><h3>클로드 데스크톱 앱 설치</h3><p><a href="https://claude.com/download">클로드 데스크톱 앱</a>을 <b>블렌더와 같은 컴퓨터</b>에 깔고 로그인해요. 무료 요금제도 연결할 수 있어요. 인터넷 창에서 쓰는 클로드로는 연결이 안 돼요.</p></div></li>
+<li class="s"><span class="n">3</span><div><h3>블렌더에 연결 도구 넣기</h3><p>블렌더와 <a href="https://www.blender.org/lab/mcp-server/">블렌더 MCP 공식 페이지</a>를 나란히 띄워요. 페이지의 설치 링크를 마우스로 끌어 블렌더 창에 놓아요.</p>
+<ul><li>첫 번째로 놓으면 저장소를 추가할지 물어봐요. 허용해요.</li><li><b>같은 링크를 한 번 더</b> 끌어다 놓으면 그때 설치돼요.</li><li>인터넷 연결을 허용할지 물으면(Allow Online Access) 켜야 받을 수 있어요.</li></ul></div></li>
+<li class="s"><span class="n">4</span><div><h3>블렌더에서 연결 켜기</h3><p>위쪽 메뉴 Edit → Preferences → Add-ons에서 <b>MCP</b>를 찾아 체크해요. 서버 시작 버튼이 보이면 눌러요. <b>블렌더를 새로 켤 때마다</b> 연결이 켜져 있는지 봐 주세요.</p></div></li>
+<li class="s"><span class="n">5</span><div><h3>클로드에서 연결 추가</h3><p>클로드 데스크톱 설정의 커넥터(Connectors)에서 <b>Blender</b>를 검색해 추가해요.</p></div></li>
+<li class="s"><span class="n">6</span><div><h3>그래픽카드 켜기</h3><p>블렌더 Edit → Preferences → System → Cycles Render Devices에서 골라요. 켜 두면 보통 영상이 훨씬 빨리 나와요.</p>
+<ul><li><b>맥:</b> Metal</li><li><b>엔비디아:</b> OptiX(안 보이면 CUDA)</li><li><b>AMD:</b> HIP</li><li>그다음 오른쪽 Render 설정에서 엔진은 Cycles, Device는 <b>GPU Compute</b>로 바꿔요. 안 보이면 CPU로도 돼요. 시간만 더 걸려요.</li></ul></div></li>
 </ol></div>
-<div class="pane warn"><h3>먼저 저장해 두세요</h3><p style="margin:0">클로드가 만든 코드가 내 블렌더에서 바로 실행돼요. 중요한 작업 파일은 따로 복사해 두고, 처음엔 새 파일에서 해 보세요.</p></div>
-<div class="pane"><h3>클로드 코드를 쓴다면</h3><p style="margin:0">연결 없이 “블렌더 파이썬 코드로 만들어 줘”라고 해도 돼요. 저는 이번 거리 장면을 이렇게 만들었어요.</p></div>
+<div class="pane"><div class="top"><h3 style="margin:0">연결 확인 프롬프트</h3><button data-c="t1">복사하기</button></div><p>본 작업 전에 이것부터 넣어 보세요. 블렌더 화면에 네모 상자가 생기면 연결된 거예요.</p><pre id="t1" lang="en">Check that you can control Blender and tell me which version is running.
+Then create a new scene, add one red cube, and tell me the name of the cube.
+Do not change my existing scenes.</pre></div>
+<div class="pane"><h3>연결이 안 될 때</h3><ul>
+<li>블렌더가 켜져 있고, MCP 서버도 켜져 있는지 확인해요.</li>
+<li>클로드 데스크톱 앱인지 확인해요. 웹이나 폰에서는 안 돼요.</li>
+<li>커넥터 목록에 Blender가 없으면 앱을 업데이트해요.</li>
+<li>그래도 안 되면 클로드와 블렌더를 둘 다 껐다가 블렌더부터 켜요.</li></ul></div>
+<div class="pane warn"><h3>먼저 저장해 두세요</h3><p style="margin:0">클로드가 만든 코드가 내 블렌더에서 바로 실행돼요. 중요한 작업 파일은 따로 복사해 두고 새 파일에서 시작하세요. 다 만든 장면은 블렌더에서 <b>File → Save</b>로 저장해야 남아요.</p></div>
+<div class="pane"><h3>클로드 코드를 쓴다면</h3><p style="margin:0">커넥터 없이도 돼요. 블렌더를 설치하고 “Write a Blender Python script and run it in background mode.”라고 하면 클로드 코드가 코드를 쓰고 블렌더를 뒤에서 실행해요. 이번 거리 장면은 이 방법으로 만들었어요.</p></div>
 
 <h2>2. 왕초보 버전 프롬프트</h2>
-<p>블렌더를 연결했다면 <b>이 프롬프트 하나만 붙여 넣으면 돼요.</b> 3D를 몰라도 클로드가 장면 만들기부터 영상 파일 저장까지 하도록 적어 뒀어요.</p>
-<p>제가 여러 번 나눠서 말한 내용을 왕초보용으로 하나로 정리한 거예요. 차 색이나 장소만 바꿔 써도 돼요. <b>한국어와 영어</b> 중에 골라 쓰세요. 영어 버전은 클로드 대답도 영어로 나와요.</p>
+<p>연결됐다면 아래 프롬프트를 통째로 붙여 넣으세요. 장면 만들기부터 mp4 저장까지 순서대로 적혀 있어요. 영어 버전은 클로드 대답도 영어로 나와요. 편한 언어로 골라 쓰세요.</p>
 <div class="pane"><div class="top"><h3 style="margin:0">왕초보 버전</h3><button data-c="p1">복사하기</button></div>
-<div class="tabs"><button type="button" class="on" data-l="ko">한국어</button><button type="button" data-l="en">English</button></div>
-<pre id="p1" data-v="ko">나는 3D도 코딩도 처음인 왕초보야. 어려운 말은 쉽게 풀어서 말하고, 내가 할 일이 있으면 한 번에 하나씩만 알려 줘.
+<div class="tabs"><button type="button" class="on" data-l="en">English</button><button type="button" data-l="ko">한국어</button></div>
+<pre id="p1" data-v="ko" hidden>나는 3D도 코딩도 처음인 왕초보야. 어려운 말은 쉽게 풀어서 말하고, 내가 할 일이 있으면 한 번에 하나씩만 알려 줘.
 
 블렌더로 눈 오는 크리스마스 밤거리를 빨간 스포츠카가 달리는 3D 영상을 만들어 줘. 장면 만들기부터 영상 파일 저장까지 네가 다 해 줘.
 외부 모델이나 사진은 쓰지 말고 전부 코드로 만들어 줘.
@@ -67,14 +81,17 @@ figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
 [순서]
 1. 블렌더를 쓸 수 있는지 먼저 확인하고, 안 되면 어떻게 하면 되는지 알려 줘.
 2. 지금 열린 작업은 지우지 말고, 새 장면에 만들어 줘.
-3. 빨간 차와 길 끝 큰 트리가 같이 보이는 사진 한 장을 먼저 보여 줘.
-4. 내가 "좋아"라고 하면 영상으로 뽑아 줘. 뽑기 전에 얼마나 걸릴지도 알려 줘.
-5. 바탕화면에 mp4 파일로 저장하고, 파일 이름을 알려 줘.
+3. 6.5초쯤 장면에서 빨간 차와 길 끝 큰 트리가 같이 또렷하게 보이는 사진 한 장을 먼저 보여 줘.
+4. 내가 "좋아"라고 하면 몇 장만 시험으로 뽑아 보고, 전체가 얼마나 걸릴지 알려 줘.
+5. 모든 장면을 번호 붙은 PNG 그림으로 뽑아 줘. 중간에 멈추면 빠진 그림부터 이어서 뽑아 줘.
+6. 그림을 H.264 mp4 영상으로 묶어 바탕화면에 저장하고, 파일 이름을 알려 줘.
 중간에 오류가 나면 네가 고쳐서 이어서 해 줘.
 
 [영상]
 - 세로 1080×1920, 24fps, 8초
-- 렌더 엔진은 Cycles, 움직일 때 흐려지는 효과(모션 블러) 켜기
+- 렌더 엔진은 Cycles, 그래픽카드(GPU) 사용, 노이즈 제거와 적응형 샘플링 켜기
+- 모션 블러 켜기(셔터 0.5)
+- 색은 AgX, 대비는 Medium High Contrast
 
 [자동차]
 - 주인공은 낮고 넓은 빨간 스포츠카 한 대만
@@ -97,9 +114,9 @@ figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
 - 눈이 계속 내리고, 멀리는 옅은 안개
 
 [카메라]
-- 차 바로 뒤 낮은 곳에서 따라가기(렌즈 27mm)
-- 4~5초쯤부터 천천히 뒤로 물러나며 위로 올라가서 거리 전체와 큰 트리 보여 주기</pre>
-<pre id="p1en" data-v="en" lang="en" hidden>I'm a complete beginner. I've never done 3D or coding.
+- 차 바로 뒤 낮은 곳에서 따라가기(렌즈 27mm, 조리개 f/14, 초점은 차에)
+- 4초부터 천천히 뒤로 물러나며 위로 올라가고 7.5초에 멈춰서 거리 전체와 큰 트리 보여 주기</pre>
+<pre id="p1en" data-v="en" lang="en">I'm a complete beginner. I've never done 3D or coding.
 
 Use Blender to create a 3D video of a red sports car driving through a snowy Christmas city street at night. Handle everything yourself, from building the scene to saving the final video file.
 Do not use any external models or images. Build everything with Blender Python code.
@@ -108,14 +125,17 @@ Reply in simple English, and if I need to do something, tell me one step at a ti
 [Steps]
 1. First check that you can control Blender. If you can't, tell me how to fix it.
 2. Do not delete my currently open work. Build this in a new scene.
-3. Show me one still image first, with both the red car and the giant tree at the end of the road visible.
-4. When I say "OK", render the video. Before rendering, tell me roughly how long it will take.
-5. Save it as an mp4 file on my Desktop and tell me the file name.
+3. Show me one still image first, from around 6.5 seconds, with both the red car and the giant tree at the end of the road clearly visible.
+4. When I say "OK", render a few test frames and tell me roughly how long the full video will take.
+5. Render every frame as a numbered PNG file. If it stops, continue from the missing frames.
+6. Combine the frames into an H.264 mp4 file on my Desktop and tell me the file name.
 If an error happens along the way, fix it yourself and keep going.
 
 [Video]
 - Vertical 1080x1920, 24 fps, 8 seconds
-- Cycles render engine, motion blur on
+- Cycles render engine on the GPU, denoising on, adaptive sampling on
+- Motion blur on (shutter 0.5)
+- AgX view transform with the "Medium High Contrast" look
 
 [Car]
 - Only one hero car: a low, wide red sports car
@@ -138,26 +158,66 @@ If an error happens along the way, fix it yourself and keep going.
 - Snow falling the whole time, with a light haze in the distance
 
 [Camera]
-- Follow the car from low and close behind (27mm lens)
-- From around 4 to 5 seconds, slowly pull back and rise to reveal the whole street and the giant tree</pre></div>
-<p>영상으로 뽑는 데는 컴퓨터에 따라 오래 걸릴 수 있어요. 급하면 “먼저 작은 크기로 빨리 뽑아 줘”라고 해 보세요.</p>
-<p>같은 프롬프트라도 결과는 매번 조금씩 달라요. 첫 사진을 보고 아래처럼 말로 고쳐 나가면 돼요.</p>
+- Follow the car from low and close behind (27mm lens, f/14, focus on the car)
+- Start pulling back and rising at 4 seconds and finish at 7.5 seconds, to reveal the whole street and the giant tree</pre></div>
+<div class="pane"><h3>영상 뽑는 시간</h3><p>8초 영상은 그림 192장이에요. 제 맥북(M5)에서는 1080 크기 한 장에 17초쯤 걸렸어요. 전부 뽑으면 한 시간 가까이예요.</p><ul><li>사진 한 장으로 먼저 확인하고 영상은 마지막에 뽑아요.</li><li>뽑는 동안 컴퓨터가 잠들지 않게 해 두세요.</li><li>위 프롬프트는 그림(PNG)으로 한 장씩 뽑고 나중에 mp4로 묶어요. 중간에 멈춰도 이어서 할 수 있어요.</li></ul></div>
 
-<h2>3. 말로 고치기</h2>
-<figure><img src="before.jpg" alt="첫 시도: 눈길을 달리는 빨간 차"><figcaption>제 첫 시도예요. 트리도 전구도 없었어요.</figcaption></figure>
-<p>이렇게 짧게 말해도 돼요.</p>
-<div class="pane fix">
-<div><span class="say">그냥 빨간 차만 그려, 3대 넣지 마</span><p>주인공 차를 한 대로 줄였어요.</p></div>
-<div><span class="say">트리 세워서 뽑아줘</span><p>휑하던 길에 트리가 줄지어 섰어요.</p></div>
-<div><span class="say">크리스마스 느낌 내고 싶다고</span><p>파란 밤하늘과 따뜻한 전구 불빛을 더했어요.</p></div>
-</div>
-<div class="pane"><div class="top"><h3 style="margin:0">고칠 때 쓰는 문장</h3><button data-c="p2">복사하기</button></div>
-<div class="tabs"><button type="button" class="on" data-l="ko">한국어</button><button type="button" data-l="en">English</button></div>
-<pre id="p2" data-v="ko">방금 장면에서 [트리]만 고쳐 줘. [길 양옆에 줄지어 세우고 전구를 감아 줘.]
-나머지는 그대로 두고, 고친 사진 한 장만 먼저 보여 줘.</pre>
-<pre id="p2en" data-v="en" lang="en" hidden>In this scene, change only [the trees]: [line them up on both sides of the road and wrap them in lights].
+<h2>3. 첫 시도 영상</h2>
+<figure><video src="first.mp4" poster="before.jpg" autoplay muted loop playsinline controls></video><figcaption>제일 처음 만든 3초 영상</figcaption></figure>
+<p><b>이 영상에서 크리스마스 느낌이 나게 발전시킨 거예요.</b> 차와 거리는 그대로 살리고 트리, 전구, 젖은 길, 카메라를 바꿨어요.</p>
+<div class="pane"><div class="top"><h3 style="margin:0">첫 영상 프롬프트</h3><button data-c="f1">복사하기</button></div><p>첫 영상의 장면 설정을 프롬프트 하나로 정리했어요.</p><pre id="f1" lang="en">Use Blender to create a 3D video of a red sports car driving fast down a snowy city street at night. Build everything with Blender Python code. Do not use any external models or images.
+
+[Video]
+- Horizontal 1920x1080, 24 fps, 3 seconds (72 frames)
+- Cycles on the GPU, denoising on, motion blur on (shutter 0.5)
+- AgX view transform, "Medium High Contrast" look, exposure 0.45
+
+[Car]
+- One low, wide red sports car with a big rear wing
+- One thin red light bar across the back, reflecting on the road
+- Speed about 108 km/h (30 m/s), with a smooth lane change
+- Snow sprays up behind the wheels
+
+[Street]
+- Tall buildings with lit windows, neon signs and street lamps
+- Snow-covered road with snow banks on both sides
+- A few other cars in the other lanes
+
+[Weather]
+- Dark blue night sky, falling snow, light fog
+
+[Camera]
+- Low rear three-quarter view, following right behind the car
+- 27mm lens, f/4, focus on the car, slight handheld shake
+
+Show me one still image first. Render the video after I say "OK".</pre></div>
+<h3 class="sub">무엇이 바뀌었나</h3>
+<table><tr><th></th><th>첫 영상</th><th>완성 영상</th></tr><tr><th>크기·길이</th><td>가로 1920×1080, 3초</td><td>세로 1080×1920, 8초</td></tr><tr><th>트리·전구</th><td>없음</td><td>양옆 트리, 전구줄, 별, 리스, 대형 트리</td></tr><tr><th>길</th><td>눈 덮인 길</td><td>젖은 길 + 가장자리 눈</td></tr><tr><th>안개 진하기</th><td>0.016</td><td>0.0065</td></tr><tr><th>조리개</th><td>f/4</td><td>f/14</td></tr><tr><th>밝기(노출)</th><td>0.45</td><td>0.30</td></tr><tr><th>카메라</th><td>차 뒤를 낮게 따라감</td><td>따라가다 뒤로 빠지며 위로</td></tr></table>
+
+<h2>4. 수정 프롬프트 예시</h2>
+<p>한 번에 하나씩 넣는 게 좋아요. 그래야 뭐가 좋아졌는지 보여요.</p>
+<div class="pane"><div class="top"><h3 style="margin:0">트리를 넣고 싶을 때</h3><button data-c="e1">복사하기</button></div><pre id="e1" lang="en">Add rows of snow-covered Christmas trees along both sides of the road. Make them real 3D trees with needles, snow on the branches, warm yellow string lights and a star on top. Vary the height and rotation so they do not look copied.
 Keep everything else the same, and show me one updated still image first.</pre></div>
-<p>프롬프트 작성 팁은 다음 영상에서 공개할게요. 메리 크리스마스!</p>
+<div class="pane"><div class="top"><h3 style="margin:0">거리를 크리스마스로 꾸밀 때</h3><button data-c="e2">복사하기</button></div><pre id="e2" lang="en">Hang several rows of warm string lights with big glowing stars across the road. Add wreaths with red bows to the street lamps and string lights along the storefronts.
+Keep everything else the same, and show me one updated still image first.</pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">길에 불빛을 비치게 할 때</h3><button data-c="e3">복사하기</button></div><pre id="e3" lang="en">Change the snow-covered road to wet asphalt with low roughness, so the string lights and the red tail lights reflect on it. Keep the snow only along the edges of the road.
+Keep everything else the same, and show me one updated still image first.</pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">화면이 누렇거나 뿌열 때</h3><button data-c="e4">복사하기</button></div><pre id="e4" lang="en">Make the night sky deep blue and keep only the light sources warm. Cut the fog density by more than half so the background is clearer.
+Keep everything else the same, and show me one updated still image first.</pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">차가 눈에 안 띌 때</h3><button data-c="e5">복사하기</button></div><pre id="e5" lang="en">Add one soft light that affects only the red car, using light linking. Make the red paint stand out without making the street brighter.
+Keep everything else the same, and show me one updated still image first.</pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">차 뒤가 뿌옇게 가려질 때</h3><button data-c="e6">복사하기</button></div><pre id="e6" lang="en">Reduce the snow mist behind the car so the wheels and the lower body stay clearly visible. Keep the small snow particles.
+Keep everything else the same, and show me one updated still image first.</pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">앞쪽 길이 너무 흐릴 때</h3><button data-c="e7">복사하기</button></div><pre id="e7" lang="en">Raise the camera f-stop to f/14 and keep the focus on the car, so the road in the foreground is sharper.
+Keep everything else the same, and show me one updated still image first.</pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">마지막을 멋지게 끝낼 때</h3><button data-c="e8">복사하기</button></div><pre id="e8" lang="en">Place one giant Christmas tree at the end of the road. In the second half of the video, slowly pull the camera back and raise it to reveal the whole street and the tree.
+Keep everything else the same, and show me one updated still image first.</pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">세로 릴스로 바꿀 때</h3><button data-c="e9">복사하기</button></div><pre id="e9" lang="en">Change the video to vertical 1080x1920. Move the camera back so the whole car fits in the frame, and leave space above it for the giant tree.
+Keep everything else the same, and show me one updated still image first.</pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">너무 오래 걸릴 때</h3><button data-c="e10">복사하기</button></div><pre id="e10" lang="en">Render a quick preview first at 540x960 with fewer samples. Do not change the scene. After I approve it, render the final 1080x1920 version.</pre></div>
+<h2>5. 알아 두면 좋은 말</h2>
+<div class="pane"><dl><dt>Cycles</dt><dd>빛이 튕기는 걸 계산해서 진짜처럼 그려요. 느리지만 젖은 길 반사가 잘 나와요.</dd><dt>24fps</dt><dd>1초에 그림 24장이에요. 8초면 192장을 그려요.</dd><dt>샘플(Samples)</dt><dd>한 장을 몇 번 계산할지예요. 높으면 깨끗하고 오래 걸려요.</dd><dt>디노이즈(Denoise)</dt><dd>적게 계산해서 생긴 자글자글한 점을 지워 줘요.</dd><dt>모션 블러</dt><dd>빠르게 움직이는 걸 흐리게 해서 속도감을 줘요. 셔터 0.5가 기본이에요.</dd><dt>27mm 렌즈</dt><dd>넓게 보여서 거리와 속도감이 살아나요.</dd><dt>f/4와 f/14</dt><dd>숫자가 작으면 배경이 흐려지고, 크면 앞뒤가 다 또렷해요.</dd><dt>AgX</dt><dd>밝은 전구가 하얗게 타는 걸 줄여 주는 색 처리예요.</dd><dt>Roughness</dt><dd>표면이 거친 정도예요. 낮으면 젖은 길처럼 불빛이 비쳐요.</dd></dl></div>
+<div class="pane warn"><h3>다음 편</h3><p style="margin:0">퀄리티 높이는 법은 다음 편에서 정리해 올게요. 메리 크리스마스!</p></div>
 <p class="foot">만든 사람 단 · <a href="https://www.instagram.com/danimonoo/">@danimonoo</a><br>연결 방법은 2026년 12월 24일 <a href="https://claude.com/resources/tutorials/using-the-blender-connector-in-claude">클로드 공식 안내</a>를 보고 적었어요.</p>
 </main>
 <script>
