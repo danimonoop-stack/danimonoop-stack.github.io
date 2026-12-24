@@ -32,6 +32,7 @@ pre{margin:0;padding:16px;white-space:pre-wrap;word-break:keep-all;overflow-wrap
 figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
 .zr-back{position:absolute}
 .tag{display:inline-block;background:#ffb6d3;color:#1a0f15;font-weight:900;font-size:16px;padding:5px 13px;border-radius:9px;margin:22px 0 0}.tag+h1{margin-top:10px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}.tabs button{flex:1;background:#0d090c!important;color:#f6eef3!important;border:1px solid #ffffff40!important;box-shadow:none!important}.tabs button.on{background:#ffdae6!important;color:#161216!important}pre[hidden]{display:none}pre[lang=en]{word-break:normal}
 .foot{text-align:center;margin-top:46px;font-size:15px}
 </style>
 </head>
@@ -55,9 +56,10 @@ figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
 
 <h2>2. 왕초보 버전 프롬프트</h2>
 <p>블렌더를 연결했다면 <b>이 프롬프트 하나만 붙여 넣으면 돼요.</b> 3D를 몰라도 클로드가 장면 만들기부터 영상 파일 저장까지 하도록 적어 뒀어요.</p>
-<p>제가 여러 번 나눠서 말한 내용을 왕초보용으로 하나로 정리한 거예요. 차 색이나 장소만 바꿔 써도 돼요.</p>
+<p>제가 여러 번 나눠서 말한 내용을 왕초보용으로 하나로 정리한 거예요. 차 색이나 장소만 바꿔 써도 돼요. <b>한국어와 영어</b> 중에 골라 쓰세요. 영어 버전은 클로드 대답도 영어로 나와요.</p>
 <div class="pane"><div class="top"><h3 style="margin:0">왕초보 버전</h3><button data-c="p1">복사하기</button></div>
-<pre id="p1">나는 3D도 코딩도 처음인 왕초보야. 어려운 말은 쉽게 풀어서 말하고, 내가 할 일이 있으면 한 번에 하나씩만 알려 줘.
+<div class="tabs"><button type="button" class="on" data-l="ko">한국어</button><button type="button" data-l="en">English</button></div>
+<pre id="p1" data-v="ko">나는 3D도 코딩도 처음인 왕초보야. 어려운 말은 쉽게 풀어서 말하고, 내가 할 일이 있으면 한 번에 하나씩만 알려 줘.
 
 블렌더로 눈 오는 크리스마스 밤거리를 빨간 스포츠카가 달리는 3D 영상을 만들어 줘. 장면 만들기부터 영상 파일 저장까지 네가 다 해 줘.
 외부 모델이나 사진은 쓰지 말고 전부 코드로 만들어 줘.
@@ -96,7 +98,48 @@ figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
 
 [카메라]
 - 차 바로 뒤 낮은 곳에서 따라가기(렌즈 27mm)
-- 4~5초쯤부터 천천히 뒤로 물러나며 위로 올라가서 거리 전체와 큰 트리 보여 주기</pre></div>
+- 4~5초쯤부터 천천히 뒤로 물러나며 위로 올라가서 거리 전체와 큰 트리 보여 주기</pre>
+<pre id="p1en" data-v="en" lang="en" hidden>I'm a complete beginner. I've never done 3D or coding.
+
+Use Blender to create a 3D video of a red sports car driving through a snowy Christmas city street at night. Handle everything yourself, from building the scene to saving the final video file.
+Do not use any external models or images. Build everything with Blender Python code.
+Reply in simple English, and if I need to do something, tell me one step at a time.
+
+[Steps]
+1. First check that you can control Blender. If you can't, tell me how to fix it.
+2. Do not delete my currently open work. Build this in a new scene.
+3. Show me one still image first, with both the red car and the giant tree at the end of the road visible.
+4. When I say "OK", render the video. Before rendering, tell me roughly how long it will take.
+5. Save it as an mp4 file on my Desktop and tell me the file name.
+If an error happens along the way, fix it yourself and keep going.
+
+[Video]
+- Vertical 1080x1920, 24 fps, 8 seconds
+- Cycles render engine, motion blur on
+
+[Car]
+- Only one hero car: a low, wide red sports car
+- Its red tail lights reflect on the wet road
+- Drives at about 100 km/h, spraying snow behind the wheels
+
+[Street]
+- Tall buildings with lit windows and neon signs on both sides
+- Wet, reflective asphalt in the middle, piled snow along the edges
+- A few cars in other colors in the oncoming and side lanes
+
+[Christmas]
+- Rows of snow-covered Christmas trees on both sides, wrapped in warm yellow lights
+- Several rows of string lights with big stars hanging across the road
+- Wreaths on the street lamps, string lights on the storefronts
+- One giant Christmas tree at the end of the road
+
+[Light and weather]
+- Deep blue night sky with warm golden lights
+- Snow falling the whole time, with a light haze in the distance
+
+[Camera]
+- Follow the car from low and close behind (27mm lens)
+- From around 4 to 5 seconds, slowly pull back and rise to reveal the whole street and the giant tree</pre></div>
 <p>영상으로 뽑는 데는 컴퓨터에 따라 오래 걸릴 수 있어요. 급하면 “먼저 작은 크기로 빨리 뽑아 줘”라고 해 보세요.</p>
 <p>같은 프롬프트라도 결과는 매번 조금씩 달라요. 첫 사진을 보고 아래처럼 말로 고쳐 나가면 돼요.</p>
 
@@ -109,14 +152,18 @@ figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
 <div><span class="say">크리스마스 느낌 내고 싶다고</span><p>파란 밤하늘과 따뜻한 전구 불빛을 더했어요.</p></div>
 </div>
 <div class="pane"><div class="top"><h3 style="margin:0">고칠 때 쓰는 문장</h3><button data-c="p2">복사하기</button></div>
-<pre id="p2">방금 장면에서 [트리]만 고쳐 줘. [길 양옆에 줄지어 세우고 전구를 감아 줘.]
-나머지는 그대로 두고, 고친 사진 한 장만 먼저 보여 줘.</pre></div>
+<div class="tabs"><button type="button" class="on" data-l="ko">한국어</button><button type="button" data-l="en">English</button></div>
+<pre id="p2" data-v="ko">방금 장면에서 [트리]만 고쳐 줘. [길 양옆에 줄지어 세우고 전구를 감아 줘.]
+나머지는 그대로 두고, 고친 사진 한 장만 먼저 보여 줘.</pre>
+<pre id="p2en" data-v="en" lang="en" hidden>In this scene, change only [the trees]: [line them up on both sides of the road and wrap them in lights].
+Keep everything else the same, and show me one updated still image first.</pre></div>
 <p>프롬프트 작성 팁은 다음 영상에서 공개할게요. 메리 크리스마스!</p>
 <p class="foot">만든 사람 단 · <a href="https://www.instagram.com/danimonoo/">@danimonoo</a><br>연결 방법은 2026년 12월 24일 <a href="https://claude.com/resources/tutorials/using-the-blender-connector-in-claude">클로드 공식 안내</a>를 보고 적었어요.</p>
 </main>
 <script>
+document.querySelectorAll('.tabs button').forEach(t=>t.onclick=()=>{const p=t.closest('.pane');p.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===t));p.querySelectorAll('pre').forEach(x=>x.hidden=x.dataset.v!==t.dataset.l)});
 document.querySelectorAll('button[data-c]').forEach(b=>b.onclick=async()=>{
-  const e=document.getElementById(b.dataset.c);let ok=true;
+  const e=b.closest('.pane').querySelector('pre:not([hidden])');let ok=true;
   try{await navigator.clipboard.writeText(e.textContent)}catch(_){
     const r=document.createRange();r.selectNodeContents(e);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
   b.textContent=ok?'복사됐어요':'길게 눌러 복사';setTimeout(()=>b.textContent='복사하기',1800)})
