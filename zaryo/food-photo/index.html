@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 티 안 나는 음식 사진 프롬프트 · 단</title>
+<meta name="description" content="메뉴 이름만 넣으면 내 메뉴로 바뀌는 음식 사진 프롬프트">
+<meta property="og:title" content="AI 티 안 나는 음식 사진 프롬프트 · 단">
+<meta property="og:description" content="메뉴 이름만 넣으면 프롬프트가 내 메뉴로 바뀌어요.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="../theme.css">
+<style>
+*{box-sizing:border-box;min-width:0}html,body{margin:0}
+body{font-size:17px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:680px;margin:0 auto;padding:76px 18px 60px}
+h1{font-size:clamp(31px,8.6vw,46px);line-height:1.2;letter-spacing:-.03em;font-weight:900;margin:22px 0 12px}
+h2{font-size:25px;line-height:1.3;letter-spacing:-.02em;font-weight:900;margin:52px 0 14px}
+h3{font-size:18px;margin:0 0 4px;color:#fff}
+p{margin:0 0 12px;color:#d9ccd4}b{color:#fff}
+img{display:block;width:100%}
+.lead{font-size:18px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+li.s{display:grid;grid-template-columns:auto 1fr;gap:13px}li.s p{margin:0}
+.n{font-weight:900;height:30px}
+.pane{background:#1c151a;border:1px solid #ffffff29;border-radius:20px;padding:20px 18px;margin:0 0 16px}
+.warn{border-color:#ffb6d3}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+button{font:800 16px Pretendard,system-ui,sans-serif;border:0;border-radius:12px;min-height:46px;padding:0 18px;cursor:pointer;white-space:nowrap}
+pre{margin:0;padding:16px;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;font:500 15.5px/1.7 Pretendard,system-ui,sans-serif;background:#0d090c!important;border:1px solid #ffffff1f;border-radius:14px!important}
+figure{margin:0 0 14px}figcaption{font-size:14.5px;color:#bdb1ba;margin-top:6px}
+.zr-back{position:absolute}
+.tag{display:inline-block;background:#ffb6d3;color:#1a0f15;font-weight:900;font-size:16px;padding:5px 13px;border-radius:9px;margin:22px 0 0}.tag+h1{margin-top:10px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}.tabs button{flex:1;background:#0d090c!important;color:#f6eef3!important;border:1px solid #ffffff40!important;box-shadow:none!important}.tabs button.on{background:#ffdae6!important;color:#161216!important}pre[hidden]{display:none}pre[lang=en]{word-break:normal}
+li.s ul,.pane ul{margin:8px 0 0;padding-left:19px;color:#d9ccd4}.pane ul li{margin:0 0 7px}video{display:block;width:100%;border-radius:18px}.sub{margin:26px 0 10px}
+table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.5;margin:0 0 16px}th,td{text-align:left;vertical-align:top;padding:11px 8px;border-bottom:1px solid #ffffff24;color:#d9ccd4}th{color:#ffb6d3;font-weight:800}td:last-child{color:#fff}
+dl{margin:0}dt{font-weight:800;color:#ffb6d3}dd{margin:2px 0 14px;color:#d9ccd4}dd:last-child{margin:0}
+.foot{text-align:center;margin-top:46px;font-size:15px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.pick button{background:#0d090c!important;color:#f6eef3!important;border:1px solid #ffffff40!important;box-shadow:none!important;min-height:44px;padding:0 14px;font-size:15.5px}.pick button.on{background:#ffdae6!important;color:#161216!important}
+input#m{width:100%;min-height:54px;border-radius:14px;border:2px solid #ffb6d3;background:#0d090c;color:#fff;font:800 19px Pretendard,system-ui,sans-serif;padding:0 16px}input#m::placeholder{color:#9c8f98}
+label{display:block;font-weight:800;color:#fff;margin:0 0 8px}pre em{font-style:normal;font-weight:800;color:#ffb6d3}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two figure{margin:0}.two img{aspect-ratio:4/5;object-fit:cover}
+</style>
+</head>
+<body><a class="zr-back" href="../index.html">← 자료실로</a>
+<main>
+<img src="combo.jpg" alt="AI로 만든 떡볶이와 치킨 배달 사진">
+<h1>AI 티 안 나는 음식 사진 프롬프트</h1>
+<p class="lead">댓글 남겨 줘서 고마워요! <b>메뉴 이름만 넣으면</b> 아래 프롬프트가 전부 내 메뉴로 바뀌어요. 이 페이지의 음식 사진은 다 AI로 만든 거예요.</p>
+
+<h2>1. 내 메뉴 넣기</h2>
+<div class="pane"><label for="m">어떤 음식이에요?</label><input id="m" type="text" maxlength="30" autocomplete="off" placeholder="예) 김치찌개, 제육볶음, 크림파스타">
+<p style="margin:16px 0 0"><b>종류도 골라 주세요</b></p><div class="pick" id="k"></div></div>
+
+<h2>2. 인기 사진 모으기</h2>
+<div class="pane"><ol>
+<li class="s"><span class="n">1</span><div><h3>구글 이미지에서 메뉴 검색</h3><p>메뉴 이름만 쳐도 돼요. “맛집”을 붙이면 손님이 찍은 사진이 더 나와요.</p></div></li>
+<li class="s"><span class="n">2</span><div><h3>먹고 싶은 사진 3~5장 캡처</h3><p>위쪽에 나온 사진 중에서 진짜 먹고 싶은 것만 골라요.</p></div></li>
+<li class="s"><span class="n">3</span><div><h3>제미나이에 한꺼번에 첨부</h3><p>같은 대화에서 아래 프롬프트를 순서대로 넣어요.</p></div></li>
+</ol></div>
+
+<h2>3. 프롬프트 두 개</h2>
+<div class="pane"><div class="top"><h3 style="margin:0">① 분석시키기</h3><button data-c="p1">복사하기</button></div><p>캡처한 사진을 첨부하고 같이 보내요.</p><pre id="p1"></pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">② 사진 만들기</h3><button data-c="p2">복사하기</button></div><p>분석이 끝나면 같은 대화에 이어서 보내요.</p><pre id="p2"></pre></div>
+<div class="pane"><div class="top"><h3 style="margin:0">귀찮을 때 한 번에</h3><button data-c="p3">복사하기</button></div><p>캡처를 첨부하고 이것 하나만 보내도 돼요.</p><pre id="p3"></pre></div>
+
+<h2>4. 두 메뉴를 한 장에</h2>
+<p>치킨에 떡볶이 소스를 찍는 것처럼, 메뉴를 섞을 때 써요. 두 번째 메뉴만 바꿔 넣으세요.</p>
+<div class="pane"><div class="top"><h3 style="margin:0">같이 먹는 사진</h3><button data-c="p4">복사하기</button></div><pre id="p4"></pre></div>
+
+<h2>5. AI 티 날 때 고치는 말</h2>
+<div class="two"><figure><img src="bad.jpg" alt="재료가 똑같은 모양으로 둥글게 놓인 AI 국밥 사진"><figcaption>AI 티 나는 사진: 재료가 똑같고 줄 맞춰 있어요</figcaption></figure><figure><img src="soup.jpg" alt="식당에서 찍은 것 같은 AI 국밥 사진"><figcaption>티 덜 나는 사진: 크기도 자리도 제각각이에요</figcaption></figure></div>
+<p style="margin-top:14px">한 번에 하나씩 넣어요. 그래야 뭐가 좋아졌는지 보여요.</p>
+<div class="pane"><div class="top"><h3 style="margin:0">플라스틱처럼 번들거릴 때</h3><button data-c="f1">복사하기</button></div><pre id="f1"></pre></div><div class="pane"><div class="top"><h3 style="margin:0">재료가 자로 잰 듯 똑같을 때</h3><button data-c="f2">복사하기</button></div><pre id="f2"></pre></div><div class="pane"><div class="top"><h3 style="margin:0">음식 모양이 이상할 때</h3><button data-c="f3">복사하기</button></div><pre id="f3"></pre></div><div class="pane"><div class="top"><h3 style="margin:0">색이 너무 진할 때</h3><button data-c="f4">복사하기</button></div><pre id="f4"></pre></div><div class="pane"><div class="top"><h3 style="margin:0">배경이 가짜 같을 때</h3><button data-c="f5">복사하기</button></div><pre id="f5"></pre></div><div class="pane"><div class="top"><h3 style="margin:0">맛없어 보일 때</h3><button data-c="f6">복사하기</button></div><pre id="f6"></pre></div><div class="pane"><div class="top"><h3 style="margin:0">글자가 깨져 나올 때</h3><button data-c="f7">복사하기</button></div><pre id="f7"></pre></div>
+
+<h2>6. 이런 것도 돼요</h2>
+<div class="two"><figure><img src="burger.jpg" alt="AI로 만든 햄버거 사진"><figcaption>햄버거</figcaption></figure><figure><img src="cake.jpg" alt="AI로 만든 딸기 케이크 사진"><figcaption>딸기 케이크</figcaption></figure></div>
+
+<div class="pane warn" style="margin-top:22px"><h3>가게에서 쓸 때는</h3><ul><li>캡처한 사진은 <b>분석용으로만</b> 써요. 남이 찍은 사진이라 그대로 올리면 안 돼요.</li><li>실제로 나가는 양, 재료, 그릇과 다르면 손님이 속았다고 느껴요. <b>내 가게 음식 사진도 한 장 같이 첨부</b>하고 “구성과 양은 이 사진과 똑같이”라고 적어 주세요.</li></ul></div>
+<div class="pane warn"><h3>다음 편</h3><p style="margin:0">여자들이 좋아하는 음식 사진 만드는 법을 정리해 올게요!</p></div>
+<p class="foot">만든 사람 단 · <a href="https://www.instagram.com/danimonoo/">@danimonoo</a><br>AI 자료는 <a href="https://www.instagram.com/imdanimo/">@imdanimo</a>에서도 나눠요.</p>
+</main>
+<script>
+const K={
+'국물·찌개':['김치찌개','뚝배기나 냄비에 담겨 있고, 김이 옅게 올라와. 건더기가 국물 위로 불규칙하게 올라와 있고, 국물 가장자리에 자잘한 거품과 기름이 조금 떠 있어.','국물 농도와 거품'],
+'볶음·떡볶이':['떡볶이','양념이 재료마다 다르게 묻어 있고, 접시 가장자리에 양념이 조금 번져 있어. 재료가 겹쳐서 수북하게 쌓여 있어.','양념이 묻은 정도와 윤기'],
+'치킨·튀김':['양념치킨','튀김옷이 울퉁불퉁하고 색이 조금씩 달라. 조각마다 크기와 방향이 다르고, 부스러기가 몇 개 떨어져 있어.','튀김옷의 결과 바삭함'],
+'고기·구이':['삼겹살','겉은 노릇하고 가장자리는 조금 더 탔어. 고기 결과 육즙이 보이고, 조각마다 두께가 조금씩 달라.','구워진 색과 육즙'],
+'밥·면':['비빔밥','밥알이나 면발이 한 올씩 보이고, 가지런하지 않게 자연스럽게 얽혀 있어. 고명은 살짝 흐트러져 있어.','밥알이나 면발의 결'],
+'빵·디저트':['딸기 케이크','크림이나 빵 단면의 결이 보이고, 장식이 완벽한 대칭은 아니야. 접시에 가루나 부스러기가 조금 있어.','빵과 크림의 결'],
+'양식·버거':['수제버거','재료가 층층이 보이고, 소스가 한쪽으로 살짝 흘러내려. 치즈는 자연스럽게 녹아 있어.','재료 층과 소스'],
+'음료':['아이스 아메리카노','컵에 물방울이 불규칙하게 맺혀 있고, 얼음 크기가 제각각이야. 빛이 음료를 살짝 통과해.','투명도와 물방울']};
+const $=i=>document.getElementById(i);let kind='국물·찌개';
+const E=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function go(){const [ex,look,tex]=K[kind],m='<em>'+E($('m').value.trim()||ex)+'</em>';
+const make=`메뉴: ${m}
+음식 모습: ${look}
+장소: 이 메뉴를 실제로 파는 가게의 테이블. 이 메뉴와 보통 같이 나오는 것만 옆에 둬.
+촬영: 손님이 폰으로 비스듬히 위에서 찍은 사진. 창가에서 들어오는 자연광. 음식이 화면의 3분의 2쯤 차지해.
+자연스럽게: 재료의 크기, 모양, 간격을 다 다르게. 좌우 대칭이나 줄 맞춘 배치는 하지 마.
+빼 줘: 플라스틱 같은 광택, 지나치게 진한 색, 과한 연기, 글자, 로고, 워터마크.
+비율: 세로 4:5`;
+const T={
+p1:`첨부한 사진들은 사람들이 좋아하는 ${m} 사진이야.
+왜 맛있어 보이는지 공통점을 찾아서 아래 항목별로 한 줄씩 정리해 줘.
+
+1. 색감과 밝기
+2. 빛이 들어오는 방향
+3. 카메라 각도와 거리
+4. 그릇과 담음새
+5. ${tex}
+6. 배경과 같이 놓인 것
+7. AI 사진과 다르게 진짜처럼 보이는 이유
+
+아직 이미지는 만들지 마.`,
+p2:`방금 분석한 특징을 살려서 사진을 새로 만들어 줘.
+첨부한 사진의 구도나 그릇을 그대로 베끼지는 마.
+
+${make}`,
+p3:`첨부한 사진들은 사람들이 좋아하는 ${m} 사진이야.
+색감, 빛, 각도, 담음새, ${tex}, 배경의 공통점을 먼저 분석하고, 그 특징을 살려서 사진 한 장을 새로 만들어 줘.
+첨부한 사진을 그대로 베끼지는 마.
+
+${make}`,
+p4:`${m}, 그리고 <em>${kind==='볶음·떡볶이'?'양념치킨':'떡볶이'}</em>. 이 두 가지를 한 테이블에서 같이 먹는 사진을 만들어 줘.
+첨부한 사진들의 색감과 질감을 참고하되 그대로 베끼지는 마.
+
+두 음식이 각자 다른 그릇에 담겨 있고, 한 조각을 집어 소스를 찍는 순간이야. 소스는 닿은 부분에만 묻고 살짝 흘러내려.
+손님이 폰으로 위에서 비스듬히 찍은 사진. 그릇과 젓가락이 조금 흐트러져 있어.
+글자, 로고, 플라스틱 같은 광택은 빼 줘. 세로 4:5 비율.`,
+f1:`${m} 표면의 플라스틱 같은 광택을 줄여 줘. 윤기는 빛이 닿는 곳에만 조금 남기고, 재료 본래의 거친 질감을 살려 줘. 나머지는 그대로 둬.`,
+f2:`재료의 크기, 모양, 방향을 다 다르게 바꿔 줘. 몇 개는 겹치고 몇 개는 반쯤 가려지게. 줄 맞추거나 둥글게 늘어놓지 마. 나머지는 그대로 둬.`,
+f3:`실제 ${m} 모습과 다른 부분을 먼저 찾아서 알려 주고, 첨부한 사진을 기준으로 그 부분만 고쳐 줘. 원래 안 들어가는 재료는 빼 줘.`,
+f4:`색을 조금 빼 줘. 폰 기본 카메라로 찍고 보정하지 않은 색으로. 흰 그릇은 누렇지 않게 해 줘. 나머지는 그대로 둬.`,
+f5:`배경을 실제 가게 테이블처럼 바꿔 줘. 물컵, 휴지, 수저가 자연스럽게 놓여 있고 테이블에 생활 흔적이 조금 있게. 음식은 그대로 둬.`,
+f6:`${m}에 카메라를 조금 더 가까이 대고, 옆에서 부드러운 빛이 들어오게 해 줘. 가장 맛있어 보이는 부분에 초점을 맞춰 줘. 음식 구성은 그대로 둬.`,
+f7:`사진 속 글자와 로고를 모두 지우고 무늬 없는 그릇과 포장으로 바꿔 줘. 나머지는 그대로 둬.`};
+for(const i in T)$(i).innerHTML=T[i];$('m').placeholder='예) '+ex}
+for(const n in K){const b=document.createElement('button');b.type='button';b.textContent=n;b.className=n===kind?'on':'';b.onclick=()=>{kind=n;document.querySelectorAll('#k button').forEach(x=>x.classList.toggle('on',x===b));go()};$('k').append(b)}
+$('m').addEventListener('input',go);go();
+document.querySelectorAll('button[data-c]').forEach(b=>b.onclick=async()=>{
+  const e=$(b.dataset.c);let ok=true;
+  try{await navigator.clipboard.writeText(e.textContent)}catch(_){
+    const r=document.createRange();r.selectNodeContents(e);const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')}
+  b.textContent=ok?'복사됐어요':'길게 눌러 복사';setTimeout(()=>b.textContent='복사하기',1800)})
+</script>
+</body></html>
