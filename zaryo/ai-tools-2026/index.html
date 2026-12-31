@@ -44,50 +44,63 @@ a{color:var(--pink)}
 header.b{display:flex;align-items:center;gap:12px}header.b img{width:44px;height:44px;border-radius:12px;flex:none}
 .go{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:999px;background:var(--pink);color:#1a0f15;font-weight:800;text-decoration:none;margin:4px 0 8px}.go:hover{background:#ffd0e3}
 .tag{color:var(--dim);font-size:15px;margin-bottom:14px}ol{margin:0 0 10px;padding-left:22px}li{padding:4px 0}
-.ask{background:#0b080d;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:0 0 10px}.ask p{margin:0 0 10px}
+.ask{background:#0b080d;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:0 0 10px}.ask p{margin:0 0 10px}.in small{display:block;margin:2px 0 12px}.in li a{color:var(--pink)}
 </style>
 </head>
 <body>
 <a class="zr-back" href="../index.html">← 자료실로</a>
 <main>
 <h1>2026년 진짜<br>잘 쓴 AI 툴 3개</h1>
-<p class="lead">다운로드 주소와 처음 켜는 순서, 바로 붙여 넣을 부탁 글까지 정리했어요.</p>
+<p class="lead">웹에서 하는 일은 어사이드, 영상 편집은 팔미어 프로, 글쓰기는 제미나이. 필요한 것 하나만 골라 써도 돼요.</p>
 <p class="now">어사이드와 팔미어 프로는 <b>컴퓨터에 까는 프로그램</b>이에요. 휴대폰으로 보고 있다면 이 페이지 주소를 컴퓨터로 보내 두세요.</p>
 
 <section><header class="b"><img src="Aside.png" alt=""><h2>1. 어사이드</h2></header><div class="in">
-<p>웹에서 할 일을 대신 해 주는 AI 브라우저예요.</p>
+<p>검색하고, 비교하고, 입력하는 일을 대신 해 주는 AI 브라우저예요.</p>
 <p class="tag">맥(macOS 15 이상)·윈도우(10 22H2 이상, 11) · 무료로 시작, 유료 요금제 있음</p>
 <a class="go" href="https://aside.com/download" target="_blank" rel="noopener">어사이드 받기</a>
 <h3>처음 켜기</h3>
-<ol><li>내려받아 설치하고 가입해요.</li><li>쓰던 브라우저에서 로그인과 즐겨찾기를 가져올 수 있어요. 건너뛰어도 돼요.</li><li>새 작업(New task)을 열고 할 일을 적어요.</li><li>Ask first를 켜 두면 보내기, 결제, 삭제 전에 먼저 물어봐요.</li></ol>
-<h3>클로드에 연결하기</h3>
-<ol><li>어사이드 설정(Settings) → Developers에서 CLI를 설치해요.</li><li>같은 화면의 Skill &amp; MCP → Aside Skills → Add skill to…에서 Claude Code를 골라요.</li><li>클로드 코드에 “어사이드로 해 줘”라고 부탁해요.</li></ol>
+<ol><li>내려받아 설치하고 가입해요.</li><li>쓰던 브라우저에서 로그인과 즐겨찾기를 가져올 수 있어요. 건너뛰어도 돼요.</li><li>새 작업(New task)을 열고 아래 글을 붙여 넣어요.</li><li>Ask first를 켜 두면 보내기, 결제, 삭제 전에 먼저 물어봐요.</li></ol>
 <h3>이렇게 부탁해 보세요</h3>
-<div class="ask"><p>단백질 음료 5개의 공식 판매 페이지를 찾아서 단백질, 당류, 칼로리를 표로 비교해 줘. 장바구니에 담거나 결제하지는 마.</p><button data-c>복사</button></div>
-<small>저는 이렇게 12개 브랜드 19가지 맛을 비교했어요. 틀릴 때도 있으니 중요한 숫자는 원래 페이지에서 한 번 더 확인하세요.</small>
+<div class="ask"><p>이번 주말에 부모님이랑 갈 식당을 찾아 줘. 지역은 [지역], 한 사람에 [금액]원 정도야. 주차되는 곳으로 3곳만 골라서 영업시간, 대표 메뉴, 가격을 표로 비교해 줘. 예약은 하지 마.</p><button data-c>복사</button></div>
+<div class="ask"><p>[날짜]에 [출발지]에서 [도착지]로 가는 기차 시간을 찾아 줘. 오전에 도착하는 것만 시간과 가격을 정리해 줘. 예매는 하지 마.</p><button data-c>복사</button></div>
+<small>틀릴 때도 있으니 영업시간과 가격은 가기 전에 한 번 더 확인하세요.</small>
 </div></section>
 
 <section><header class="b"><img src="PalmierPro.png" alt=""><h2>2. 팔미어 프로</h2></header><div class="in">
-<p>클로드랑 같이 쓰는 영상 편집기예요. 이번 영상도 이걸로 편집했어요.</p>
-<p class="tag">맥 전용(애플 실리콘, macOS 26 이상) · 편집기는 무료, AI로 영상·이미지 만들기는 유료</p>
+<p>클로드에게 말로 편집을 시키고, 마음에 안 드는 곳은 내가 바로 고치는 영상 편집기예요.</p>
+<p class="tag">맥 전용(애플 실리콘, macOS 26 이상) · 편집기는 무료 · 클로드 사용량과 AI 영상·이미지 만들기는 요금이 따로 들 수 있음</p>
 <a class="go" href="https://www.palmier.io/" target="_blank" rel="noopener">팔미어 프로 받기</a>
 <h3>클로드에 연결하기</h3>
-<ol><li>팔미어 프로를 켜고 위쪽 메뉴에서 Help → MCP Instructions를 눌러요.</li><li>Install in Claude Desktop을 누르고, 클로드 앱에서 Install을 눌러요.</li><li>빨간 경고가 떠요. 클로드 회사(앤트로픽)가 아직 확인하지 않은 연결이라는 뜻이고, 팔미어는 내 팔미어 프로젝트에만 접근한다고 설명해요.</li><li>클로드에게 “팔미어 프로젝트 목록 보여 줘”라고 해서 나오면 연결된 거예요.</li></ol>
-<h3>클로드 코드를 쓴다면</h3><p>팔미어 프로를 켜 둔 채로 터미널에 붙여 넣어요.</p>
-<div data-p="claude mcp add --transport http palmier-pro http://127.0.0.1:19789/mcp"></div>
+<ol><li><a href="https://claude.ai/download" target="_blank" rel="noopener">클로드 데스크톱 앱</a>을 설치하고 로그인해요.</li><li>팔미어 프로를 켜고 위쪽 메뉴에서 Help → MCP Instructions를 눌러요.</li><li>Install in Claude Desktop을 누르고, 클로드 앱에서 Install을 눌러요. 빨간 경고는 클로드 회사가 아직 확인하지 않은 연결이라는 뜻이에요.</li><li>팔미어 프로를 켜 둔 채 클로드에게 “팔미어 프로젝트 목록 보여 줘”라고 해요. 목록을 불러오면 연결된 거예요.</li></ol>
+<small>안 되면 클로드의 커넥터 설정에서 팔미어가 켜져 있는지 보고, 두 앱을 껐다 켜 보세요.</small>
+<h3>클로드가 업로드까지 해요</h3>
+<ol><li><b>영상 넣기</b>: 클로드가 팔미어에 영상을 넣어요.</li><li><b>편집</b>: 자막과 효과음을 넣어요. 저는 화면을 보면서 고칠 곳만 말하거나 직접 고쳐요.</li><li><b>내보내기</b>: “4K로 뽑아 줘”라고 하면 돼요.</li><li><b>업로드</b>: 어사이드까지 연결해 두면 유튜브에도 올려 줘요.</li></ol>
+<p>보고 오신 이 영상도 이렇게 만들어서, 유튜브 쇼츠에는 클로드가 올렸어요.</p>
 <h3>이렇게 부탁해 보세요</h3>
-<div class="ask"><p>팔미어에 열려 있는 영상에서 말이 없는 구간을 잘라 줘. 자르기 전에 어디를 자를지 먼저 보여 줘.</p><button data-c>복사</button></div>
+<div class="ask"><p>여행 가서 찍은 영상들이야. 원본은 그대로 두고 팔미어에 새 프로젝트를 만들어서, 좋은 장면만 골라 1분짜리 세로 영상으로 이어 줘. 얼굴이 잘리지 않게 하고, 다 되면 나한테 보여 줘.<br><br>영상이 있는 폴더: [입력]</p><button data-c>복사</button></div>
+<div class="ask"><p>팔미어에 열려 있는 영상에 자막을 넣어 줘. 말하는 시간에 맞추고 얼굴은 가리지 마. 다 되면 틀린 글자가 없는지 한 번 더 봐 줘.</p><button data-c>복사</button></div>
 </div></section>
 
 <section><header class="b"><img src="Gemini.png" alt=""><h2>3. 제미나이 3.6 플래시</h2></header><div class="in">
-<p>구글 AI의 이전 버전이에요. AI 글쓰기가 마음에 안 들었다면 한번 써 보세요.</p>
-<p class="tag">설치 없이 인터넷에서 바로 · 구글 계정 필요 · 무료로 써 볼 수 있음</p>
+<p>구글 AI의 이전 버전이에요. AI가 쓴 글이 마음에 안 들었다면 한번 써 보세요.</p>
+<p class="tag">설치 없이 인터넷에서 바로 · 구글 계정 필요 · 만 18세 이상 · 무료로 시작</p>
 <a class="go" href="https://aistudio.google.com/prompts/new_chat?model=gemini-3.6-flash" target="_blank" rel="noopener">제미나이 3.6 플래시 열기</a>
-<h3>쓰는 방법</h3>
-<ol><li>위 버튼을 누르면 구글 AI 스튜디오가 열려요. 구글 계정으로 들어가요.</li><li>모델 이름이 Gemini 3.6 Flash인지 봐요.</li><li>내가 쓴 글을 몇 개 같이 넣어 주면 내 말투에 더 가깝게 써 줘요.</li></ol>
-<h3>이렇게 부탁해 보세요</h3>
-<div class="ask"><p>아래는 내가 쓴 글 3개야. 말투와 문장 길이를 살펴보고, 그 말투로 새 글을 써 줘. 내가 말하지 않은 경험이나 숫자는 지어내지 마.<br><br>[내 글 3개]<br><br>[새로 쓸 내용]</p><button data-c>복사</button></div>
 <small>무료로 쓸 때 넣은 글은 구글이 제품을 개선하는 데 쓸 수 있어요. 이름, 연락처 같은 개인정보는 빼고 넣으세요.</small>
+<h3>쓰는 방법</h3>
+<ol><li>위 버튼을 누르고 구글 계정으로 들어가요.</li><li>모델 이름이 Gemini 3.6 Flash인지 봐요.</li><li>아래 글을 붙여 넣고 [ ] 안만 내 얘기로 바꿔요.</li></ol>
+<h3>이렇게 부탁해 보세요</h3>
+<div class="ask"><p>친한 친구가 결혼해. 축하 메시지를 3개 써 줘. 우리는 [어떻게 친해졌는지] 사이고, 평소에 [장난치는 / 다정한] 말투로 얘기해. 너무 오글거리지 않게, 세 문장 안으로 써 줘.</p><button data-c>복사</button></div>
+<div class="ask"><p>내가 쓴 글이야. 내 말투는 그대로 두고 어색한 문장만 고쳐 줘. 없는 얘기는 지어내지 마.<br><br>[내 글]</p><button data-c>복사</button></div>
+</div></section>
+
+<section><header class="b"><h2>클로드 코드를 쓴다면 (선택)</h2></header><div class="in">
+<p>처음이라면 건너뛰어도 돼요. 어사이드와 팔미어 프로를 클로드 하나로 같이 쓰는 방법이에요.</p>
+<h3>어사이드 연결</h3>
+<ol><li>어사이드 설정(Settings) → Developers에서 CLI를 설치해요.</li><li>같은 화면의 Skill &amp; MCP → Aside Skills → Add skill to…에서 Claude Code를 골라요.</li></ol>
+<h3>팔미어 프로 연결</h3><p>팔미어 프로를 켜 둔 채로 터미널에 붙여 넣어요.</p>
+<div data-p="claude mcp add --transport http palmier-pro http://127.0.0.1:19789/mcp"></div>
+<h3>유튜브에 올릴 때</h3><p>어사이드에서 유튜브에 먼저 로그인해 두세요.</p>
+<div class="ask"><p>이 영상을 어사이드로 유튜브 쇼츠에 올릴 준비를 해 줘. 제목과 설명은 아래 글 그대로 넣고, 게시하기 전에 채널과 공개 설정을 나한테 보여 줘. 내가 말할 때까지 게시하지 마.<br><br>영상 파일: [입력]<br>제목: [입력]<br>설명: [입력]</p><button data-c>복사</button></div>
 </div></section>
 
 <footer><p>2026년 12월 31일에 공식 사이트에서 확인한 내용이에요. 가격과 메뉴 이름은 바뀔 수 있어요.</p>
