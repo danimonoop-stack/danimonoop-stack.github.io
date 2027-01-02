@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>엄버핀치, 내 컴퓨터에서 확인하는 법 · 다니모노 단</title>
+<meta name="description" content="맥·윈도우에서 복사해서 붙여 넣으면 돼요. 결과 읽는 법까지 정리했어요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="엄버핀치, 내 컴퓨터에서 확인하는 법">
+<meta property="og:description" content="맥·윈도우에서 복사해서 붙여 넣으면 돼요. 결과 읽는 법까지 정리했어요.">
+<meta property="og:image" content="https://danimonoop-stack.github.io/img/og-space.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../../img/icon.png">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07060a;--card:#17111a;--ink:#f6eef3;--dim:#c3b7c0;--pink:#ffb6d3;--line:rgba(255,255,255,.16)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(ellipse 80% 640px at 50% -60px,rgba(255,127,182,.2),transparent 65%) no-repeat,radial-gradient(#ffffff14 1px,transparent 1.3px) 0 0/26px 26px,var(--bg);color:var(--ink);font:17px/1.65 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+main{max-width:720px;margin:0 auto;padding:96px 16px 64px}
+.zr-back{position:absolute;left:16px;top:16px;z-index:9;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(20,16,22,.94);border:1px solid var(--line);color:#fff;font-weight:600;font-size:15px;text-decoration:none}
+h1{font-size:clamp(34px,9vw,52px);line-height:1.16;margin:0 0 14px;font-weight:800;letter-spacing:-.04em;background:linear-gradient(100deg,#fff,#ffd6ea 30%,#e2d4ff 55%,#d4f7ff 75%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:21px;line-height:1.35;margin:0;font-weight:700;letter-spacing:-.02em}
+h3{font-size:17px;margin:20px 0 4px;font-weight:700;color:var(--pink)}
+p{margin:0 0 10px}.lead{color:var(--dim);margin-bottom:28px}
+section{background:linear-gradient(160deg,#211821,#140f15);border:1px solid var(--line);border-radius:26px;margin-top:20px;overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 18px 40px rgba(0,0,0,.35)}
+header.b{padding:16px 20px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.045)}
+.red{border-color:#ff7fb6}.red header.b{background:#ffb6d3;color:#1a0f15}
+.in{padding:16px 20px 20px}.in>:last-child{margin-bottom:0}.in>h3:first-child{margin-top:0}
+.path{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+code{flex:1;background:#0b080d;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;color:#ffe6f1;white-space:nowrap;overflow-x:auto}
+@media(max-width:480px){code{font-size:12px;padding:12px 7px}button{min-width:60px;padding:0 10px}}
+.now{border:1px solid var(--pink);border-radius:18px;padding:14px 18px;margin:0;background:#2a1520}
+button{font:700 15px Pretendard,system-ui,sans-serif;min-height:44px;min-width:72px;padding:0 14px;border:0;border-radius:999px;background:var(--pink);color:#1a0f15;cursor:pointer}
+button:hover{background:#ffd0e3}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #bff3ff;outline-offset:2px}
+label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;min-height:44px;cursor:pointer}
+label+label{border-top:1px solid rgba(255,255,255,.1)}
+input{width:24px;height:24px;margin:2px 0 0;flex:none;accent-color:var(--pink)}
+label:has(:checked) span{color:#a99fa6;text-decoration:line-through}
+small{display:block;font-size:15px;line-height:1.55;color:var(--dim)}
+footer{margin-top:26px;font-size:15px;color:var(--dim)}
+a{color:var(--pink)}
+.cmd{margin:0 0 14px}.cmd pre{margin:0 0 8px;background:#0b080d;border:1px solid var(--line);border-radius:12px;padding:12px;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;color:#ffe6f1;white-space:pre-wrap;word-break:break-all}.cmd button{width:100%}
+dl{margin:0}dt{font-weight:700;color:var(--pink);margin-top:14px;overflow-wrap:anywhere}dt:first-child{margin-top:0}dd{margin:2px 0 0}ol{margin:0 0 12px;padding-left:22px}li{margin-bottom:4px}
+</style>
+</head>
+<body>
+<a class="zr-back" href="../index.html">← 자료실로</a>
+<main>
+<h1>엄버핀치,<br>내 컴퓨터에도 있을까?</h1>
+<p class="lead">클로드 데스크톱 앱을 쓴다면 1분이면 확인할 수 있어요. 아래 명령어는 찾아보기만 하고, 파일을 바꾸거나 지우지 않아요.</p>
+<p class="now"><b>제일 먼저 할 일은 클로드 앱 업데이트예요.</b> 앤트로픽은 테스트를 모두에게 껐고, 최신 버전에서 코드도 뺐다고 밝혔어요.</p>
+<section><header class="b"><h2>엄버핀치가 뭐예요?</h2></header><div class="in">
+<p>클로드 데스크톱 앱에 들어 있던 기기 확인 기능이에요. 앤트로픽은 가짜 계정을 대량으로 만들어 되파는 걸 잡으려는 테스트였다고 설명해요.</p>
+<p><b>기간</b> 2026년 12월 15일~27일<br><b>대상</b> 무료·프로·맥스·울트라 계정의 10% 미만<br><b>모은 것</b> 기기 번호, 컴퓨터 사양, 백신·디스크 암호화 상태, VPN 사용 여부, 시간대·나라 등<br><b>안 읽은 것</b> 채팅, 문서, 입력한 내용 (앤트로픽 설명)</p>
+</div></section>
+<section><header class="b"><h2>1. 앱 업데이트하기</h2></header><div class="in">
+<p><b>맥</b> 위쪽 메뉴 Claude → Check for Updates<br><b>윈도우</b> Help → Check for Updates</p>
+<p>업데이트한 뒤 앱을 껐다 켜세요. 기본 버전은 <b>20.3155.2 이상</b>이면 엄버핀치 코드가 빠져 있어요.</p>
+</div></section>
+<section><header class="b"><h2>2. 맥에서 확인하기</h2></header><div class="in">
+<ol><li>Command + 스페이스를 누르고 ‘터미널’을 열어요</li><li>아래 명령어를 붙여 넣고 엔터</li></ol>
+<div class="cmd"><pre>find &quot;$HOME/Library/Application Support/Claude&quot; -maxdepth 1 -name &#x27;umber-finch*.json&#x27; -exec ls -l {} + ; grep -rhF &#x27;[umber-finch]&#x27; &quot;$HOME/Library/Logs/Claude&quot; ; echo &quot;확인 끝&quot;</pre><button type="button">명령어 복사</button></div><small>‘확인 끝’만 나오면 남은 흔적이 없는 거예요. ‘No such file or directory’가 나오면 그 폴더가 없다는 뜻이에요.</small>
+</div></section>
+<section><header class="b"><h2>3. 윈도우에서 확인하기</h2></header><div class="in">
+<ol><li>시작 버튼을 누르고 ‘PowerShell’을 열어요</li><li>아래 명령어를 붙여 넣고 엔터</li></ol>
+<div class="cmd"><pre>$r = @(&quot;$env:APPDATA\Claude&quot;,&quot;$env:LOCALAPPDATA\Claude&quot;,&quot;$env:LOCALAPPDATA\Claude-Data&quot;) + @((Get-ChildItem &quot;$env:LOCALAPPDATA\Packages&quot; -Directory -Filter &#x27;*Claude_*&#x27; -ErrorAction SilentlyContinue).FullName) | Where-Object { $_ -and (Test-Path $_) }; &quot;찾은 클로드 폴더: $(@($r).Count)개&quot;; if ($r) { $f = Get-ChildItem $r -Recurse -File -ErrorAction SilentlyContinue; $f | Where-Object { $_.Name -like &#x27;umber-finch*.json&#x27; } | ForEach-Object { &quot;$($_.LastWriteTime)  $($_.Name)&quot; }; $f | Where-Object { $_.Name -like &#x27;*.log&#x27; } | Select-String -SimpleMatch &#x27;[umber-finch]&#x27; | ForEach-Object { $_.Line } }; &quot;확인 끝&quot;</pre><button type="button">명령어 복사</button></div><small>폴더 개수와 ‘확인 끝’만 나오면 남은 흔적이 없는 거예요. 폴더가 0개면 이 윈도우 계정에는 클로드 앱 자료가 없는 거예요.</small>
+</div></section>
+<section class="red"><header class="b"><h2>4. 결과 읽는 법</h2></header><div class="in">
+<dl><dt>umber-finch.json</dt><dd>앱이 확인을 해도 되는지 서버에 물어본 흔적이에요. 이 파일만으로는 정보가 수집됐다는 뜻이 아니에요.</dd>
+<dt>[umber-finch] worker forked</dt><dd>확인 기능이 시작된 기록이에요. 정보가 전송됐다는 증거는 아니에요.</dd>
+<dt>umber-finch-2.json (맥)</dt><dd>애플 기기 인증 단계까지 간 흔적이에요.</dd>
+<dt>umber-finch-3.json</dt><dd>서버가 보고를 받은 뒤에 저장되는 파일이라, 실제로 전송됐을 가능성이 커요.</dd></dl>
+<small style="margin-top:14px">첫 번째는 앤트로픽 설명이고, 나머지는 앱 코드를 뜯어본 개발자들의 분석이에요.</small>
+</div></section>
+<section><header class="b"><h2>5. 흔적이 나왔다면</h2></header><div class="in">
+<p>앱을 업데이트하세요. 앤트로픽은 모은 정보를 삭제하고 있고, 법으로 보관해야 하는 경우만 예외라고 해요. 따로 신청할 건 없다고 안내해요.</p>
+<p><b>클로드 폴더를 통째로 지우지는 마세요.</b> 설정과 로그인 정보가 같이 들어 있어요.</p>
+</div></section>
+<section><header class="b"><h2>더 보기: 시프트 흔적 (맥)</h2></header><div class="in">
+<p>시프트(Sift)는 부정 이용을 찾아내는 외부 업체예요. 영상에서 제가 찾은 게 이 흔적이에요.</p>
+<div class="cmd"><pre>grep -rlaE &#x27;s-cdn\.anthropic\.com/images/.*ui=&#x27; &quot;$HOME/Library/Application Support/Claude/Cache.noindex&quot; | wc -l</pre><button type="button">명령어 복사</button></div><small>0이면 남은 흔적이 없고, 1 이상이면 아이디 값이 붙은 요청 기록이 캐시에 남아 있는 거예요. 엄버핀치와는 다른 기능이에요.</small>
+</div></section>
+<footer><p>아무것도 안 나와도 100% 실행되지 않았다는 뜻은 아니에요. 오래된 기록은 저절로 지워질 수 있어요.</p>
+<p>휴대폰 앱에도 비슷한 테스트 코드가 있었지만 꺼졌고, 앞으로 앱 업데이트로 빠진다고 해요. 지금 따로 할 일은 없어요.</p>
+<p>출처: <a href="https://support.claude.com/ko/articles/19289096" target="_blank" rel="noopener">앤트로픽 공식 안내</a> · <a href="https://aiwiz.uk/blog/claude-desktop-umber-finch/" target="_blank" rel="noopener">AI Wiz 분석</a> · <a href="https://www.its-tahir.com/blog/claude-desktop-umber-finch" target="_blank" rel="noopener">Tahir 분석</a> (2027년 1월 2일 기준)</p></footer>
+</main>
+<script>
+document.querySelectorAll('.cmd').forEach(d=>{const p=d.querySelector('pre'),b=d.querySelector('button');
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(p.textContent);b.textContent='복사됨'}catch{getSelection().selectAllChildren(p);b.textContent='선택됨, 길게 눌러 복사하세요'}setTimeout(()=>b.textContent='명령어 복사',1800)}});
+</script>
+</body>
+</html>
